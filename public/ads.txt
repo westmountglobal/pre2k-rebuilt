@@ -1,0 +1,3 @@
+# Pre2K Rebuilt ads.txt placeholder
+# Replace the publisher ID below with Elias's AdSense publisher ID before enabling ads.
+# google.com, pub-XXXXXXXXXXXXXXXX, DIRECT, f08c47fec0942fa0

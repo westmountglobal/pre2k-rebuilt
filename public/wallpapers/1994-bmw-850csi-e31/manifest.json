@@ -1,0 +1,125 @@
+{
+  "slug": "1994-bmw-850csi-e31",
+  "files": [
+    {
+      "file": "spec01_desktop_2560x1440.png",
+      "spec": "spec01",
+      "spec_name": "Spec 01 Cosmos Monoblock",
+      "kind": "desktop_16x9",
+      "width": 2560,
+      "height": 1440,
+      "bytes": 2225618,
+      "source": "generated 16:9 widescreen from locked still, Lanczos 1280x720 -> 2560x1440"
+    },
+    {
+      "file": "spec01_mobile_1080x1920.png",
+      "spec": "spec01",
+      "spec_name": "Spec 01 Cosmos Monoblock",
+      "kind": "mobile_9x16",
+      "width": 1080,
+      "height": 1920,
+      "bytes": 1194727,
+      "source": "locked 9:16 still 720x1280, Lanczos -> 1080x1920 + mild unsharp"
+    },
+    {
+      "file": "spec01_og_1200x630.jpg",
+      "spec": "spec01",
+      "spec_name": "Spec 01 Cosmos Monoblock",
+      "kind": "og_1200x630",
+      "width": 1200,
+      "height": 630,
+      "bytes": 157512,
+      "source": "center crop of desktop 16:9 to 1.905:1, Lanczos -> 1200x630"
+    },
+    {
+      "file": "spec01_card_1080x1350.jpg",
+      "spec": "spec01",
+      "spec_name": "Spec 01 Cosmos Monoblock",
+      "kind": "card_4x5",
+      "width": 1080,
+      "height": 1350,
+      "bytes": 231917,
+      "source": "locked 4:5 still 1080x1350, JPG q92"
+    },
+    {
+      "file": "spec02_desktop_2560x1440.png",
+      "spec": "spec02",
+      "spec_name": "Spec 02 Oxford Green Mesh",
+      "kind": "desktop_16x9",
+      "width": 2560,
+      "height": 1440,
+      "bytes": 2378610,
+      "source": "generated 16:9 widescreen from locked still, Lanczos 1280x720 -> 2560x1440"
+    },
+    {
+      "file": "spec02_mobile_1080x1920.png",
+      "spec": "spec02",
+      "spec_name": "Spec 02 Oxford Green Mesh",
+      "kind": "mobile_9x16",
+      "width": 1080,
+      "height": 1920,
+      "bytes": 1361969,
+      "source": "locked 9:16 still 720x1280, Lanczos -> 1080x1920 + mild unsharp"
+    },
+    {
+      "file": "spec02_og_1200x630.jpg",
+      "spec": "spec02",
+      "spec_name": "Spec 02 Oxford Green Mesh",
+      "kind": "og_1200x630",
+      "width": 1200,
+      "height": 630,
+      "bytes": 165861,
+      "source": "center crop of desktop 16:9 to 1.905:1, Lanczos -> 1200x630"
+    },
+    {
+      "file": "spec02_card_1080x1350.jpg",
+      "spec": "spec02",
+      "spec_name": "Spec 02 Oxford Green Mesh",
+      "kind": "card_4x5",
+      "width": 1080,
+      "height": 1350,
+      "bytes": 251926,
+      "source": "locked 4:5 still 1080x1350, JPG q92"
+    },
+    {
+      "file": "spec03_desktop_2560x1440.png",
+      "spec": "spec03",
+      "spec_name": "Spec 03 Frozen Graphite GT",
+      "kind": "desktop_16x9",
+      "width": 2560,
+      "height": 1440,
+      "bytes": 2391413,
+      "source": "generated 16:9 widescreen from locked still, Lanczos 1280x720 -> 2560x1440"
+    },
+    {
+      "file": "spec03_mobile_1080x1920.png",
+      "spec": "spec03",
+      "spec_name": "Spec 03 Frozen Graphite GT",
+      "kind": "mobile_9x16",
+      "width": 1080,
+      "height": 1920,
+      "bytes": 1363043,
+      "source": "locked 9:16 still 720x1280, Lanczos -> 1080x1920 + mild unsharp"
+    },
+    {
+      "file": "spec03_og_1200x630.jpg",
+      "spec": "spec03",
+      "spec_name": "Spec 03 Frozen Graphite GT",
+      "kind": "og_1200x630",
+      "width": 1200,
+      "height": 630,
+      "bytes": 167038,
+      "source": "center crop of desktop 16:9 to 1.905:1, Lanczos -> 1200x630"
+    },
+    {
+      "file": "spec03_card_1080x1350.jpg",
+      "spec": "spec03",
+      "spec_name": "Spec 03 Frozen Graphite GT",
+      "kind": "card_4x5",
+      "width": 1080,
+      "height": 1350,
+      "bytes": 249988,
+      "source": "locked 4:5 still 1080x1350, JPG q92"
+    }
+  ]
+}

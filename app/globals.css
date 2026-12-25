@@ -1,0 +1,227 @@
+@import "tailwindcss";
+
+:root {
+  --obsidian: #0b0c0e;
+  --carbon: #16181d;
+  --carbon-2: #1c1f26;
+  --gunmetal: #3a3f47;
+  --silver: #a8b0ba;
+  --ivory: #ece8e1;
+  --emerald: #1f6a4a;
+  --emerald-bright: #3d9a72;
+  --crimson: #b8292f;
+  --tungsten: #d4a359;
+  --line: rgba(168, 176, 186, 0.16);
+}
+
+@theme inline {
+  --color-obsidian: var(--obsidian);
+  --color-carbon: var(--carbon);
+  --color-silver: var(--silver);
+  --color-ivory: var(--ivory);
+  --color-emerald: var(--emerald);
+  --color-crimson: var(--crimson);
+  --color-tungsten: var(--tungsten);
+  --font-sans: var(--font-body);
+  --font-display: var(--font-display);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background:
+    radial-gradient(1200px 600px at 80% -10%, rgba(31, 106, 74, 0.12), transparent 55%),
+    radial-gradient(900px 500px at 0% 20%, rgba(184, 41, 47, 0.05), transparent 50%),
+    var(--obsidian);
+  color: var(--ivory);
+  font-family: var(--font-body), "Segoe UI", sans-serif;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+::selection {
+  background: rgba(31, 106, 74, 0.45);
+  color: white;
+}
+
+.display {
+  font-family: var(--font-display), Impact, sans-serif;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.kicker {
+  font-family: var(--font-display), Impact, sans-serif;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  font-size: 0.72rem;
+  color: var(--tungsten);
+}
+
+.hairline {
+  width: 48px;
+  height: 2px;
+  background: var(--crimson);
+}
+
+.shell {
+  width: min(1180px, calc(100% - 2rem));
+  margin-inline: auto;
+}
+
+.panel {
+  background: linear-gradient(180deg, rgba(28, 31, 38, 0.92), rgba(22, 24, 29, 0.96));
+  border: 1px solid var(--line);
+}
+
+@layer components {
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  min-height: 44px;
+  padding: 0.7rem 1.1rem;
+  border: 1px solid transparent;
+  font-family: var(--font-display), Impact, sans-serif;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  font-size: 0.78rem;
+  transition: 160ms ease;
+}
+
+.btn-primary {
+  background: var(--emerald);
+  color: white;
+}
+
+.btn-primary:hover {
+  background: var(--emerald-bright);
+}
+
+.btn-ghost {
+  border-color: var(--line);
+  color: var(--ivory);
+  background: transparent;
+}
+
+.btn-ghost:hover {
+  border-color: rgba(212, 163, 89, 0.55);
+  color: white;
+}
+
+.badge {
+  display: inline-flex;
+  align-items: center;
+  min-height: 26px;
+  padding: 0 0.55rem;
+  border: 1px solid var(--line);
+  font-family: var(--font-display), Impact, sans-serif;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  font-size: 0.68rem;
+  color: var(--silver);
+}
+
+.badge-live {
+  border-color: rgba(61, 154, 114, 0.45);
+  color: #b7e0cc;
+}
+
+.badge-soon {
+  border-color: rgba(212, 163, 89, 0.4);
+  color: var(--tungsten);
+}
+
+.badge-pending {
+  border-color: rgba(184, 41, 47, 0.4);
+  color: #e7b0b2;
+}
+
+.prose-editorial p {
+  color: #c9c3b8;
+  line-height: 1.75;
+  font-size: 1.02rem;
+}
+
+.table-wrap {
+  overflow-x: auto;
+  border: 1px solid var(--line);
+}
+
+table.data {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 980px;
+  font-size: 0.92rem;
+}
+
+table.data th,
+table.data td {
+  padding: 0.85rem 0.9rem;
+  text-align: left;
+  border-bottom: 1px solid var(--line);
+  vertical-align: top;
+}
+
+table.data th {
+  font-family: var(--font-display), Impact, sans-serif;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  font-size: 0.7rem;
+  color: var(--silver);
+  background: #12141a;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+table.data tbody tr:hover {
+  background: rgba(255, 255, 255, 0.02);
+}
+
+input.field,
+select.field {
+  width: 100%;
+  min-height: 44px;
+  padding: 0.65rem 0.8rem;
+  background: #101218;
+  border: 1px solid var(--line);
+  color: var(--ivory);
+  outline: none;
+}
+
+input.field:focus,
+select.field:focus {
+  border-color: rgba(61, 154, 114, 0.7);
+}
+
+.lightbox {
+  position: fixed;
+  inset: 0;
+  z-index: 80;
+  background: rgba(5, 6, 8, 0.98);
+  display: grid;
+  place-items: center;
+  padding: 1rem;
+}
+
+.ad-slot:empty {
+  display: none;
+}
+}
