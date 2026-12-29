@@ -1923,24 +1923,5 @@
       }
     }
   ],
-  "lastVerified": "Last Verified: December 2026 — Pre2K Rebuilt Market Desk",
-  "methodology": "Ranges are built only from pages fetched on 2026-12-25. Current Hagerty Valuation Tools pages (price guide dated Oct 2026) publish the #3 Good band as Hi/Lo, not a full #1–#4 ladder. Full Hagerty #1 Concours / #2 Excellent / #3 Good / #4 Fair ladders were available only in older valuation-report PDFs and are cited with their publication dates, never treated as current if the Oct 2026 #3 band has moved. Classic.com Market Benchmark (CMB) and sold listings supply transaction comps. Asking prices, last-asking prices, and unsold high bids are not treated as sales. Non-USD sales are left in the original currency and are not converted. Driver = lower observed sold results (higher-mile, modified, or the low side of the current #3 band) when #4 is not currently published. Good = current Hagerty #3 Hi/Lo when the page matched the model, cross-checked against sold comps. Concours = top verified USD sales of original or delivery-mileage cars, not asking prices.",
-  "valuationDisclaimer": "Market observations for editorial use on pre2krebuilt.com, not appraisals or offers. Values move with mileage, originality, transmission, market (US vs JDM), and special editions. Do not present a Hagerty #1/#2/#4 figure as current December 2026 unless the source date says so.",
-  "shortlistAlignment": [
-    "Launch roster requested by Cass is the 12 cars below. Shortlist overlaps but differs on four cars.",
-    "Lancia: roster is 1992 Delta HF Integrale Evoluzione (Evo I). Shortlist item 16 is 1993 Evo II. Evo I and Evo II are priced separately here.",
-    "NSX: roster is 1997 Acura/Honda NSX (NA2, 3.2L). Shortlist item 12 is 1995 Honda NSX-R (NA1).",
-    "RX-7: roster is 1995 Mazda RX-7. Shortlist item 11 is 1996 RX-7 Type RS.",
-    "Porsche: roster is 1993 911 Turbo 3.6 (964). Shortlist item 14 is 1994 911 Turbo 3.6. Classic.com groups 1993–1994 Turbo 3.6 together."
-  ],
-  "crossCuttingCaveats": [
-    "Hagerty live pages required no login through the fetch tool, but they exposed only #3 Good Hi/Lo for October 2026. Do not invent #1/#2/#4 from those pages.",
-    "Several Classic.com sale dates are relative (\"3 months ago\") as of the 2026-12-25 fetch.",
-    "Non-USD auction results (EUR, GBP, NZD, AUD) are omitted from the USD ranges.",
-    "GNX Driver ($192,500) sits above the bottom of its Good band ($152,000) because the Driver figure is a low-mile Mecum sale, while Good starts at the Hagerty October 2026 #3 low.",
-    "Two comps are from search-result titles only, with truncated listing URLs: Midnight Purple II Skyline $350,000 (2026-07-08) and 1994 Supra Turbo $144,000 (2026-03-20).",
-    "The ~2k-mile 1994 BMW 850CSi sale at $451,000 is an outlier versus the roughly $105,000 benchmark and is shown in the Concours band.",
-    "The 1991 Martini 5 Lancia Concours figure of $126,500 is a low-mile Martini 5 sale, not a standard Evo I.",
-    "Roster years used for pricing: 1992 Lancia Delta HF Integrale Evo I, 1997 Acura/Honda NSX, 1995 Mazda RX-7 FD3S, and 1993 Porsche 911 Turbo 3.6."
-  ]
+  "lastVerified": "Last Verified: December 2026 — Pre2K Rebuilt Market Desk"
 }

@@ -731,19 +731,6 @@ const file = {
   valuationPolicy:
     "Verified December 2026 USD Driver, Good, and Concours ranges come from the Pre2K Rebuilt Market Desk. Ranges use realized sales and published guides. Asking prices, unsold high bids, and non-USD sales are excluded.",
   lastVerified: "Last Verified: December 2026 — Pre2K Rebuilt Market Desk",
-  methodology: valuations.methodology,
-  valuationDisclaimer: valuations.disclaimer,
-  shortlistAlignment: valuations.shortlist_alignment.notes,
-  crossCuttingCaveats: [
-    "Hagerty live pages required no login through the fetch tool, but they exposed only #3 Good Hi/Lo for October 2026. Do not invent #1/#2/#4 from those pages.",
-    'Several Classic.com sale dates are relative ("3 months ago") as of the 2026-12-25 fetch.',
-    "Non-USD auction results (EUR, GBP, NZD, AUD) are omitted from the USD ranges.",
-    "GNX Driver ($192,500) sits above the bottom of its Good band ($152,000) because the Driver figure is a low-mile Mecum sale, while Good starts at the Hagerty October 2026 #3 low.",
-    "Two comps are from search-result titles only, with truncated listing URLs: Midnight Purple II Skyline $350,000 (2026-07-08) and 1994 Supra Turbo $144,000 (2026-03-20).",
-    "The ~2k-mile 1994 BMW 850CSi sale at $451,000 is an outlier versus the roughly $105,000 benchmark and is shown in the Concours band.",
-    "The 1991 Martini 5 Lancia Concours figure of $126,500 is a low-mile Martini 5 sale, not a standard Evo I.",
-    "Roster years used for pricing: 1992 Lancia Delta HF Integrale Evo I, 1997 Acura/Honda NSX, 1995 Mazda RX-7 FD3S, and 1993 Porsche 911 Turbo 3.6.",
-  ],
   cars: cars.map((car) => {
     const verified = valuationsBySlug.get(car.slug);
     const market = verified

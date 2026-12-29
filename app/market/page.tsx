@@ -23,27 +23,6 @@ export default function MarketPage() {
         Factory specifications are listed for every car on the roster. Used-market columns show
         verified Driver, Good, and Concours USD ranges from realized sales and published guides.
       </p>
-      <section className="panel mt-8 space-y-4 p-6">
-        <p className="kicker">Methodology</p>
-        <p className="text-sm leading-6 text-[#c9c3b8]">{file.methodology}</p>
-        <p className="text-sm leading-6 text-[#a8b0ba]">{file.valuationDisclaimer}</p>
-        <div>
-          <p className="text-xs tracking-[0.14em] text-[#a8b0ba] uppercase">Model-year alignment</p>
-          <ul className="mt-2 list-disc space-y-1 pl-5 text-sm leading-6 text-[#a8b0ba]">
-            {file.shortlistAlignment.map((note) => (
-              <li key={note}>{note}</li>
-            ))}
-          </ul>
-        </div>
-        <div>
-          <p className="text-xs tracking-[0.14em] text-[#a8b0ba] uppercase">Cross-cutting caveats</p>
-          <ul className="mt-2 list-disc space-y-1 pl-5 text-sm leading-6 text-[#a8b0ba]">
-            {file.crossCuttingCaveats.map((note) => (
-              <li key={note}>{note}</li>
-            ))}
-          </ul>
-        </div>
-      </section>
       <p className="mt-3 text-sm text-[#8b929c]">Data updated {file.updated}</p>
       <div className="mt-8">
         <MarketTable cars={getAllCars()} />

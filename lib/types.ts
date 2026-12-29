@@ -115,9 +115,5 @@ export interface CarsFile {
   updated: string;
   valuationPolicy: string;
   lastVerified: string;
-  methodology: string;
-  valuationDisclaimer: string;
-  shortlistAlignment: string[];
-  crossCuttingCaveats: string[];
   cars: CarRecord[];
 }
