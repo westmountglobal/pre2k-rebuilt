@@ -8,35 +8,10 @@ const pendingMarket = {
   marketNote: null,
   sources: [],
   sourceLinks: [],
-  caveats: [],
   comps: [],
   valuationStatus: "pending",
   asOf: null,
 };
-
-const VALUATION_SLUGS = {
-  "1990-mercedes-benz-190e-2-5-16-evolution-ii": "1990-mercedes-benz-190e-evo-ii",
-  "1994-bmw-850csi": "1994-bmw-850csi",
-  "1994-mercedes-benz-e500": "1994-mercedes-benz-e500",
-  "1992-lancia-delta-hf-integrale-evoluzione": "1992-lancia-delta-hf-integrale-evo",
-  "1993-porsche-911-turbo-3-6": "1993-porsche-911-turbo-36",
-  "1999-nissan-skyline-gtr-v-spec": "1999-nissan-skyline-gtr-v-spec",
-  "1997-acura-nsx": "1997-acura-honda-nsx",
-  "1994-toyota-supra-turbo": "1994-toyota-supra-turbo",
-  "1995-mazda-rx-7": "1995-mazda-rx-7",
-  "1987-buick-gnx": "1987-buick-gnx",
-  "1996-dodge-viper-gts": "1996-dodge-viper-gts",
-  "1991-gmc-syclone": "1991-gmc-syclone",
-};
-
-function tier(source) {
-  return {
-    min: source.min,
-    max: source.max,
-    label: source.label,
-    basis: source.basis,
-  };
-}
 
 function masterPack(folder, specId) {
   const n = specId.replace("-", "");
@@ -718,11 +693,9 @@ function upcoming(input) {
   };
 }
 
-const valuations = JSON.parse(
-  await readFile(path.resolve(import.meta.dirname, "..", "data", "market-valuations.json"), "utf8"),
-);
-const valuationsBySlug = new Map(
-  valuations.cars.map((car) => [VALUATION_SLUGS[car.id], car]),
+// Public-facing market copy only. Internal research notes stay in market-valuations.json.
+const publicMarket = JSON.parse(
+  await readFile(path.resolve(import.meta.dirname, "..", "data", "public-market.json"), "utf8"),
 );
 
 const file = {
@@ -732,21 +705,7 @@ const file = {
     "Verified December 2026 USD Driver, Good, and Concours ranges come from the Pre2K Rebuilt Market Desk. Ranges use realized sales and published guides. Asking prices, unsold high bids, and non-USD sales are excluded.",
   lastVerified: "Last Verified: December 2026 — Pre2K Rebuilt Market Desk",
   cars: cars.map((car) => {
-    const verified = valuationsBySlug.get(car.slug);
-    const market = verified
-      ? {
-          driver: tier(verified.tiers.driver),
-          good: tier(verified.tiers.good),
-          concours: tier(verified.tiers.concours),
-          marketNote: verified.market_note,
-          sources: verified.typical_sources,
-          sourceLinks: verified.sources,
-          caveats: verified.caveats,
-          comps: verified.verified_comps,
-          valuationStatus: "verified",
-          asOf: verified.as_of,
-        }
-      : pendingMarket;
+    const market = publicMarket[car.slug] ?? pendingMarket;
     const next = { ...car, market };
     if (!next.dek) return next;
     const { dek, history, factorySpecs, buyersGuide, inspection, ...rest } = next;

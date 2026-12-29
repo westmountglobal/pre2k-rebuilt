@@ -1,0 +1,841 @@
+{
+  "1990-mercedes-benz-190e-evo-ii": {
+    "driver": {
+      "min": 303666,
+      "max": 310000,
+      "label": "Higher-mileage original USD sales"
+    },
+    "good": {
+      "min": 303666,
+      "max": 420000,
+      "label": "Original USD auction sales around the Classic.com benchmark"
+    },
+    "concours": {
+      "min": 420000,
+      "max": 420000,
+      "label": "Top recent USD sale"
+    },
+    "marketNote": "Only 502 Evolution II cars were built, all with manual gearboxes. Recent original USD sales cluster from about $304,000 to $420,000, with the Classic.com benchmark at $309,261. Mileage and originality move the result.",
+    "sources": [
+      "Classic.com",
+      "Bring a Trailer",
+      "RM Sotheby's",
+      "Collecting Cars"
+    ],
+    "sourceLinks": [
+      {
+        "name": "Classic.com 190E 2.5-16 Evolution II market",
+        "url": "https://www.classic.com/m/mercedes-benz/190/190-e-25-16-evolution-ii/"
+      },
+      {
+        "name": "Bring a Trailer, sold $303,666 on 2026-11-17",
+        "url": "https://bringatrailer.com/listing/1990-mercedes-benz-190e-2-5-16-evolution-ii-18/"
+      }
+    ],
+    "comps": [
+      {
+        "price": 303666,
+        "currency": "USD",
+        "venue": "Bring a Trailer",
+        "date": "2026-11-17",
+        "detail": "1990 190E 2.5-16 Evolution II, original, 116k km (~72k mi), sold",
+        "url": "https://bringatrailer.com/listing/1990-mercedes-benz-190e-2-5-16-evolution-ii-18/"
+      },
+      {
+        "price": 420000,
+        "currency": "USD",
+        "venue": "Bring a Trailer",
+        "date": "about Sep 2026",
+        "detail": "1990 Evolution II, original, 59k km (~36k mi), sold",
+        "url": "https://www.classic.com/m/mercedes-benz/190/190-e-25-16-evolution-ii/"
+      },
+      {
+        "price": 310000,
+        "currency": "USD",
+        "venue": "Bring a Trailer",
+        "date": "about Aug 2026",
+        "detail": "1990 Evolution II, original, 49k km (~30k mi), sold",
+        "url": "https://www.classic.com/m/mercedes-benz/190/190-e-25-16-evolution-ii/"
+      }
+    ],
+    "valuationStatus": "verified",
+    "asOf": "2026-12"
+  },
+  "1994-bmw-850csi": {
+    "driver": {
+      "min": 75433,
+      "max": 100800,
+      "label": "Lower Hagerty #3 band to a typical used sale"
+    },
+    "good": {
+      "min": 75433,
+      "max": 131000,
+      "label": "Hagerty Oct 2026 #3 Good through recent US sales"
+    },
+    "concours": {
+      "min": 131000,
+      "max": 451000,
+      "label": "Strong original sale to delivery-mileage sale"
+    },
+    "marketNote": "The 850CSi was manual-only, with the S70 V12. Classic.com's manual-market benchmark is $105,290, close to Hagerty's Oct 2026 #3 Good high of $105,667. Modified cars can still sell near $130,000, while very low-mile originals can jump far above the benchmark, including a $451,000 delivery-mileage sale.",
+    "sources": [
+      "Hagerty",
+      "Classic.com",
+      "Bring a Trailer",
+      "Broad Arrow",
+      "RM Sotheby's"
+    ],
+    "sourceLinks": [
+      {
+        "name": "Hagerty 1994 BMW 850CSi, Oct 2026 #3 Good",
+        "url": "https://www.hagerty.com/valuation-tools/bmw/850csi/1994/1994-bmw-850csi"
+      },
+      {
+        "name": "Hagerty valuation report PDF, 1994 BMW 850CSi, published 2025-07-22",
+        "url": "https://assets.ctfassets.net/x8mrk904j4k6/xVKMGLmSsPadGtJVDg1KY/275a7841ade9d9b792fa8529332d9f0c/1994_BMW_850CSi_2025-07-22.pdf"
+      },
+      {
+        "name": "Classic.com BMW 850CSi manual market",
+        "url": "https://www.classic.com/m/bmw/8-series/e31/850csi-manual/"
+      },
+      {
+        "name": "Bring a Trailer, sold $130,000 on 2026-12-20",
+        "url": "https://bringatrailer.com/listing/1994-bmw-850csi-57/"
+      }
+    ],
+    "comps": [
+      {
+        "price": 130000,
+        "currency": "USD",
+        "venue": "Bring a Trailer",
+        "date": "2026-12-20",
+        "detail": "1994 850CSi 6-speed, modified (Dinan and other changes), 52k mi, sold",
+        "url": "https://bringatrailer.com/listing/1994-bmw-850csi-57/"
+      },
+      {
+        "price": 451000,
+        "currency": "USD",
+        "venue": "Bring a Trailer",
+        "date": "about Oct 2026",
+        "detail": "1994 850CSi, original, 4k km (~2k mi), sold",
+        "url": "https://www.classic.com/m/bmw/8-series/e31/850csi-manual/"
+      },
+      {
+        "price": 131000,
+        "currency": "USD",
+        "venue": "Bring a Trailer",
+        "date": "about Jul 2026",
+        "detail": "1994 850CSi, original, 77k km (~47k mi), sold",
+        "url": "https://www.classic.com/m/bmw/8-series/e31/850csi-manual/"
+      }
+    ],
+    "valuationStatus": "verified",
+    "asOf": "2026-12"
+  },
+  "1999-nissan-skyline-gtr-v-spec": {
+    "driver": {
+      "min": 108600,
+      "max": 155000,
+      "label": "Current Hagerty #3 low through a higher-mileage US sale"
+    },
+    "good": {
+      "min": 155000,
+      "max": 199980,
+      "label": "Recent USD sales of 1999 V-Spec cars"
+    },
+    "concours": {
+      "min": 199980,
+      "max": 350000,
+      "label": "Low-mile original sale to Midnight Purple II sale"
+    },
+    "marketNote": "1999 R34 GT-R V-Spec cars are right-hand drive and became US-legal under the 25-year import rule in 2024. Hagerty's Oct 2026 #3 Good band ($108,600–$138,000, down 21.3% over the year) sits below Classic.com's V-Spec I benchmark of $195,079 and the September 2026 Bring a Trailer sale at $155,000. Midnight Purple II and very low-mile cars can sell far higher.",
+    "sources": [
+      "Hagerty",
+      "Classic.com",
+      "Bring a Trailer",
+      "Collecting Cars"
+    ],
+    "sourceLinks": [
+      {
+        "name": "Hagerty 1999 Nissan Skyline GT-R V-Spec, Oct 2026 #3 Good",
+        "url": "https://www.hagerty.com/valuation-tools/nissan/skyline/1999/1999-nissan-skyline-gt~r_v~spec"
+      },
+      {
+        "name": "Classic.com Nissan Skyline GT-R V-Spec I R34",
+        "url": "https://www.classic.com/m/nissan/skyline/r34/gt-r/v-spec-i/"
+      },
+      {
+        "name": "Bring a Trailer, sold $155,000 on 2026-09-01",
+        "url": "https://bringatrailer.com/listing/1999-nissan-skyline-gt-r-88/"
+      },
+      {
+        "name": "Hagerty valuation report PDF, 1999 Skyline GT-R V-Spec, published 2024-12-23",
+        "url": "https://assets.ctfassets.net/x8mrk904j4k6/2mPabBuX6IttLNvX6Ct3Dv/12d0eeb6e4afcec113ea83d8f37a9fc8/1999_Nissan_Skyline_2024-12-23.pdf"
+      }
+    ],
+    "comps": [
+      {
+        "price": 155000,
+        "currency": "USD",
+        "venue": "Bring a Trailer",
+        "date": "2026-09-01",
+        "detail": "1999 Skyline GT-R V-Spec, Bayside Blue, 113k km (~70k mi), US-imported 2026, sold",
+        "url": "https://bringatrailer.com/listing/1999-nissan-skyline-gt-r-88/"
+      },
+      {
+        "price": 199980,
+        "currency": "USD",
+        "venue": "Fixed-price sale recorded by Classic.com",
+        "date": "about Dec 2026",
+        "detail": "1999 V-Spec I, original, 32k km (~20k mi), sold",
+        "url": "https://www.classic.com/m/nissan/skyline/r34/gt-r/v-spec-i/"
+      },
+      {
+        "price": 350000,
+        "currency": "USD",
+        "venue": "Bring a Trailer",
+        "date": "2026-07-08",
+        "detail": "Midnight Purple II 1999 Skyline GT-R V-Spec, sold",
+        "url": null
+      }
+    ],
+    "valuationStatus": "verified",
+    "asOf": "2026-12"
+  },
+  "1994-mercedes-benz-e500": {
+    "driver": {
+      "min": 34000,
+      "max": 57100,
+      "label": "Higher-mileage and ordinary 1994 sales"
+    },
+    "good": {
+      "min": 37200,
+      "max": 87777,
+      "label": "Hagerty Oct 2026 #3 band through a clean 1994 sale"
+    },
+    "concours": {
+      "min": 177777,
+      "max": 190400,
+      "label": "Top recent 1994 USD sales"
+    },
+    "marketNote": "US-market 1992–93 cars were badged 500E, and 1994–95 cars were badged E500. Classic.com's benchmark is $54,917 for the 1992–1993 500E and $71,847 for the 1994–1995 E500. These cars are automatic. Limited editions and exceptional examples sit well above ordinary higher-mileage sales, which have traded in the $30,000s.",
+    "sources": [
+      "Hagerty",
+      "Classic.com",
+      "Bring a Trailer",
+      "Gooding Christie's",
+      "Broad Arrow"
+    ],
+    "sourceLinks": [
+      {
+        "name": "Classic.com Mercedes-Benz E500 W124 1994–1995",
+        "url": "https://www.classic.com/m/mercedes-benz/e/w124/sedan/e-500/"
+      },
+      {
+        "name": "Classic.com Mercedes-Benz 500E W124 1992–1993",
+        "url": "https://www.classic.com/m/mercedes-benz/e/w124/sedan/500-e/"
+      },
+      {
+        "name": "Hagerty 1994 Mercedes-Benz 500E, Oct 2026 #3 Good",
+        "url": "https://www.hagerty.com/valuation-tools/Mercedes~Benz/500E/1994/1994-Mercedes~Benz-500E"
+      }
+    ],
+    "comps": [
+      {
+        "price": 34000,
+        "currency": "USD",
+        "venue": "Bring a Trailer",
+        "date": "about Jul 2026",
+        "detail": "1994 E500, original, 152k mi, sold",
+        "url": "https://www.classic.com/m/mercedes-benz/e/w124/sedan/e-500/"
+      },
+      {
+        "price": 87777,
+        "currency": "USD",
+        "venue": "Bring a Trailer",
+        "date": "about Apr 2026",
+        "detail": "1994 E500, original, 107k mi, sold",
+        "url": "https://www.classic.com/m/mercedes-benz/e/w124/sedan/e-500/"
+      },
+      {
+        "price": 177777,
+        "currency": "USD",
+        "venue": "Bring a Trailer",
+        "date": "about Sep 2026",
+        "detail": "1994 E500, original, 105k km (~65k mi), sold",
+        "url": "https://www.classic.com/m/mercedes-benz/e/w124/sedan/e-500/"
+      },
+      {
+        "price": 190400,
+        "currency": "USD",
+        "venue": "Gooding Christie's",
+        "date": "about Aug 2026",
+        "detail": "1994 E500 Limited, original, sold",
+        "url": "https://www.classic.com/m/mercedes-benz/e/w124/sedan/e-500/"
+      }
+    ],
+    "valuationStatus": "verified",
+    "asOf": "2026-12"
+  },
+  "1992-lancia-delta-hf-integrale-evo": {
+    "driver": {
+      "min": 59000,
+      "max": 76000,
+      "label": "USD Evo I sales, including a modified car"
+    },
+    "good": {
+      "min": 70800,
+      "max": 108333,
+      "label": "Hagerty Oct 2026 #3 Good for 1993 Evoluzione I"
+    },
+    "concours": {
+      "min": 126500,
+      "max": 126500,
+      "label": "Low-mile Martini 5 sale"
+    },
+    "marketNote": "The 1992 car is the Evo I (Evoluzione). Classic.com's benchmark is $94,994 for the Evo I and $107,659 for the 1993–1995 Evo II. Hagerty's Oct 2026 #3 Good band is $70,800–$108,333 for the 1993 Evoluzione I and $86,733–$125,333 for the 1994 Evoluzione II.",
+    "sources": [
+      "Hagerty",
+      "Classic.com",
+      "Bring a Trailer",
+      "RM Sotheby's",
+      "Collecting Cars"
+    ],
+    "sourceLinks": [
+      {
+        "name": "Classic.com Lancia Delta HF Integrale Evo I",
+        "url": "https://www.classic.com/m/lancia/delta/1st-gen/hf-integrale-evo-i/"
+      },
+      {
+        "name": "Classic.com Lancia Delta HF Integrale Evo II",
+        "url": "https://www.classic.com/m/lancia/delta/1st-gen/hf-integrale-evo-ii/"
+      },
+      {
+        "name": "Hagerty 1993 Lancia Delta HF Evoluzione I",
+        "url": "https://www.hagerty.com/valuation-tools/lancia/delta/1993/1993-lancia-delta-hf_evoluzione_i"
+      },
+      {
+        "name": "Hagerty 1994 Lancia Delta HF Evoluzione II",
+        "url": "https://www.hagerty.com/valuation-tools/lancia/delta/1994/1994-lancia-delta-hf_evoluzione_ii"
+      }
+    ],
+    "comps": [
+      {
+        "price": 76000,
+        "currency": "USD",
+        "venue": "Bring a Trailer",
+        "date": "about Nov 2026",
+        "detail": "1993 Delta HF Integrale Evo I, original, 64k km (~40k mi), sold",
+        "url": "https://www.classic.com/m/lancia/delta/1st-gen/hf-integrale-evo-i/"
+      },
+      {
+        "price": 59000,
+        "currency": "USD",
+        "venue": "Bring a Trailer",
+        "date": "about Feb 2026",
+        "detail": "1992 Delta HF Integrale Evo I, original, 115k km (~71k mi), sold",
+        "url": "https://www.classic.com/m/lancia/delta/1st-gen/hf-integrale-evo-i/"
+      },
+      {
+        "price": 126500,
+        "currency": "USD",
+        "venue": "RM Sotheby's",
+        "date": "about Dec 2026",
+        "detail": "1991 Evo I Martini 5, original, 8k km (~5k mi), sold",
+        "url": "https://www.classic.com/m/lancia/delta/1st-gen/hf-integrale-evo-i/"
+      }
+    ],
+    "valuationStatus": "verified",
+    "asOf": "2026-12"
+  },
+  "1993-porsche-911-turbo-36": {
+    "driver": {
+      "min": 450000,
+      "max": 450000,
+      "label": "Lower end of recent USD sales"
+    },
+    "good": {
+      "min": 464614,
+      "max": 670500,
+      "label": "Classic.com benchmark through mid-pack original sales"
+    },
+    "concours": {
+      "min": 709000,
+      "max": 769666,
+      "label": "Top recent USD sales"
+    },
+    "marketNote": "Classic.com groups the 1993 and 1994 Turbo 3.6 together, and the cars traded there are manuals. USD sales in late 2026 ran from $450,000 to $769,666, with the Classic.com benchmark at $464,614.",
+    "sources": [
+      "Classic.com",
+      "Bring a Trailer",
+      "RM Sotheby's",
+      "Broad Arrow",
+      "Collecting Cars"
+    ],
+    "sourceLinks": [
+      {
+        "name": "Classic.com Porsche 911 Turbo 3.6 964 market",
+        "url": "https://www.classic.com/m/porsche/911/964/turbo-36/"
+      }
+    ],
+    "comps": [
+      {
+        "price": 602500,
+        "currency": "USD",
+        "venue": "Bring a Trailer",
+        "date": "about Nov 2026",
+        "detail": "1993 911 Turbo 3.6, original, 32k mi, sold",
+        "url": "https://www.classic.com/m/porsche/911/964/turbo-36/"
+      },
+      {
+        "price": 450000,
+        "currency": "USD",
+        "venue": "Bring a Trailer",
+        "date": "about Oct 2026",
+        "detail": "1994 911 Turbo 3.6, original, 27k mi, sold",
+        "url": "https://www.classic.com/m/porsche/911/964/turbo-36/"
+      },
+      {
+        "price": 769666,
+        "currency": "USD",
+        "venue": "Bring a Trailer",
+        "date": "about Aug 2026",
+        "detail": "1994 911 Turbo 3.6, original, 28k mi, sold",
+        "url": "https://www.classic.com/m/porsche/911/964/turbo-36/"
+      }
+    ],
+    "valuationStatus": "verified",
+    "asOf": "2026-12"
+  },
+  "1997-acura-honda-nsx": {
+    "driver": {
+      "min": 90000,
+      "max": 105000,
+      "label": "Automatic sale and higher-mileage manual"
+    },
+    "good": {
+      "min": 121010,
+      "max": 129000,
+      "label": "Recent manual NSX-T sales"
+    },
+    "concours": {
+      "min": 175000,
+      "max": 175000,
+      "label": "Low-mile manual sale"
+    },
+    "marketNote": "1997 was the first year of the 3.2-liter NSX and the 6-speed manual (NA2). Most 1997 cars on the market are NSX-T targas. Manual cars have sold around $105,000–$175,000, and a modified automatic sold for $90,000. Hagerty applies a 15% deduction for automatic cars.",
+    "sources": [
+      "Hagerty",
+      "Classic.com",
+      "Bring a Trailer"
+    ],
+    "sourceLinks": [
+      {
+        "name": "Hagerty 1997 Acura NSX, Oct 2026 #3 Good",
+        "url": "https://www.hagerty.com/valuation-tools/acura/nsx/1997/1997-acura-nsx-3.0l"
+      },
+      {
+        "name": "Classic.com 1997 Acura NSX NA2",
+        "url": "https://www.classic.com/m/acura/nsx/1st-gen/na2/year-1997"
+      },
+      {
+        "name": "Bring a Trailer NSX-T sold $121,010 on 2026-11-30",
+        "url": "https://bringatrailer.com/listing/1997-acura-nsx-t-32/"
+      },
+      {
+        "name": "Hagerty valuation report PDF, 1997 Acura NSX 3.2L, published 2025-03-13",
+        "url": "https://assets.ctfassets.net/x8mrk904j4k6/6zRc0HdbtflubF2538fBWV/546c236ffb866866d377b94b494b4e33/1997_Acura_NSX_2025-03-13.pdf"
+      }
+    ],
+    "comps": [
+      {
+        "price": 121010,
+        "currency": "USD",
+        "venue": "Bring a Trailer",
+        "date": "2026-11-30",
+        "detail": "1997 Acura NSX-T 6-speed, original, 57k mi, sold",
+        "url": "https://bringatrailer.com/listing/1997-acura-nsx-t-32/"
+      },
+      {
+        "price": 90000,
+        "currency": "USD",
+        "venue": "Bring a Trailer",
+        "date": "2026-10-09",
+        "detail": "1997 NSX-T, modified, automatic, 52k mi, sold",
+        "url": "https://www.classic.com/m/acura/nsx/1st-gen/na2/year-1997"
+      },
+      {
+        "price": 175000,
+        "currency": "USD",
+        "venue": "Bring a Trailer",
+        "date": "about Apr 2026",
+        "detail": "1997 NSX-T, original, manual, 27k mi, sold",
+        "url": "https://www.classic.com/m/acura/nsx/1st-gen/na2/year-1997"
+      }
+    ],
+    "valuationStatus": "verified",
+    "asOf": "2026-12"
+  },
+  "1994-toyota-supra-turbo": {
+    "driver": {
+      "min": 70000,
+      "max": 70000,
+      "label": "Modified/custom JDM sale"
+    },
+    "good": {
+      "min": 109162,
+      "max": 144000,
+      "label": "US/CA twin-turbo benchmark to a stock 6-speed sale"
+    },
+    "concours": {
+      "min": 144000,
+      "max": 155680,
+      "label": "Top recent 1994 original turbo sales"
+    },
+    "marketNote": "US 1994 turbo cars are badged Supra Turbo, while JDM twin-turbo cars are often listed as RZ. Stock, lower-mile 6-speed manual cars sit above modified, high-mile, or automatic examples. 2026 sales have run around $109,000–$156,000, and a modified 1994 turbo 6-speed sold for $140,000 on Bring a Trailer in December 2025.",
+    "sources": [
+      "Classic.com",
+      "Bring a Trailer",
+      "Hagerty",
+      "Cars & Bids"
+    ],
+    "sourceLinks": [
+      {
+        "name": "Hagerty 1994 Toyota Supra Mk IV Turbo, Oct 2026 #3 Good",
+        "url": "https://www.hagerty.com/valuation-tools/toyota/supra/1994/1994-toyota-supra-mk_iv_turbo"
+      },
+      {
+        "name": "Classic.com 1994 Toyota Supra",
+        "url": "https://www.classic.com/m/toyota/supra/year-1994"
+      },
+      {
+        "name": "Classic.com Toyota Supra Twin Turbo US/CA",
+        "url": "https://www.classic.com/m/toyota/supra/4th-gen/twin-turbo/"
+      },
+      {
+        "name": "Bring a Trailer modified 1994 Supra Turbo sold $140,000 on 2025-12-26",
+        "url": "https://bringatrailer.com/listing/1994-toyota-supra-203/"
+      }
+    ],
+    "comps": [
+      {
+        "price": 155680,
+        "currency": "USD",
+        "venue": "Auction recorded by Classic.com",
+        "date": "about Sep 2026",
+        "detail": "1994 Supra Turbo, original, manual, LHD, 49k mi, sold",
+        "url": "https://www.classic.com/m/toyota/supra/year-1994"
+      },
+      {
+        "price": 70000,
+        "currency": "USD",
+        "venue": "Bring a Trailer",
+        "date": "about Sep 2026",
+        "detail": "1994 Supra RZ, custom, manual, RHD, 163k km (~101k mi), sold",
+        "url": "https://www.classic.com/m/toyota/supra/year-1994"
+      },
+      {
+        "price": 144000,
+        "currency": "USD",
+        "venue": "Bring a Trailer",
+        "date": "2026-03-20",
+        "detail": "Original-owner 41k-mile 1994 Supra Turbo 6-speed, sold",
+        "url": null
+      },
+      {
+        "price": 140000,
+        "currency": "USD",
+        "venue": "Bring a Trailer",
+        "date": "2025-12-26",
+        "detail": "Modified 1994 Supra Turbo 6-speed, sold",
+        "url": "https://bringatrailer.com/listing/1994-toyota-supra-203/"
+      }
+    ],
+    "valuationStatus": "verified",
+    "asOf": "2026-12"
+  },
+  "1995-mazda-rx-7": {
+    "driver": {
+      "min": 27500,
+      "max": 38000,
+      "label": "Modified JDM and higher-mileage US sales"
+    },
+    "good": {
+      "min": 38000,
+      "max": 55555,
+      "label": "Higher-mileage original through a 52k-mile sale"
+    },
+    "concours": {
+      "min": 73505,
+      "max": 73505,
+      "label": "Low-mile US original sale"
+    },
+    "marketNote": "US-market left-hand-drive cars and JDM right-hand-drive cars trade at different levels. A modified Efini sold for $27,500, while a 19k-mile US original sold for $73,505. Stock, low-mile manuals sit at the top of the market.",
+    "sources": [
+      "Hagerty",
+      "Classic.com",
+      "Bring a Trailer",
+      "Cars & Bids"
+    ],
+    "sourceLinks": [
+      {
+        "name": "Hagerty 1995 Mazda RX-7, Oct 2026 #3 Good",
+        "url": "https://www.hagerty.com/valuation-tools/mazda/rx~7/1995/1995-mazda-rx~7"
+      },
+      {
+        "name": "Classic.com 1995 Mazda RX-7",
+        "url": "https://www.classic.com/m/mazda/rx-7/year-1995/"
+      },
+      {
+        "name": "Classic.com Mazda RX-7 base US & CA FD",
+        "url": "https://www.classic.com/m/mazda/rx-7/3rd-gen/base-model/"
+      },
+      {
+        "name": "Bring a Trailer 1995 RX-7 sold $55,555 on 2025-12-28",
+        "url": "https://bringatrailer.com/listing/1995-mazda-rx-7-us-can-9/"
+      }
+    ],
+    "comps": [
+      {
+        "price": 73505,
+        "currency": "USD",
+        "venue": "Bring a Trailer",
+        "date": "about Oct 2026",
+        "detail": "1995 RX-7, original, manual, LHD, 19k mi, sold",
+        "url": "https://www.classic.com/m/mazda/rx-7/year-1995/"
+      },
+      {
+        "price": 38000,
+        "currency": "USD",
+        "venue": "Cars & Bids",
+        "date": "about Apr 2026",
+        "detail": "1995 RX-7, original, manual, LHD, 104k mi, sold",
+        "url": "https://www.classic.com/m/mazda/rx-7/year-1995/"
+      },
+      {
+        "price": 55555,
+        "currency": "USD",
+        "venue": "Bring a Trailer",
+        "date": "2025-12-28",
+        "detail": "27-years-owned 1995 RX-7 5-speed, sold",
+        "url": "https://bringatrailer.com/listing/1995-mazda-rx-7-us-can-9/"
+      },
+      {
+        "price": 27500,
+        "currency": "USD",
+        "venue": "Bring a Trailer",
+        "date": "about May 2026",
+        "detail": "1995 Efini RX-7, modified, manual, RHD, sold",
+        "url": "https://www.classic.com/m/mazda/rx-7/year-1995/"
+      }
+    ],
+    "valuationStatus": "verified",
+    "asOf": "2026-12"
+  },
+  "1987-buick-gnx": {
+    "driver": {
+      "min": 192500,
+      "max": 192500,
+      "label": "Lower recent original sale"
+    },
+    "good": {
+      "min": 152000,
+      "max": 225000,
+      "label": "Hagerty Oct 2026 #3 band through a modified low-mile sale"
+    },
+    "concours": {
+      "min": 243096,
+      "max": 427000,
+      "label": "Low-mile sale to 30-mile sale"
+    },
+    "marketNote": "547 GNX cars were built, all automatic. Hagerty's Oct 2026 #3 Good band is $152,000–$196,667, in line with the Classic.com benchmark of $191,386. Delivery-mileage cars have sold much higher, including $427,000 for a 30-mile example.",
+    "sources": [
+      "Hagerty",
+      "Classic.com",
+      "Bring a Trailer",
+      "Mecum"
+    ],
+    "sourceLinks": [
+      {
+        "name": "Hagerty 1987 Buick Regal GNX, Oct 2026 #3 Good",
+        "url": "https://www.hagerty.com/valuation-tools/buick/regal/1987/1987-buick-regal-gnx"
+      },
+      {
+        "name": "Classic.com Buick GNX market",
+        "url": "https://www.classic.com/m/buick/regal/2nd-gen/gnx/"
+      },
+      {
+        "name": "Bring a Trailer 30-mile GNX sold $427,000 on 2026-09-24",
+        "url": "https://bringatrailer.com/listing/1987-buick-gnx-70/"
+      },
+      {
+        "name": "Hagerty valuation report PDF, 1987 Buick Regal GNX, published 2025-10-01",
+        "url": "https://assets.ctfassets.net/x8mrk904j4k6/23FIiw09yonSTNQ820kixs/f4a221cab03a16656c4c6dec754a9652/Vehicle_Valuation_Report_-_1987_Buick_Regal_GNX.pdf"
+      }
+    ],
+    "comps": [
+      {
+        "price": 427000,
+        "currency": "USD",
+        "venue": "Bring a Trailer",
+        "date": "2026-09-24",
+        "detail": "30-mile 1987 GNX #450 of 547, original, sold",
+        "url": "https://bringatrailer.com/listing/1987-buick-gnx-70/"
+      },
+      {
+        "price": 225000,
+        "currency": "USD",
+        "venue": "Bring a Trailer",
+        "date": "2026-07-06",
+        "detail": "1987 GNX, modified, 8k mi, sold",
+        "url": "https://www.classic.com/m/buick/regal/2nd-gen/gnx/"
+      },
+      {
+        "price": 192500,
+        "currency": "USD",
+        "venue": "Mecum",
+        "date": "about Jan 2026",
+        "detail": "1987 GNX, original, 5k mi, sold",
+        "url": "https://www.classic.com/m/buick/regal/2nd-gen/gnx/"
+      }
+    ],
+    "valuationStatus": "verified",
+    "asOf": "2026-12"
+  },
+  "1996-dodge-viper-gts": {
+    "driver": {
+      "min": 40250,
+      "max": 76500,
+      "label": "Modified sales"
+    },
+    "good": {
+      "min": 71000,
+      "max": 89100,
+      "label": "Original sales around the current Hagerty #3 band"
+    },
+    "concours": {
+      "min": 93500,
+      "max": 108888,
+      "label": "Low-mile original sales"
+    },
+    "marketNote": "1996 was the first year of the GTS coupe, typically Viper GTS Blue with white stripes, and these cars are manuals. Modified cars have sold as low as $40,250, while low-mile originals have reached $108,888.",
+    "sources": [
+      "Hagerty",
+      "Classic.com",
+      "Bring a Trailer",
+      "Mecum",
+      "Cars & Bids"
+    ],
+    "sourceLinks": [
+      {
+        "name": "Hagerty 1996 Dodge Viper GTS, Oct 2026 #3 Good",
+        "url": "https://www.hagerty.com/valuation-tools/dodge/viper/1996/1996-dodge-viper-gts"
+      },
+      {
+        "name": "Classic.com 1996 Dodge Viper GTS",
+        "url": "https://www.classic.com/m/dodge/viper/2nd-gen/gts/year-1996/"
+      },
+      {
+        "name": "Bring a Trailer sold $76,500 on 2026-11-02",
+        "url": "https://bringatrailer.com/listing/1996-dodge-viper-gts-56/"
+      }
+    ],
+    "comps": [
+      {
+        "price": 76500,
+        "currency": "USD",
+        "venue": "Bring a Trailer",
+        "date": "2026-11-02",
+        "detail": "Original-owner 1996 Viper GTS, modified, 53k mi, Viper GTS Blue with white stripes, sold",
+        "url": "https://bringatrailer.com/listing/1996-dodge-viper-gts-56/"
+      },
+      {
+        "price": 84500,
+        "currency": "USD",
+        "venue": "Bring a Trailer",
+        "date": "about Oct 2026",
+        "detail": "1996 GTS, original, 12k mi, sold",
+        "url": "https://www.classic.com/m/dodge/viper/2nd-gen/gts/year-1996/"
+      },
+      {
+        "price": 108888,
+        "currency": "USD",
+        "venue": "Bring a Trailer",
+        "date": "about Mar 2026",
+        "detail": "1996 GTS, original, 8k mi, sold",
+        "url": "https://www.classic.com/m/dodge/viper/2nd-gen/gts/year-1996/"
+      }
+    ],
+    "valuationStatus": "verified",
+    "asOf": "2026-12"
+  },
+  "1991-gmc-syclone": {
+    "driver": {
+      "min": 15000,
+      "max": 31000,
+      "label": "Hagerty July 2026 #4 through higher-mile sales"
+    },
+    "good": {
+      "min": 23400,
+      "max": 43971,
+      "label": "Hagerty Oct 2026 #3 band through the Classic.com benchmark"
+    },
+    "concours": {
+      "min": 66599,
+      "max": 81700,
+      "label": "Low-mile sales through July 2026 Hagerty #1"
+    },
+    "marketNote": "Syclones are automatic, turbocharged, all-wheel-drive pickups. The Classic.com benchmark is $43,971. Recent sales run from the mid-$20,000s for higher-mile or modified trucks to $75,000 for an 11k-mile original. Marlboro editions carry a premium.",
+    "sources": [
+      "Hagerty",
+      "Classic.com",
+      "Bring a Trailer"
+    ],
+    "sourceLinks": [
+      {
+        "name": "Hagerty 1991 GMC Syclone, Oct 2026 #3 Good",
+        "url": "https://www.hagerty.com/valuation-tools/gmc/syclone/1991/1991-gmc-syclone-marlboro"
+      },
+      {
+        "name": "Hagerty valuation report PDF, 1991 GMC Syclone, published 2026-07-01",
+        "url": "https://assets.ctfassets.net/x8mrk904j4k6/6ASxjxa6RFeEWFGczlJuut/0437c6f5421e9d190c7032df75ceb0ef/Vehicle_Valuation_Report_-_1991_GMC_Syclone.pdf"
+      },
+      {
+        "name": "Classic.com GMC Syclone market",
+        "url": "https://www.classic.com/m/gmc/syclone/"
+      },
+      {
+        "name": "Bring a Trailer sold $26,000 on 2026-12-17",
+        "url": "https://bringatrailer.com/listing/1991-gmc-syclone-136/"
+      }
+    ],
+    "comps": [
+      {
+        "price": 26000,
+        "currency": "USD",
+        "venue": "Bring a Trailer",
+        "date": "2026-12-17",
+        "detail": "No Reserve 50k-mile 1991 Syclone, modified, sold",
+        "url": "https://bringatrailer.com/listing/1991-gmc-syclone-136/"
+      },
+      {
+        "price": 43000,
+        "currency": "USD",
+        "venue": "Bring a Trailer",
+        "date": "about Dec 2026",
+        "detail": "1991 Syclone, original, 21k mi, sold",
+        "url": "https://www.classic.com/m/gmc/syclone/"
+      },
+      {
+        "price": 75000,
+        "currency": "USD",
+        "venue": "Bring a Trailer",
+        "date": "about Oct 2026",
+        "detail": "1991 Syclone, original, 11k mi, sold",
+        "url": "https://www.classic.com/m/gmc/syclone/"
+      }
+    ],
+    "valuationStatus": "verified",
+    "asOf": "2026-12"
+  }
+}

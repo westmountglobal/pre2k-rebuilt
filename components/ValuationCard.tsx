@@ -26,10 +26,7 @@ export function ValuationCard({ car }: { car: CarRecord }) {
             <dt className="text-xs tracking-[0.16em] text-[#a8b0ba] uppercase">{label}</dt>
             <dd className="mt-2 text-lg text-white">{formatUsdRange(range)}</dd>
             {range ? (
-              <>
-                <p className="mt-2 text-sm leading-6 text-[#c9c3b8]">{range.label}</p>
-                <p className="mt-1 text-xs leading-5 text-[#8b929c]">{range.basis}</p>
-              </>
+              <p className="mt-2 text-sm leading-6 text-[#c9c3b8]">{range.label}</p>
             ) : null}
           </div>
         ))}
@@ -43,13 +40,6 @@ export function ValuationCard({ car }: { car: CarRecord }) {
         <p className="mt-3 text-xs leading-5 text-[#8b929c]">
           Sources: {car.market.sources.join(", ")}
         </p>
-      ) : null}
-      {!pending && car.market.caveats.length > 0 ? (
-        <ul className="mt-3 list-disc space-y-1 pl-4 text-xs leading-5 text-[#8b929c]">
-          {car.market.caveats.map((caveat) => (
-            <li key={caveat}>{caveat}</li>
-          ))}
-        </ul>
       ) : null}
       {!pending && car.market.comps.length > 0 ? (
         <div className="mt-4 space-y-2">
@@ -65,9 +55,7 @@ export function ValuationCard({ car }: { car: CarRecord }) {
                       Source
                     </a>
                   </>
-                ) : (
-                  " Listing URL not confirmed."
-                )}
+                ) : null}
               </li>
             ))}
           </ul>

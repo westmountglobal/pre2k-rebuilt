@@ -40,7 +40,6 @@ export interface UsdRange {
   min: number;
   max: number;
   label: string;
-  basis: string;
 }
 
 export interface MarketSourceLink {
@@ -64,7 +63,6 @@ export interface MarketRecord {
   marketNote: string | null;
   sources: string[];
   sourceLinks: MarketSourceLink[];
-  caveats: string[];
   comps: MarketComp[];
   valuationStatus: ValuationStatus;
   asOf: string | null;
