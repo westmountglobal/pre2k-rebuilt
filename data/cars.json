@@ -14,14 +14,14 @@
       "status": "featured",
       "statusLabel": "Featured Drop",
       "engine": "2.5L inline-4 16-valve (M102)",
-      "factoryHp": 235,
-      "factoryHpUnit": "PS",
-      "factoryHpDisplay": "235 PS",
+      "factoryHp": 232,
+      "factoryHpUnit": "hp",
+      "factoryHpDisplay": "232 hp",
       "productionVolume": 502,
       "productionNote": "Homologation run, 1990",
       "drivetrain": "Rear-wheel drive",
       "transmission": "5-speed manual",
-      "summary": "The last and most extreme W201 homologation sedan: flared arches, a tall rear wing, and a 2.5-litre 16-valve built for the DTM.",
+      "summary": "The last and most extreme W201 homologation sedan: flared arches, a tall rear wing, and a 2.5-liter 16-valve built for the DTM.",
       "heroImage": "/wallpapers/1990-mercedes-190e-evo2/spec02_desktop_2560x1440.png",
       "cardImage": "/wallpapers/1990-mercedes-190e-evo2/spec02_card_1080x1350.jpg",
       "specs": [
@@ -173,7 +173,7 @@
             "currency": "USD",
             "venue": "Bring a Trailer",
             "date": "2026-11-17",
-            "detail": "1990 190E 2.5-16 Evolution II, original, 116k km (~72k mi), sold",
+            "detail": "1990 190E 2.5-16 Evolution II, original, 72k mi, sold",
             "url": "https://bringatrailer.com/listing/1990-mercedes-benz-190e-2-5-16-evolution-ii-18/"
           },
           {
@@ -181,7 +181,7 @@
             "currency": "USD",
             "venue": "Bring a Trailer",
             "date": "about Sep 2026",
-            "detail": "1990 Evolution II, original, 59k km (~36k mi), sold",
+            "detail": "1990 Evolution II, original, 36k mi, sold",
             "url": "https://www.classic.com/m/mercedes-benz/190/190-e-25-16-evolution-ii/"
           },
           {
@@ -189,7 +189,7 @@
             "currency": "USD",
             "venue": "Bring a Trailer",
             "date": "about Aug 2026",
-            "detail": "1990 Evolution II, original, 49k km (~30k mi), sold",
+            "detail": "1990 Evolution II, original, 30k mi, sold",
             "url": "https://www.classic.com/m/mercedes-benz/190/190-e-25-16-evolution-ii/"
           }
         ],
@@ -200,7 +200,7 @@
         "dek": "A 502-car homologation sedan that still reads as a touring car with number plates.",
         "history": [
           "Mercedes-Benz built the 190E 2.5-16 Evolution II to keep the W201 competitive in the Deutsche Tourenwagen Meisterschaft. The road car exists because the rulebook demanded a production counterpart: 502 examples, completed in 1990, each carrying the wider arches, adjustable front splitter, and the tall rear wing that made the Evo II unmistakable beside an ordinary 190E.",
-          "Under the bonnet sits the 2.5-litre 16-valve four, developed with Cosworth’s cylinder-head work and tuned to 235 PS. The car is rear-drive, five-speed, and deliberately narrow in character: short wheelbase, high-revving engine, and a chassis that rewards precision more than theatre. Collectors treat it as the closing chapter of the 190E Cosworth line and as one of the last compact Mercedes built around a racing homologation brief.",
+          "Under the bonnet sits the 2.5-liter 16-valve four, developed with Cosworth’s cylinder-head work and tuned to 232 hp. The car is rear-drive, five-speed, and deliberately narrow in character: short wheelbase, high-revving engine, and a chassis that rewards precision more than theatre. Collectors treat it as the closing chapter of the 190E Cosworth line and as one of the last compact Mercedes built around a racing homologation brief.",
           "Pre2K Rebuilt treats the Evo II as a silhouette first. The arches, the wing, and the upright greenhouse stay. The reinterpretation lives in finish, wheel design, and a darker studio light."
         ],
         "factorySpecs": [
@@ -210,15 +210,15 @@
           },
           {
             "label": "Engine",
-            "value": "2,463 cc inline-4, 16-valve"
+            "value": "2.5-liter inline-4, 16-valve"
           },
           {
             "label": "Power",
-            "value": "235 PS (173 kW) at 7,200 rpm"
+            "value": "232 hp at 7,200 rpm"
           },
           {
             "label": "Torque",
-            "value": "245 Nm at 5,000 rpm"
+            "value": "181 lb-ft at 5,000 rpm"
           },
           {
             "label": "Gearbox",
@@ -229,12 +229,12 @@
             "value": "Rear-wheel drive"
           },
           {
-            "label": "0–100 km/h",
+            "label": "0–62 mph",
             "value": "approx. 7.1 s (factory figure)"
           },
           {
             "label": "Top speed",
-            "value": "approx. 250 km/h"
+            "value": "approx. 155 mph"
           },
           {
             "label": "Production",
@@ -267,9 +267,9 @@
       "status": "featured",
       "statusLabel": "Featured Drop",
       "engine": "5.6L V12 (S70B56)",
-      "factoryHp": 380,
-      "factoryHpUnit": "PS",
-      "factoryHpDisplay": "380 PS",
+      "factoryHp": 375,
+      "factoryHpUnit": "hp",
+      "factoryHpDisplay": "375 hp",
       "productionVolume": 1510,
       "productionNote": "850CSi total, 1992–1996",
       "drivetrain": "Rear-wheel drive",
@@ -443,7 +443,7 @@
             "currency": "USD",
             "venue": "Bring a Trailer",
             "date": "about Oct 2026",
-            "detail": "1994 850CSi, original, 4k km (~2k mi), sold",
+            "detail": "1994 850CSi, original, 2k mi, sold",
             "url": "https://www.classic.com/m/bmw/8-series/e31/850csi-manual/"
           },
           {
@@ -451,7 +451,7 @@
             "currency": "USD",
             "venue": "Bring a Trailer",
             "date": "about Jul 2026",
-            "detail": "1994 850CSi, original, 77k km (~47k mi), sold",
+            "detail": "1994 850CSi, original, 47k mi, sold",
             "url": "https://www.classic.com/m/bmw/8-series/e31/850csi-manual/"
           }
         ],
@@ -459,9 +459,9 @@
         "asOf": "2026-12"
       },
       "article": {
-        "dek": "The E31 at full factory intent: a 5.6-litre V12, a six-speed manual, and 1,510 cars.",
+        "dek": "The E31 at full factory intent: a 5.6-liter V12, a six-speed manual, and 1,510 cars.",
         "history": [
-          "The 8 Series arrived as BMW’s technology flagship: pop-up lamps, a long bonnet, and a cabin built around high-speed travel. The 850CSi is the version enthusiasts still name first. BMW M fitted the S70B56, a 5.6-litre V12 rated at 380 PS, and paired it with a six-speed manual. Production ran from 1992 to 1996 and stopped at 1,510 cars.",
+          "The 8 Series arrived as BMW’s technology flagship: pop-up lamps, a long bonnet, and a cabin built around high-speed travel. The 850CSi is the version enthusiasts still name first. BMW M fitted the S70B56, a 5.6-liter V12 rated at 375 hp, and paired it with a six-speed manual. Production ran from 1992 to 1996 and stopped at 1,510 cars.",
           "Where a standard 850i can feel like a heavy luxury coupe, the CSi was specified as the driver’s car in the range: firmer suspension, quicker steering, and an engine that prefers to be worked rather than left in a tall gear. It remains a grand tourer, not a homologation special, and that is the point. The silhouette is formal. The mechanical specification is not.",
           "The 1994 CSi sits in the middle of the production run. Pre2K Rebuilt keeps the E31’s long deck and slim glasshouse, then rebuilds the finish around dark paint, mesh or monoblock wheels, and studio light that belongs to a night garage rather than a period brochure."
         ],
@@ -472,15 +472,15 @@
           },
           {
             "label": "Engine",
-            "value": "5,576 cc V12, S70B56"
+            "value": "5.6-liter V12, S70B56"
           },
           {
             "label": "Power",
-            "value": "380 PS (280 kW) at 5,300 rpm"
+            "value": "375 hp at 5,300 rpm"
           },
           {
             "label": "Torque",
-            "value": "550 Nm at 4,000 rpm"
+            "value": "406 lb-ft at 4,000 rpm"
           },
           {
             "label": "Gearbox",
@@ -491,12 +491,12 @@
             "value": "Rear-wheel drive"
           },
           {
-            "label": "0–100 km/h",
+            "label": "0–62 mph",
             "value": "approx. 6.0 s (factory figure)"
           },
           {
             "label": "Top speed",
-            "value": "250 km/h, electronically limited"
+            "value": "155 mph, electronically limited"
           },
           {
             "label": "Production",
@@ -529,9 +529,9 @@
       "status": "featured",
       "statusLabel": "Featured Drop",
       "engine": "2.6L twin-turbo inline-6 (RB26DETT)",
-      "factoryHp": 280,
-      "factoryHpUnit": "PS",
-      "factoryHpDisplay": "280 PS",
+      "factoryHp": 276,
+      "factoryHpUnit": "hp",
+      "factoryHpDisplay": "276 hp",
       "productionVolume": 11578,
       "productionNote": "BNR34 GT-R total, 1999–2002; V-Spec is a factory trim within that run",
       "drivetrain": "ATTESA E-TS all-wheel drive",
@@ -696,7 +696,7 @@
             "currency": "USD",
             "venue": "Bring a Trailer",
             "date": "2026-09-01",
-            "detail": "1999 Skyline GT-R V-Spec, Bayside Blue, 113k km (~70k mi), US-imported 2026, sold",
+            "detail": "1999 Skyline GT-R V-Spec, Bayside Blue, 70k mi, US-imported 2026, sold",
             "url": "https://bringatrailer.com/listing/1999-nissan-skyline-gt-r-88/"
           },
           {
@@ -704,7 +704,7 @@
             "currency": "USD",
             "venue": "Fixed-price sale recorded by Classic.com",
             "date": "about Dec 2026",
-            "detail": "1999 V-Spec I, original, 32k km (~20k mi), sold",
+            "detail": "1999 V-Spec I, original, 20k mi, sold",
             "url": "https://www.classic.com/m/nissan/skyline/r34/gt-r/v-spec-i/"
           },
           {
@@ -722,7 +722,7 @@
       "article": {
         "dek": "The last Skyline GT-R of the twentieth century: RB26, ATTESA, and a V-Spec chassis in three studio finishes.",
         "history": [
-          "Nissan launched the R34 Skyline GT-R in 1999 as the successor to the R33. The BNR34 kept the RB26DETT twin-turbo inline-six, officially rated at 280 PS under the period gentleman’s agreement, and the ATTESA E-TS all-wheel-drive system. The V-Spec added a firmer chassis, revised aerodynamics, and, on later cars, the ATTESA E-TS Pro hardware that serious drivers still specify by name.",
+          "Nissan launched the R34 Skyline GT-R in 1999 as the successor to the R33. The BNR34 kept the RB26DETT twin-turbo inline-six, officially rated at 276 hp under the period gentleman’s agreement, and the ATTESA E-TS all-wheel-drive system. The V-Spec added a firmer chassis, revised aerodynamics, and, on later cars, the ATTESA E-TS Pro hardware that serious drivers still specify by name.",
           "Total BNR34 GT-R production across 1999–2002 is widely documented at 11,578 cars. The V-Spec is a factory trim inside that run, not a separate model line.",
           "Pre2K Rebuilt keeps the BNR34 nose, the wide rear, and the V-Spec stance, then rebuilds the finish around midnight purple, jet black, and stealth graphite, with bronze wheels and studio light that belongs to a night garage rather than a period brochure."
         ],
@@ -733,15 +733,15 @@
           },
           {
             "label": "Engine",
-            "value": "2,568 cc twin-turbo inline-6, RB26DETT"
+            "value": "2.6-liter twin-turbo inline-6, RB26DETT"
           },
           {
             "label": "Power",
-            "value": "280 PS (206 kW) at 6,800 rpm, official rating"
+            "value": "276 hp at 6,800 rpm, official rating"
           },
           {
             "label": "Torque",
-            "value": "392 Nm at 4,400 rpm"
+            "value": "289 lb-ft at 4,400 rpm"
           },
           {
             "label": "Gearbox",
@@ -785,7 +785,7 @@
       "continent": "Europe",
       "status": "featured",
       "statusLabel": "Featured Drop",
-      "engine": "5.2-litre V12",
+      "engine": "5.2-liter V12",
       "factoryHp": null,
       "factoryHpUnit": "hp",
       "factoryHpDisplay": "",
@@ -929,7 +929,7 @@
           },
           {
             "label": "Engine",
-            "value": "Mid-mounted, longitudinal 5.2-litre V12, four valves per cylinder"
+            "value": "Mid-mounted, longitudinal 5.2-liter V12, four valves per cylinder"
           },
           {
             "label": "Fuel system",
@@ -950,14 +950,14 @@
       "chassis": "W124",
       "continent": "Europe",
       "engine": "5.0L V8 (M119)",
-      "factoryHp": 326,
-      "factoryHpUnit": "PS",
-      "factoryHpDisplay": "326 PS",
+      "factoryHp": 322,
+      "factoryHpUnit": "hp",
+      "factoryHpDisplay": "322 hp",
       "productionVolume": 10479,
       "productionNote": "500E / E500 total, 1990–1995",
       "drivetrain": "Rear-wheel drive",
       "transmission": "4-speed automatic",
-      "summary": "Porsche-assembled wide-body sleeper: a 5.0-litre V8 in a W124 that still looks like a taxi until the arches give it away.",
+      "summary": "Porsche-assembled wide-body sleeper: a 5.0-liter V8 in a W124 that still looks like a taxi until the arches give it away.",
       "status": "preview",
       "statusLabel": "Preview Drop",
       "heroImage": "/wallpapers/1994-mercedes-benz-e500/spec02_front_desktop_2560x1440.png",
@@ -1132,7 +1132,7 @@
             "currency": "USD",
             "venue": "Bring a Trailer",
             "date": "about Sep 2026",
-            "detail": "1994 E500, original, 105k km (~65k mi), sold",
+            "detail": "1994 E500, original, 65k mi, sold",
             "url": "https://www.classic.com/m/mercedes-benz/e/w124/sedan/e-500/"
           },
           {
@@ -1148,10 +1148,10 @@
         "asOf": "2026-12"
       },
       "article": {
-        "dek": "Porsche-assembled wide-body sleeper: a 5.0-litre V8 in a W124 that still looks like a taxi until the arches give it away.",
+        "dek": "Porsche-assembled wide-body sleeper: a 5.0-liter V8 in a W124 that still looks like a taxi until the arches give it away.",
         "history": [
-          "Built through a joint engineering program between Mercedes-Benz and Porsche, the W124 500E — renamed E500 for the 1994 and 1995 model years — remains one of the most discreet performance sedans of the 1990s. Final assembly took place at Porsche's Zuffenhausen plant, where each body shell was widened to clear broader front and rear tracks and accommodate the 4,973 cc M119 quad-cam V8 borrowed from the R129 500SL.",
-          "In 1994 specification, the E500 delivered 326 PS to the rear wheels through a four-speed automatic transmission. Across the entire 1990–1995 run, combined 500E and E500 production totaled 10,479 cars. To the untrained eye, it read like an understated executive W124; only the flared wheel arches, lower stance, and deeper front valance hinted at its autobahn pace.",
+          "Built through a joint engineering program between Mercedes-Benz and Porsche, the W124 500E — renamed E500 for the 1994 and 1995 model years — remains one of the most discreet performance sedans of the 1990s. Final assembly took place at Porsche's Zuffenhausen plant, where each body shell was widened to clear broader front and rear tracks and accommodate the 5.0-liter M119 quad-cam V8 borrowed from the R129 500SL.",
+          "In 1994 specification, the E500 delivered 322 hp to the rear wheels through a four-speed automatic transmission. Across the entire 1990–1995 run, combined 500E and E500 production totaled 10,479 cars. To the untrained eye, it read like an understated executive W124; only the flared wheel arches, lower stance, and deeper front valance hinted at its autobahn pace.",
           "This Pre2K Rebuilt drop explores three directions on the 1994 E500 silhouette: two restrained OEM+ studies in Blue-Black Metallic and Brilliant Silver, alongside a widebody Amethyst Violet concept on deep-dish forged mesh wheels."
         ],
         "factorySpecs": [
@@ -1161,11 +1161,11 @@
           },
           {
             "label": "Engine",
-            "value": "4,973 cc V8, M119"
+            "value": "5.0-liter V8, M119"
           },
           {
             "label": "Power",
-            "value": "326 PS"
+            "value": "322 hp"
           },
           {
             "label": "Assembly",
@@ -1199,19 +1199,128 @@
       "chassis": "831",
       "continent": "Europe",
       "engine": "2.0L turbo inline-4",
-      "factoryHp": 210,
-      "factoryHpUnit": "PS",
-      "factoryHpDisplay": "210 PS",
+      "factoryHp": 207,
+      "factoryHpUnit": "hp",
+      "factoryHpDisplay": "207 hp",
       "productionVolume": 5000,
       "productionNote": "Integrale Evoluzione, commonly cited run of about 5,000",
       "drivetrain": "Permanent all-wheel drive",
       "transmission": "5-speed manual",
       "summary": "Box-flare rally homologation: a turbo four, permanent four-wheel drive, and the Evoluzione body that closed Lancia’s Group A story.",
-      "status": "upcoming",
-      "statusLabel": "Upcoming Drop",
-      "heroImage": null,
-      "cardImage": null,
-      "specs": [],
+      "status": "preview",
+      "statusLabel": "Preview Drop",
+      "heroImage": "/wallpapers/1992-lancia-delta-hf-integrale-evo/spec02_front_desktop_2560x1440.png",
+      "cardImage": "/wallpapers/1992-lancia-delta-hf-integrale-evo/spec02_front_card_1080x1350.jpg",
+      "specs": [
+        {
+          "id": "spec-01",
+          "label": "SPEC 01",
+          "name": "Obsidian Black Bronze Forged",
+          "finish": "Gloss obsidian black with the factory Evo body and roof spoiler",
+          "wheels": "Satin bronze forged 5-spoke wheels",
+          "details": "Subtle front lip.",
+          "sizes": {
+            "desktop": "/wallpapers/1992-lancia-delta-hf-integrale-evo/spec01_front_desktop_2560x1440.png",
+            "mobile": "/wallpapers/1992-lancia-delta-hf-integrale-evo/spec01_front_mobile_1080x1920.png",
+            "socialSquareOr4x5": "/wallpapers/1992-lancia-delta-hf-integrale-evo/spec01_front_card_1080x1350.jpg",
+            "ogThumb": "/wallpapers/1992-lancia-delta-hf-integrale-evo/spec01_front_og_1200x630.jpg"
+          },
+          "downloads": {
+            "desktop": "spec01_front_desktop_2560x1440.png",
+            "mobile": "spec01_front_mobile_1080x1920.png",
+            "socialSquareOr4x5": "spec01_front_card_1080x1350.jpg",
+            "ogThumb": "spec01_front_og_1200x630.jpg"
+          },
+          "angles": {
+            "front": {
+              "album": "/wallpapers/1992-lancia-delta-hf-integrale-evo/spec01_front_4x5.jpg",
+              "thumb": "/wallpapers/1992-lancia-delta-hf-integrale-evo/spec01_front_thumb_720.jpg"
+            },
+            "side": {
+              "album": "/wallpapers/1992-lancia-delta-hf-integrale-evo/spec01_side_4x5.jpg",
+              "thumb": "/wallpapers/1992-lancia-delta-hf-integrale-evo/spec01_side_thumb_720.jpg",
+              "wallpaperPrefix": "spec01_side"
+            },
+            "rear": {
+              "album": "/wallpapers/1992-lancia-delta-hf-integrale-evo/spec01_rear_4x5.jpg",
+              "thumb": "/wallpapers/1992-lancia-delta-hf-integrale-evo/spec01_rear_thumb_720.jpg",
+              "wallpaperPrefix": "spec01_rear"
+            }
+          }
+        },
+        {
+          "id": "spec-02",
+          "label": "SPEC 02",
+          "name": "Pearl White Mesh",
+          "finish": "Traditional pearl white with the same light-touch treatment",
+          "wheels": "Silver cross-lace mesh wheels with a polished lip and bronze calipers",
+          "details": "",
+          "sizes": {
+            "desktop": "/wallpapers/1992-lancia-delta-hf-integrale-evo/spec02_front_desktop_2560x1440.png",
+            "mobile": "/wallpapers/1992-lancia-delta-hf-integrale-evo/spec02_front_mobile_1080x1920.png",
+            "socialSquareOr4x5": "/wallpapers/1992-lancia-delta-hf-integrale-evo/spec02_front_card_1080x1350.jpg",
+            "ogThumb": "/wallpapers/1992-lancia-delta-hf-integrale-evo/spec02_front_og_1200x630.jpg"
+          },
+          "downloads": {
+            "desktop": "spec02_front_desktop_2560x1440.png",
+            "mobile": "spec02_front_mobile_1080x1920.png",
+            "socialSquareOr4x5": "spec02_front_card_1080x1350.jpg",
+            "ogThumb": "spec02_front_og_1200x630.jpg"
+          },
+          "angles": {
+            "front": {
+              "album": "/wallpapers/1992-lancia-delta-hf-integrale-evo/spec02_front_4x5.jpg",
+              "thumb": "/wallpapers/1992-lancia-delta-hf-integrale-evo/spec02_front_thumb_720.jpg"
+            },
+            "side": {
+              "album": "/wallpapers/1992-lancia-delta-hf-integrale-evo/spec02_side_4x5.jpg",
+              "thumb": "/wallpapers/1992-lancia-delta-hf-integrale-evo/spec02_side_thumb_720.jpg",
+              "wallpaperPrefix": "spec02_side"
+            },
+            "rear": {
+              "album": "/wallpapers/1992-lancia-delta-hf-integrale-evo/spec02_rear_4x5.jpg",
+              "thumb": "/wallpapers/1992-lancia-delta-hf-integrale-evo/spec02_rear_thumb_720.jpg",
+              "wallpaperPrefix": "spec02_rear"
+            }
+          }
+        },
+        {
+          "id": "spec-03",
+          "label": "SPEC 03",
+          "name": "Rosso Corsa GT",
+          "finish": "Rare vivid Rosso Corsa red",
+          "wheels": "Gloss black multi-spoke forged wheels with red calipers",
+          "details": "Wider box flares, carbon splitter and canards, side skirts, a rear diffuser, a larger roof wing.",
+          "sizes": {
+            "desktop": "/wallpapers/1992-lancia-delta-hf-integrale-evo/spec03_front_desktop_2560x1440.png",
+            "mobile": "/wallpapers/1992-lancia-delta-hf-integrale-evo/spec03_front_mobile_1080x1920.png",
+            "socialSquareOr4x5": "/wallpapers/1992-lancia-delta-hf-integrale-evo/spec03_front_card_1080x1350.jpg",
+            "ogThumb": "/wallpapers/1992-lancia-delta-hf-integrale-evo/spec03_front_og_1200x630.jpg"
+          },
+          "downloads": {
+            "desktop": "spec03_front_desktop_2560x1440.png",
+            "mobile": "spec03_front_mobile_1080x1920.png",
+            "socialSquareOr4x5": "spec03_front_card_1080x1350.jpg",
+            "ogThumb": "spec03_front_og_1200x630.jpg"
+          },
+          "angles": {
+            "front": {
+              "album": "/wallpapers/1992-lancia-delta-hf-integrale-evo/spec03_front_4x5.jpg",
+              "thumb": "/wallpapers/1992-lancia-delta-hf-integrale-evo/spec03_front_thumb_720.jpg"
+            },
+            "side": {
+              "album": "/wallpapers/1992-lancia-delta-hf-integrale-evo/spec03_side_4x5.jpg",
+              "thumb": "/wallpapers/1992-lancia-delta-hf-integrale-evo/spec03_side_thumb_720.jpg",
+              "wallpaperPrefix": "spec03_side"
+            },
+            "rear": {
+              "album": "/wallpapers/1992-lancia-delta-hf-integrale-evo/spec03_rear_4x5.jpg",
+              "thumb": "/wallpapers/1992-lancia-delta-hf-integrale-evo/spec03_rear_thumb_720.jpg",
+              "wallpaperPrefix": "spec03_rear"
+            }
+          }
+        }
+      ],
       "market": {
         "driver": {
           "min": 59000,
@@ -1260,7 +1369,7 @@
             "currency": "USD",
             "venue": "Bring a Trailer",
             "date": "about Nov 2026",
-            "detail": "1993 Delta HF Integrale Evo I, original, 64k km (~40k mi), sold",
+            "detail": "1993 Delta HF Integrale Evo I, original, 40k mi, sold",
             "url": "https://www.classic.com/m/lancia/delta/1st-gen/hf-integrale-evo-i/"
           },
           {
@@ -1268,7 +1377,7 @@
             "currency": "USD",
             "venue": "Bring a Trailer",
             "date": "about Feb 2026",
-            "detail": "1992 Delta HF Integrale Evo I, original, 115k km (~71k mi), sold",
+            "detail": "1992 Delta HF Integrale Evo I, original, 71k mi, sold",
             "url": "https://www.classic.com/m/lancia/delta/1st-gen/hf-integrale-evo-i/"
           },
           {
@@ -1276,7 +1385,7 @@
             "currency": "USD",
             "venue": "RM Sotheby's",
             "date": "about Dec 2026",
-            "detail": "1991 Evo I Martini 5, original, 8k km (~5k mi), sold",
+            "detail": "1991 Evo I Martini 5, original, 5k mi, sold",
             "url": "https://www.classic.com/m/lancia/delta/1st-gen/hf-integrale-evo-i/"
           }
         ],
@@ -1286,8 +1395,9 @@
       "article": {
         "dek": "Box-flare rally homologation: a turbo four, permanent four-wheel drive, and the Evoluzione body that closed Lancia’s Group A story.",
         "history": [
-          "The Delta HF Integrale carried Lancia through the last years of Group A rallying. The 1992 Evoluzione widened the track, revised the arches, and kept the 2.0-litre turbo four at about 210 PS with permanent all-wheel drive.",
-          "These cars are now judged as much on originality as on pace. Replica arches and later Evo II parts are common, so the buyer’s work is identification first."
+          "The Delta HF Integrale carried Lancia through the last years of Group A rallying. The 1992 Evoluzione, built on the 831 chassis, widened the track and revised the arches, and it kept the 2.0-liter turbocharged inline-four at about 207 hp. It uses permanent all-wheel drive and a 5-speed manual. The Integrale Evoluzione is commonly cited as a production run of about 5,000 cars.",
+          "The Evoluzione body is the one most people picture: box-flared arches, quad round headlights, hood louvers, and the adjustable roof spoiler over a five-door hatch. These cars are now judged as much on originality as on pace. Replica arches and later Evo II parts are common, so identification comes first for anyone looking at one.",
+          "Our Pre2K Rebuilt study imagines three grounded directions for the 1992 chassis. Spec 01 is gloss obsidian black with the light-touch treatment and satin bronze forged 5-spoke wheels. Spec 02 keeps that same light-touch formula in pearl white on silver mesh wheels. Spec 03 is the heavily modified build, in vivid Rosso Corsa red, with wider flares, a carbon splitter, a larger roof wing, and gloss black multi-spoke forged wheels."
         ],
         "factorySpecs": [
           {
@@ -1296,11 +1406,11 @@
           },
           {
             "label": "Engine",
-            "value": "1,995 cc turbo inline-4"
+            "value": "2.0-liter turbo inline-4"
           },
           {
             "label": "Power",
-            "value": "210 PS, Evoluzione"
+            "value": "207 hp, Evoluzione"
           },
           {
             "label": "Drive",
@@ -1311,7 +1421,7 @@
             "value": "5-speed manual"
           }
         ],
-        "visualBreakdownIntro": "Concept wallpapers for this car are coming soon.",
+        "visualBreakdownIntro": "Our Pre2K Rebuilt study imagines three grounded directions for the 1992 chassis.",
         "buyersGuide": [
           "Separate a genuine Evoluzione from a later car or a replica wide-body.",
           "Inspect the transmission, viscous couplings, and turbo for heat damage.",
@@ -1334,19 +1444,128 @@
       "chassis": "964",
       "continent": "Europe",
       "engine": "3.6L turbo flat-6",
-      "factoryHp": 360,
-      "factoryHpUnit": "PS",
-      "factoryHpDisplay": "360 PS",
+      "factoryHp": 355,
+      "factoryHpUnit": "hp",
+      "factoryHpDisplay": "355 hp",
       "productionVolume": 3660,
       "productionNote": "964 Turbo 3.6, commonly cited 1993–1994 total",
       "drivetrain": "Rear-wheel drive",
       "transmission": "5-speed manual",
-      "summary": "The last air-cooled 911 Turbo of its generation: wide hips, a whale-tail, and 360 PS from the 3.6-litre turbo flat-six.",
-      "status": "upcoming",
-      "statusLabel": "Upcoming Drop",
-      "heroImage": null,
-      "cardImage": null,
-      "specs": [],
+      "summary": "The last air-cooled 911 Turbo of its generation: wide hips, a whale-tail, and 355 hp from the 3.6-liter turbo flat-six.",
+      "status": "preview",
+      "statusLabel": "Preview Drop",
+      "heroImage": "/wallpapers/1993-porsche-911-turbo-36/spec02_front_desktop_2560x1440.png",
+      "cardImage": "/wallpapers/1993-porsche-911-turbo-36/spec02_front_card_1080x1350.jpg",
+      "specs": [
+        {
+          "id": "spec-01",
+          "label": "SPEC 01",
+          "name": "Obsidian Black Speedline",
+          "finish": "Deep mirror-gloss obsidian black over wide-hip 964 Turbo fenders",
+          "wheels": "3-piece Speedline-style 5-spoke forged wheels with red calipers",
+          "details": "Iconic whale tail, subtle carbon chin lip.",
+          "sizes": {
+            "desktop": "/wallpapers/1993-porsche-911-turbo-36/spec01_front_desktop_2560x1440.png",
+            "mobile": "/wallpapers/1993-porsche-911-turbo-36/spec01_front_mobile_1080x1920.png",
+            "socialSquareOr4x5": "/wallpapers/1993-porsche-911-turbo-36/spec01_front_card_1080x1350.jpg",
+            "ogThumb": "/wallpapers/1993-porsche-911-turbo-36/spec01_front_og_1200x630.jpg"
+          },
+          "downloads": {
+            "desktop": "spec01_front_desktop_2560x1440.png",
+            "mobile": "spec01_front_mobile_1080x1920.png",
+            "socialSquareOr4x5": "spec01_front_card_1080x1350.jpg",
+            "ogThumb": "spec01_front_og_1200x630.jpg"
+          },
+          "angles": {
+            "front": {
+              "album": "/wallpapers/1993-porsche-911-turbo-36/spec01_front_4x5.jpg",
+              "thumb": "/wallpapers/1993-porsche-911-turbo-36/spec01_front_thumb_720.jpg"
+            },
+            "side": {
+              "album": "/wallpapers/1993-porsche-911-turbo-36/spec01_side_4x5.jpg",
+              "thumb": "/wallpapers/1993-porsche-911-turbo-36/spec01_side_thumb_720.jpg",
+              "wallpaperPrefix": "spec01_side"
+            },
+            "rear": {
+              "album": "/wallpapers/1993-porsche-911-turbo-36/spec01_rear_4x5.jpg",
+              "thumb": "/wallpapers/1993-porsche-911-turbo-36/spec01_rear_thumb_720.jpg",
+              "wallpaperPrefix": "spec01_rear"
+            }
+          }
+        },
+        {
+          "id": "spec-02",
+          "label": "SPEC 02",
+          "name": "Polar Silver Mesh",
+          "finish": "Traditional Porsche Polar Silver Metallic",
+          "wheels": "Multi-piece deep-dish BBS-style champagne-silver mesh forged wheels",
+          "details": "Clean factory-profile whale tail.",
+          "sizes": {
+            "desktop": "/wallpapers/1993-porsche-911-turbo-36/spec02_front_desktop_2560x1440.png",
+            "mobile": "/wallpapers/1993-porsche-911-turbo-36/spec02_front_mobile_1080x1920.png",
+            "socialSquareOr4x5": "/wallpapers/1993-porsche-911-turbo-36/spec02_front_card_1080x1350.jpg",
+            "ogThumb": "/wallpapers/1993-porsche-911-turbo-36/spec02_front_og_1200x630.jpg"
+          },
+          "downloads": {
+            "desktop": "spec02_front_desktop_2560x1440.png",
+            "mobile": "spec02_front_mobile_1080x1920.png",
+            "socialSquareOr4x5": "spec02_front_card_1080x1350.jpg",
+            "ogThumb": "spec02_front_og_1200x630.jpg"
+          },
+          "angles": {
+            "front": {
+              "album": "/wallpapers/1993-porsche-911-turbo-36/spec02_front_4x5.jpg",
+              "thumb": "/wallpapers/1993-porsche-911-turbo-36/spec02_front_thumb_720.jpg"
+            },
+            "side": {
+              "album": "/wallpapers/1993-porsche-911-turbo-36/spec02_side_4x5.jpg",
+              "thumb": "/wallpapers/1993-porsche-911-turbo-36/spec02_side_thumb_720.jpg",
+              "wallpaperPrefix": "spec02_side"
+            },
+            "rear": {
+              "album": "/wallpapers/1993-porsche-911-turbo-36/spec02_rear_4x5.jpg",
+              "thumb": "/wallpapers/1993-porsche-911-turbo-36/spec02_rear_thumb_720.jpg",
+              "wallpaperPrefix": "spec02_rear"
+            }
+          }
+        },
+        {
+          "id": "spec-03",
+          "label": "SPEC 03",
+          "name": "Amethyst Purple GT",
+          "finish": "Rare exotic Amethyst Metallic Purple",
+          "wheels": "Satin champagne-gold 10-spoke motorsport wheels with yellow calipers",
+          "details": "Lowered aggressive stance, exposed-carbon GT2 front splitter and side skirts, biplane carbon wing.",
+          "sizes": {
+            "desktop": "/wallpapers/1993-porsche-911-turbo-36/spec03_front_desktop_2560x1440.png",
+            "mobile": "/wallpapers/1993-porsche-911-turbo-36/spec03_front_mobile_1080x1920.png",
+            "socialSquareOr4x5": "/wallpapers/1993-porsche-911-turbo-36/spec03_front_card_1080x1350.jpg",
+            "ogThumb": "/wallpapers/1993-porsche-911-turbo-36/spec03_front_og_1200x630.jpg"
+          },
+          "downloads": {
+            "desktop": "spec03_front_desktop_2560x1440.png",
+            "mobile": "spec03_front_mobile_1080x1920.png",
+            "socialSquareOr4x5": "spec03_front_card_1080x1350.jpg",
+            "ogThumb": "spec03_front_og_1200x630.jpg"
+          },
+          "angles": {
+            "front": {
+              "album": "/wallpapers/1993-porsche-911-turbo-36/spec03_front_4x5.jpg",
+              "thumb": "/wallpapers/1993-porsche-911-turbo-36/spec03_front_thumb_720.jpg"
+            },
+            "side": {
+              "album": "/wallpapers/1993-porsche-911-turbo-36/spec03_side_4x5.jpg",
+              "thumb": "/wallpapers/1993-porsche-911-turbo-36/spec03_side_thumb_720.jpg",
+              "wallpaperPrefix": "spec03_side"
+            },
+            "rear": {
+              "album": "/wallpapers/1993-porsche-911-turbo-36/spec03_rear_4x5.jpg",
+              "thumb": "/wallpapers/1993-porsche-911-turbo-36/spec03_rear_thumb_720.jpg",
+              "wallpaperPrefix": "spec03_rear"
+            }
+          }
+        }
+      ],
       "market": {
         "driver": {
           "min": 450000,
@@ -1407,10 +1626,10 @@
         "asOf": "2026-12"
       },
       "article": {
-        "dek": "The last air-cooled 911 Turbo of its generation: wide hips, a whale-tail, and 360 PS from the 3.6-litre turbo flat-six.",
+        "dek": "The last air-cooled 911 Turbo of its generation: wide hips, a whale-tail, and 355 hp from the 3.6-liter turbo flat-six.",
         "history": [
-          "For 1993 Porsche moved the 964 Turbo to a 3.6-litre engine rated at 360 PS. The car kept rear-wheel drive and a five-speed manual, and it closed the air-cooled Turbo line before the 993.",
-          "Collectors separate the 3.6 from the earlier 3.3. When inspecting a 3.6, as with any 964 Turbo, check the boost system, heat-related wear, and signs of accident repair under the wide body."
+          "Built for just two model years before the 993 arrived, the 1993 Porsche 911 Turbo 3.6 (964) stands as the final single-turbo, rear-wheel-drive 911 Turbo of the air-cooled era. Porsche replaced the earlier 3.3-liter engine with the M64/50 3.6-liter turbocharged flat-six producing 355 hp, sending power through a 5-speed manual gearbox. Paired with wider rear fenders, upgraded brakes, and the signature black-trimmed whale-tail spoiler, the 3.6 Turbo became an instant collector benchmark.",
+          "Our Pre2K Rebuilt study keeps the 964's upright headlights and wide-hip silhouette intact across three distinct directions: Spec 01 dresses the chassis in Obsidian Black with 3-piece Speedline-style 5-spoke wheels and red calipers; Spec 02 pairs traditional Polar Silver Metallic with deep-dish mesh wheels; and Spec 03 goes full motorsport in rare Amethyst Metallic Purple with exposed-carbon GT2 aero and champagne-gold 10-spoke wheels."
         ],
         "factorySpecs": [
           {
@@ -1419,11 +1638,11 @@
           },
           {
             "label": "Engine",
-            "value": "3.6-litre turbo flat-6"
+            "value": "3.6-liter turbo flat-6"
           },
           {
             "label": "Power",
-            "value": "360 PS"
+            "value": "355 hp"
           },
           {
             "label": "Drive",
@@ -1434,7 +1653,7 @@
             "value": "5-speed manual"
           }
         ],
-        "visualBreakdownIntro": "Concept wallpapers for this car are coming soon.",
+        "visualBreakdownIntro": "Our Pre2K Rebuilt study keeps the 964's upright headlights and wide-hip silhouette intact across three distinct directions: Spec 01 dresses the chassis in Obsidian Black with 3-piece Speedline-style 5-spoke wheels and red calipers; Spec 02 pairs traditional Polar Silver Metallic with deep-dish mesh wheels; and Spec 03 goes full motorsport in rare Amethyst Metallic Purple with exposed-carbon GT2 aero and champagne-gold 10-spoke wheels.",
         "buyersGuide": [
           "Confirm 3.6 Turbo specification rather than a Carrera with Turbo panels.",
           "Ask for boost, compression, and oil-leak history.",
@@ -1464,12 +1683,121 @@
       "productionNote": "Approximate first-generation NSX total, 1990–2005",
       "drivetrain": "Rear-wheel drive",
       "transmission": "6-speed manual",
-      "summary": "Mid-engine aluminium coupe: the 1997 manual car brought the 3.2-litre V6 and a six-speed gearbox to the NSX.",
-      "status": "upcoming",
-      "statusLabel": "Upcoming Drop",
-      "heroImage": null,
-      "cardImage": null,
-      "specs": [],
+      "summary": "Mid-engine aluminium coupe: the 1997 manual car brought the 3.2-liter V6 and a six-speed gearbox to the NSX.",
+      "status": "preview",
+      "statusLabel": "Preview Drop",
+      "heroImage": "/wallpapers/1997-acura-honda-nsx/spec02_front_desktop_2560x1440.png",
+      "cardImage": "/wallpapers/1997-acura-honda-nsx/spec02_front_card_1080x1350.jpg",
+      "specs": [
+        {
+          "id": "spec-01",
+          "label": "SPEC 01",
+          "name": "Berlina Obsidian Forged",
+          "finish": "Deep mirror-gloss obsidian black",
+          "wheels": "Satin champagne-gold 6-spoke forged wheels",
+          "details": "Subtle carbon trim, flush integrated wing.",
+          "sizes": {
+            "desktop": "/wallpapers/1997-acura-honda-nsx/spec01_front_desktop_2560x1440.png",
+            "mobile": "/wallpapers/1997-acura-honda-nsx/spec01_front_mobile_1080x1920.png",
+            "socialSquareOr4x5": "/wallpapers/1997-acura-honda-nsx/spec01_front_card_1080x1350.jpg",
+            "ogThumb": "/wallpapers/1997-acura-honda-nsx/spec01_front_og_1200x630.jpg"
+          },
+          "downloads": {
+            "desktop": "spec01_front_desktop_2560x1440.png",
+            "mobile": "spec01_front_mobile_1080x1920.png",
+            "socialSquareOr4x5": "spec01_front_card_1080x1350.jpg",
+            "ogThumb": "spec01_front_og_1200x630.jpg"
+          },
+          "angles": {
+            "front": {
+              "album": "/wallpapers/1997-acura-honda-nsx/spec01_front_4x5.jpg",
+              "thumb": "/wallpapers/1997-acura-honda-nsx/spec01_front_thumb_720.jpg"
+            },
+            "side": {
+              "album": "/wallpapers/1997-acura-honda-nsx/spec01_side_4x5.jpg",
+              "thumb": "/wallpapers/1997-acura-honda-nsx/spec01_side_thumb_720.jpg",
+              "wallpaperPrefix": "spec01_side"
+            },
+            "rear": {
+              "album": "/wallpapers/1997-acura-honda-nsx/spec01_rear_4x5.jpg",
+              "thumb": "/wallpapers/1997-acura-honda-nsx/spec01_rear_thumb_720.jpg",
+              "wallpaperPrefix": "spec01_rear"
+            }
+          }
+        },
+        {
+          "id": "spec-02",
+          "label": "SPEC 02",
+          "name": "Grand Prix White Mesh",
+          "finish": "Traditional Grand Prix White with the signature black canopy roof",
+          "wheels": "Deep-dish silver-lip gunmetal mesh forged wheels",
+          "details": "Subtle carbon lip.",
+          "sizes": {
+            "desktop": "/wallpapers/1997-acura-honda-nsx/spec02_front_desktop_2560x1440.png",
+            "mobile": "/wallpapers/1997-acura-honda-nsx/spec02_front_mobile_1080x1920.png",
+            "socialSquareOr4x5": "/wallpapers/1997-acura-honda-nsx/spec02_front_card_1080x1350.jpg",
+            "ogThumb": "/wallpapers/1997-acura-honda-nsx/spec02_front_og_1200x630.jpg"
+          },
+          "downloads": {
+            "desktop": "spec02_front_desktop_2560x1440.png",
+            "mobile": "spec02_front_mobile_1080x1920.png",
+            "socialSquareOr4x5": "spec02_front_card_1080x1350.jpg",
+            "ogThumb": "spec02_front_og_1200x630.jpg"
+          },
+          "angles": {
+            "front": {
+              "album": "/wallpapers/1997-acura-honda-nsx/spec02_front_4x5.jpg",
+              "thumb": "/wallpapers/1997-acura-honda-nsx/spec02_front_thumb_720.jpg"
+            },
+            "side": {
+              "album": "/wallpapers/1997-acura-honda-nsx/spec02_side_4x5.jpg",
+              "thumb": "/wallpapers/1997-acura-honda-nsx/spec02_side_thumb_720.jpg",
+              "wallpaperPrefix": "spec02_side"
+            },
+            "rear": {
+              "album": "/wallpapers/1997-acura-honda-nsx/spec02_rear_4x5.jpg",
+              "thumb": "/wallpapers/1997-acura-honda-nsx/spec02_rear_thumb_720.jpg",
+              "wallpaperPrefix": "spec02_rear"
+            }
+          }
+        },
+        {
+          "id": "spec-03",
+          "label": "SPEC 03",
+          "name": "Electric Blue GT",
+          "finish": "Rare vibrant Electric Metallic Blue",
+          "wheels": "Satin titanium-silver 10-spoke forged track wheels",
+          "details": "Vented exposed-carbon hood, aggressive carbon splitter and skirts, motorsport GT wing.",
+          "sizes": {
+            "desktop": "/wallpapers/1997-acura-honda-nsx/spec03_front_desktop_2560x1440.png",
+            "mobile": "/wallpapers/1997-acura-honda-nsx/spec03_front_mobile_1080x1920.png",
+            "socialSquareOr4x5": "/wallpapers/1997-acura-honda-nsx/spec03_front_card_1080x1350.jpg",
+            "ogThumb": "/wallpapers/1997-acura-honda-nsx/spec03_front_og_1200x630.jpg"
+          },
+          "downloads": {
+            "desktop": "spec03_front_desktop_2560x1440.png",
+            "mobile": "spec03_front_mobile_1080x1920.png",
+            "socialSquareOr4x5": "spec03_front_card_1080x1350.jpg",
+            "ogThumb": "spec03_front_og_1200x630.jpg"
+          },
+          "angles": {
+            "front": {
+              "album": "/wallpapers/1997-acura-honda-nsx/spec03_front_4x5.jpg",
+              "thumb": "/wallpapers/1997-acura-honda-nsx/spec03_front_thumb_720.jpg"
+            },
+            "side": {
+              "album": "/wallpapers/1997-acura-honda-nsx/spec03_side_4x5.jpg",
+              "thumb": "/wallpapers/1997-acura-honda-nsx/spec03_side_thumb_720.jpg",
+              "wallpaperPrefix": "spec03_side"
+            },
+            "rear": {
+              "album": "/wallpapers/1997-acura-honda-nsx/spec03_rear_4x5.jpg",
+              "thumb": "/wallpapers/1997-acura-honda-nsx/spec03_rear_thumb_720.jpg",
+              "wallpaperPrefix": "spec03_rear"
+            }
+          }
+        }
+      ],
       "market": {
         "driver": {
           "min": 90000,
@@ -1540,10 +1868,11 @@
         "asOf": "2026-12"
       },
       "article": {
-        "dek": "Mid-engine aluminium coupe: the 1997 manual car brought the 3.2-litre V6 and a six-speed gearbox to the NSX.",
+        "dek": "Mid-engine aluminium coupe: the 1997 manual car brought the 3.2-liter V6 and a six-speed gearbox to the NSX.",
         "history": [
-          "Honda built the NSX as a mid-engine aluminium sports car with everyday manners. For 1997 the manual car received the 3.2-litre C32B and a six-speed gearbox, rated at 290 hp in US Acura specification.",
-          "First-generation production across 1990–2005 is commonly placed near 18,000 cars."
+          "When Honda introduced the NSX in 1990, it challenged European exotics with an all-aluminum monocoque chassis, mid-engine balance, and everyday reliability. By 1997, the NSX received its most significant mechanical upgrade of the pop-up headlight era: manual-transmission cars stepped up from the original 3.0-liter V6 to the 3.2-liter C32B DOHC VTEC V6 rated at 290 horsepower, paired with a new 6-speed manual gearbox and larger brakes.",
+          "Unlike later facelifted models with fixed headlights, the 1997 NSX kept the original flush pop-up lamps, black jet-fighter canopy greenhouse, and integrated wraparound rear wing that defined its silhouette. It remains one of the purest driver-focused sports cars of the 1990s.",
+          "Our Pre2K Rebuilt study imagines three grounded directions for the 1997 chassis: Spec 01 pairs Berlina Black with subtle carbon trim and gold 6-spoke forged wheels; Spec 02 keeps the light-touch formula in classic Grand Prix White on deep-dish mesh wheels; and Spec 03 pushes into full motorsport territory in Electric Metallic Blue with vented carbon aero and a GT wing."
         ],
         "factorySpecs": [
           {
@@ -1552,7 +1881,7 @@
           },
           {
             "label": "Engine",
-            "value": "3.2-litre V6, C32B, 1997 manual"
+            "value": "3.2-liter V6, C32B, 1997 manual"
           },
           {
             "label": "Power",
@@ -1567,9 +1896,9 @@
             "value": "6-speed manual"
           }
         ],
-        "visualBreakdownIntro": "Concept wallpapers for this car are coming soon.",
+        "visualBreakdownIntro": "Our Pre2K Rebuilt study imagines three grounded directions for the 1997 chassis: Spec 01 pairs Berlina Black with subtle carbon trim and gold 6-spoke forged wheels; Spec 02 keeps the light-touch formula in classic Grand Prix White on deep-dish mesh wheels; and Spec 03 pushes into full motorsport territory in Electric Metallic Blue with vented carbon aero and a GT wing.",
         "buyersGuide": [
-          "Confirm 1997 manual specification and the 3.2-litre engine.",
+          "Confirm 1997 manual specification and the 3.2-liter engine.",
           "Aluminium body repair needs a specialist; look for poor panel fit.",
           "Snap-ring and gearbox history should be documented on earlier cars; still ask on a 1997."
         ],
@@ -1767,7 +2096,7 @@
             "currency": "USD",
             "venue": "Bring a Trailer",
             "date": "about Sep 2026",
-            "detail": "1994 Supra RZ, custom, manual, RHD, 163k km (~101k mi), sold",
+            "detail": "1994 Supra RZ, custom, manual, RHD, 101k mi, sold",
             "url": "https://www.classic.com/m/toyota/supra/year-1994"
           },
           {
@@ -1793,7 +2122,7 @@
       "article": {
         "dek": "The A80 twin-turbo: a 2JZ-GTE, a long bonnet, and the coupe that became the default 1990s Japanese grand tourer.",
         "history": [
-          "Introduced for the 1993 model year, the fourth-generation A80 Toyota Supra marked a sharp departure from its angular predecessor, pairing a curved, wind-tunnel-honed coupe body with the twin-turbocharged 3.0-litre 2JZ-GTE inline-six. In 1994 US specification, the Supra Turbo was rated at 320 horsepower, sending power to the rear wheels through a six-speed manual transmission — while Japanese-market cars of the era carried the domestic 280 PS rating.",
+          "Introduced for the 1993 model year, the fourth-generation A80 Toyota Supra marked a sharp departure from its angular predecessor, pairing a curved, wind-tunnel-honed coupe body with the twin-turbocharged 3.0-liter 2JZ-GTE inline-six. In 1994 US specification, the Supra Turbo was rated at 320 horsepower, sending power to the rear wheels through a six-speed manual transmission — while Japanese-market cars of the era carried the domestic 276 hp rating.",
           "Toyota cut weight compared with the A70 generation through extensive aluminium use in the hood, targa roof panel, and suspension components, giving the A80 genuine grand-touring composure alongside straight-line pace.",
           "This Pre2K Rebuilt concept set explores three interpretations of the 1994 A80 silhouette: two restrained OEM+ builds in Jet Black and Super White II retaining the signature factory curved rear hoop wing, alongside a heavily modified Electric Cobalt Blue widebody GT concept."
         ],
@@ -2098,7 +2427,7 @@
       "productionNote": "GNX total, 1987",
       "drivetrain": "Rear-wheel drive",
       "transmission": "4-speed automatic",
-      "summary": "The factory black turbo Buick: 547 cars, a 3.8-litre turbo V6, and the Grand National’s final, numbered form.",
+      "summary": "The factory black turbo Buick: 547 cars, a 3.8-liter turbo V6, and the Grand National’s final, numbered form.",
       "status": "featured",
       "statusLabel": "Featured Drop",
       "heroImage": "/wallpapers/1987-buick-gnx/spec02_front_desktop_2560x1440.png",
@@ -2284,9 +2613,9 @@
         "asOf": "2026-12"
       },
       "article": {
-        "dek": "The factory black turbo Buick: 547 cars, a 3.8-litre turbo V6, and the Grand National’s final, numbered form.",
+        "dek": "The factory black turbo Buick: 547 cars, a 3.8-liter turbo V6, and the Grand National’s final, numbered form.",
         "history": [
-          "Buick closed the Grand National story in 1987 with the GNX, developed with ASC/McLaren. It is a rear-wheel-drive G-body coupe powered by a turbocharged 3.8-litre V6, officially rated at 276 horsepower and 360 lb-ft of torque, and paired with a four-speed automatic. Production stopped at 547 cars, all automatics, which is why the GNX is remembered as the numbered final form of the Grand National.",
+          "Buick closed the Grand National story in 1987 with the GNX, developed with ASC/McLaren. It is a rear-wheel-drive G-body coupe powered by a turbocharged 3.8-liter V6, officially rated at 276 horsepower and 360 lb-ft of torque, and paired with a four-speed automatic. Production stopped at 547 cars, all automatics, which is why the GNX is remembered as the numbered final form of the Grand National.",
           "The factory car is already a dark-palette icon: black paint, blackout trim, the four-slat front fender vents, and a cabin that was never trying to be European. For Pre2K Rebuilt, those proportions stay intact across three directions. Spec 01 keeps the black GNX look with gloss-black cross-lace mesh wheels and a subtle front air dam. Spec 02 moves to warm pearl silver metallic on satin dark-gunmetal five-spoke forged wheels with bronze calipers, still a light-touch treatment. Spec 03 is the heavily modified build, in deep ruby crimson, with a lowered stance, carbon aero, and champagne-gold ten-spoke wheels."
         ],
         "factorySpecs": [
@@ -2296,7 +2625,7 @@
           },
           {
             "label": "Engine",
-            "value": "3.8-litre turbo V6"
+            "value": "3.8-liter turbo V6"
           },
           {
             "label": "Power",
@@ -2341,7 +2670,7 @@
       "productionNote": "GTS coupe introduced for 1996",
       "drivetrain": "Rear-wheel drive",
       "transmission": "6-speed manual",
-      "summary": "The blue coupe with the white stripes in factory form: 8.0-litre V10, 450 hp, and a roof the roadster never had.",
+      "summary": "The blue coupe with the white stripes in factory form: 8.0-liter V10, 450 hp, and a roof the roadster never had.",
       "status": "preview",
       "statusLabel": "Preview Drop",
       "heroImage": "/wallpapers/1996-dodge-viper-gts/spec02_front_desktop_2560x1440.png",
@@ -2524,9 +2853,9 @@
         "asOf": "2026-12"
       },
       "article": {
-        "dek": "The blue coupe with the white stripes in factory form: 8.0-litre V10, 450 hp, and a roof the roadster never had.",
+        "dek": "The blue coupe with the white stripes in factory form: 8.0-liter V10, 450 hp, and a roof the roadster never had.",
         "history": [
-          "Dodge introduced the Viper GTS coupe for the 1996 model year, giving the raw V10 roadster a fixed roof and a sharper grand-touring silhouette. Its defining double-bubble roofline was sculpted to clear racing helmets, while the long clamshell hood carried a central NACA intake duct and twin heat extractors above the 8.0-litre V10. Factory output stood at 450 horsepower and 490 lb-ft of torque, routed exclusively to the rear wheels through a six-speed manual gearbox. Unlike the earlier RT/10 roadster, the 1996 GTS routed its dual exhaust through the center of the rear valence beneath an integrated ducktail spoiler.",
+          "Dodge introduced the Viper GTS coupe for the 1996 model year, giving the raw V10 roadster a fixed roof and a sharper grand-touring silhouette. Its defining double-bubble roofline was sculpted to clear racing helmets, while the long clamshell hood carried a central NACA intake duct and twin heat extractors above the 8.0-liter V10. Factory output stood at 450 horsepower and 490 lb-ft of torque, routed exclusively to the rear wheels through a six-speed manual gearbox. Unlike the earlier RT/10 roadster, the 1996 GTS routed its dual exhaust through the center of the rear valence beneath an integrated ducktail spoiler.",
           "For Pre2K Rebuilt, we kept those unmistakable proportions intact across three distinct directions. Spec 01 pairs Obsidian Black paint and ghosted stripes with brushed-silver five-spoke forged wheels. Spec 02 shifts to clean Billet Silver Metallic on dark-gunmetal Y-spoke mesh wheels. Spec 03 goes full GTS-R tribute in Electric Blue with carbon dive planes, vented skirts, a carbon rear wing, and champagne-gold ten-spoke track wheels."
         ],
         "factorySpecs": [
@@ -2536,7 +2865,7 @@
           },
           {
             "label": "Engine",
-            "value": "8.0-litre V10"
+            "value": "8.0-liter V10"
           },
           {
             "label": "Power",
@@ -2768,13 +3097,13 @@
       "article": {
         "dek": "A turbocharged, all-wheel-drive compact pickup built to embarrass sports cars: 280 hp, 2,995 trucks, one model year.",
         "history": [
-          "GMC built the Syclone for the 1991 model year only, turning the compact S-15 pickup into a turbocharged, all-wheel-drive sport truck. Its 4.3-litre turbocharged V6 was rated at 280 hp and 360 lb-ft of torque, sent through a 4-speed automatic. Production is documented at 2,995 trucks. Visually it stayed close to the regular-cab, short-bed Sonoma shape, set apart by dark lower body cladding, a body-colour front air dam, and a flush tonneau cover over the bed.",
+          "GMC built the Syclone for the 1991 model year only, turning the compact S-15 pickup into a turbocharged, all-wheel-drive sport truck. Its 4.3-liter turbocharged V6 was rated at 280 hp and 360 lb-ft of torque, sent through a 4-speed automatic. Production is documented at 2,995 trucks. Visually it stayed close to the regular-cab, short-bed Sonoma shape, set apart by dark lower body cladding, a body-colour front air dam, and a flush tonneau cover over the bed.",
           "For Pre2K Rebuilt, we kept those proportions intact across three directions. Spec 01 is Obsidian Black with satin gunmetal 6-spoke forged wheels and a subtle front lip. Spec 02 moves to traditional Sterling Silver on polished silver multi-spoke mesh wheels, with the same light-touch stance. Spec 03 is the heavily modified build: rare amethyst purple metallic, a widebody kit with flared arches and side skirts, a deep front splitter, and brushed bronze deep-dish wheels."
         ],
         "factorySpecs": [
           {
             "label": "Engine",
-            "value": "4.3-litre turbo V6"
+            "value": "4.3-liter turbo V6"
           },
           {
             "label": "Power",

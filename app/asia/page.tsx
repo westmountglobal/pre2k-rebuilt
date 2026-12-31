@@ -12,7 +12,7 @@ export default function AsiaPage() {
     <DropGrid
       kicker="Continent"
       title="Asia"
-      intro="The BNR34 V-Spec is a featured drop with three studio specs. NSX, Supra Turbo, and FD RX-7 remain upcoming drops."
+      intro="The BNR34 V-Spec is a featured drop with three studio specs. NSX, Supra Turbo, and FD RX-7 are new drops."
       cars={getCarsByContinent("Asia")}
     />
   );

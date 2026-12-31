@@ -67,13 +67,13 @@ export default function HomePage() {
           {
             href: "/asia",
             title: "Asia",
-            copy: "BNR34 V-Spec featured drop, plus NSX, Supra, and FD RX-7 on the upcoming list.",
+            copy: "BNR34 V-Spec featured drop, plus NSX, Supra, and FD RX-7.",
             count: cars.filter((car) => car.continent === "Asia").length,
           },
           {
             href: "/north-america",
             title: "North America",
-            copy: "Upcoming drops: GNX, Viper GTS, and Syclone.",
+            copy: "New drops: GNX, Viper GTS, and Syclone.",
             count: cars.filter((car) => car.continent === "North America").length,
           },
         ].map((item) => (

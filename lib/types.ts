@@ -127,7 +127,7 @@ export interface CarRecord {
   statusLabel: string;
   engine: string;
   factoryHp: number;
-  factoryHpUnit: "PS" | "hp";
+  factoryHpUnit: "hp";
   factoryHpDisplay: string;
   productionVolume: number | null;
   productionNote: string;

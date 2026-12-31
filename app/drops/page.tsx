@@ -12,7 +12,7 @@ export default function DropsPage() {
     <DropGrid
       kicker="Roster"
       title="All Drops"
-      intro="Explore featured studio cars and upcoming icons, with factory specifications and buyer’s guides for each car."
+      intro="Explore featured studio cars and new icons, with factory specifications and buyer’s guides for each car."
       cars={getAllCars()}
     />
   );
