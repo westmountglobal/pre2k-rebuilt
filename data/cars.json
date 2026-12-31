@@ -43,6 +43,22 @@
             "mobile": "spec01_mobile_1080x1920.png",
             "socialSquareOr4x5": "spec01_card_1080x1350.jpg",
             "ogThumb": "spec01_og_1200x630.jpg"
+          },
+          "angles": {
+            "front": {
+              "album": "/wallpapers/1990-mercedes-190e-evo2/spec01_front_4x5.jpg",
+              "thumb": "/wallpapers/1990-mercedes-190e-evo2/spec01_front_thumb_720.jpg"
+            },
+            "side": {
+              "album": "/wallpapers/1990-mercedes-190e-evo2/spec01_side_4x5.jpg",
+              "thumb": "/wallpapers/1990-mercedes-190e-evo2/spec01_side_thumb_720.jpg",
+              "wallpaperPrefix": "spec01_side"
+            },
+            "rear": {
+              "album": "/wallpapers/1990-mercedes-190e-evo2/spec01_rear_4x5.jpg",
+              "thumb": "/wallpapers/1990-mercedes-190e-evo2/spec01_rear_thumb_720.jpg",
+              "wallpaperPrefix": "spec01_rear"
+            }
           }
         },
         {
@@ -63,6 +79,22 @@
             "mobile": "spec02_mobile_1080x1920.png",
             "socialSquareOr4x5": "spec02_card_1080x1350.jpg",
             "ogThumb": "spec02_og_1200x630.jpg"
+          },
+          "angles": {
+            "front": {
+              "album": "/wallpapers/1990-mercedes-190e-evo2/spec02_front_4x5.jpg",
+              "thumb": "/wallpapers/1990-mercedes-190e-evo2/spec02_front_thumb_720.jpg"
+            },
+            "side": {
+              "album": "/wallpapers/1990-mercedes-190e-evo2/spec02_side_4x5.jpg",
+              "thumb": "/wallpapers/1990-mercedes-190e-evo2/spec02_side_thumb_720.jpg",
+              "wallpaperPrefix": "spec02_side"
+            },
+            "rear": {
+              "album": "/wallpapers/1990-mercedes-190e-evo2/spec02_rear_4x5.jpg",
+              "thumb": "/wallpapers/1990-mercedes-190e-evo2/spec02_rear_thumb_720.jpg",
+              "wallpaperPrefix": "spec02_rear"
+            }
           }
         },
         {
@@ -83,6 +115,22 @@
             "mobile": "spec03_mobile_1080x1920.png",
             "socialSquareOr4x5": "spec03_card_1080x1350.jpg",
             "ogThumb": "spec03_og_1200x630.jpg"
+          },
+          "angles": {
+            "front": {
+              "album": "/wallpapers/1990-mercedes-190e-evo2/spec03_front_4x5.jpg",
+              "thumb": "/wallpapers/1990-mercedes-190e-evo2/spec03_front_thumb_720.jpg"
+            },
+            "side": {
+              "album": "/wallpapers/1990-mercedes-190e-evo2/spec03_side_4x5.jpg",
+              "thumb": "/wallpapers/1990-mercedes-190e-evo2/spec03_side_thumb_720.jpg",
+              "wallpaperPrefix": "spec03_side"
+            },
+            "rear": {
+              "album": "/wallpapers/1990-mercedes-190e-evo2/spec03_rear_4x5.jpg",
+              "thumb": "/wallpapers/1990-mercedes-190e-evo2/spec03_rear_thumb_720.jpg",
+              "wallpaperPrefix": "spec03_rear"
+            }
           }
         }
       ],
@@ -248,6 +296,22 @@
             "mobile": "spec01_mobile_1080x1920.png",
             "socialSquareOr4x5": "spec01_card_1080x1350.jpg",
             "ogThumb": "spec01_og_1200x630.jpg"
+          },
+          "angles": {
+            "front": {
+              "album": "/wallpapers/1994-bmw-850csi-e31/spec01_front_4x5.jpg",
+              "thumb": "/wallpapers/1994-bmw-850csi-e31/spec01_front_thumb_720.jpg"
+            },
+            "side": {
+              "album": "/wallpapers/1994-bmw-850csi-e31/spec01_side_4x5.jpg",
+              "thumb": "/wallpapers/1994-bmw-850csi-e31/spec01_side_thumb_720.jpg",
+              "wallpaperPrefix": "spec01_side"
+            },
+            "rear": {
+              "album": "/wallpapers/1994-bmw-850csi-e31/spec01_rear_4x5.jpg",
+              "thumb": "/wallpapers/1994-bmw-850csi-e31/spec01_rear_thumb_720.jpg",
+              "wallpaperPrefix": "spec01_rear"
+            }
           }
         },
         {
@@ -268,6 +332,22 @@
             "mobile": "spec02_mobile_1080x1920.png",
             "socialSquareOr4x5": "spec02_card_1080x1350.jpg",
             "ogThumb": "spec02_og_1200x630.jpg"
+          },
+          "angles": {
+            "front": {
+              "album": "/wallpapers/1994-bmw-850csi-e31/spec02_front_4x5.jpg",
+              "thumb": "/wallpapers/1994-bmw-850csi-e31/spec02_front_thumb_720.jpg"
+            },
+            "side": {
+              "album": "/wallpapers/1994-bmw-850csi-e31/spec02_side_4x5.jpg",
+              "thumb": "/wallpapers/1994-bmw-850csi-e31/spec02_side_thumb_720.jpg",
+              "wallpaperPrefix": "spec02_side"
+            },
+            "rear": {
+              "album": "/wallpapers/1994-bmw-850csi-e31/spec02_rear_4x5.jpg",
+              "thumb": "/wallpapers/1994-bmw-850csi-e31/spec02_rear_thumb_720.jpg",
+              "wallpaperPrefix": "spec02_rear"
+            }
           }
         },
         {
@@ -288,6 +368,22 @@
             "mobile": "spec03_mobile_1080x1920.png",
             "socialSquareOr4x5": "spec03_card_1080x1350.jpg",
             "ogThumb": "spec03_og_1200x630.jpg"
+          },
+          "angles": {
+            "front": {
+              "album": "/wallpapers/1994-bmw-850csi-e31/spec03_front_4x5.jpg",
+              "thumb": "/wallpapers/1994-bmw-850csi-e31/spec03_front_thumb_720.jpg"
+            },
+            "side": {
+              "album": "/wallpapers/1994-bmw-850csi-e31/spec03_side_4x5.jpg",
+              "thumb": "/wallpapers/1994-bmw-850csi-e31/spec03_side_thumb_720.jpg",
+              "wallpaperPrefix": "spec03_side"
+            },
+            "rear": {
+              "album": "/wallpapers/1994-bmw-850csi-e31/spec03_rear_4x5.jpg",
+              "thumb": "/wallpapers/1994-bmw-850csi-e31/spec03_rear_thumb_720.jpg",
+              "wallpaperPrefix": "spec03_rear"
+            }
           }
         }
       ],
@@ -462,6 +558,22 @@
             "mobile": "spec01_mobile_1080x1920.png",
             "socialSquareOr4x5": "spec01_card_1080x1350.jpg",
             "ogThumb": "spec01_og_1200x630.jpg"
+          },
+          "angles": {
+            "front": {
+              "album": "/wallpapers/1999-nissan-skyline-gtr-bnr34/spec01_front_4x5.jpg",
+              "thumb": "/wallpapers/1999-nissan-skyline-gtr-bnr34/spec01_front_thumb_720.jpg"
+            },
+            "side": {
+              "album": "/wallpapers/1999-nissan-skyline-gtr-bnr34/spec01_side_4x5.jpg",
+              "thumb": "/wallpapers/1999-nissan-skyline-gtr-bnr34/spec01_side_thumb_720.jpg",
+              "wallpaperPrefix": "spec01_side"
+            },
+            "rear": {
+              "album": "/wallpapers/1999-nissan-skyline-gtr-bnr34/spec01_rear_4x5.jpg",
+              "thumb": "/wallpapers/1999-nissan-skyline-gtr-bnr34/spec01_rear_thumb_720.jpg",
+              "wallpaperPrefix": "spec01_rear"
+            }
           }
         },
         {
@@ -482,6 +594,22 @@
             "mobile": "spec02_mobile_1080x1920.png",
             "socialSquareOr4x5": "spec02_card_1080x1350.jpg",
             "ogThumb": "spec02_og_1200x630.jpg"
+          },
+          "angles": {
+            "front": {
+              "album": "/wallpapers/1999-nissan-skyline-gtr-bnr34/spec02_front_4x5.jpg",
+              "thumb": "/wallpapers/1999-nissan-skyline-gtr-bnr34/spec02_front_thumb_720.jpg"
+            },
+            "side": {
+              "album": "/wallpapers/1999-nissan-skyline-gtr-bnr34/spec02_side_4x5.jpg",
+              "thumb": "/wallpapers/1999-nissan-skyline-gtr-bnr34/spec02_side_thumb_720.jpg",
+              "wallpaperPrefix": "spec02_side"
+            },
+            "rear": {
+              "album": "/wallpapers/1999-nissan-skyline-gtr-bnr34/spec02_rear_4x5.jpg",
+              "thumb": "/wallpapers/1999-nissan-skyline-gtr-bnr34/spec02_rear_thumb_720.jpg",
+              "wallpaperPrefix": "spec02_rear"
+            }
           }
         },
         {
@@ -502,6 +630,22 @@
             "mobile": "spec03_mobile_1080x1920.png",
             "socialSquareOr4x5": "spec03_card_1080x1350.jpg",
             "ogThumb": "spec03_og_1200x630.jpg"
+          },
+          "angles": {
+            "front": {
+              "album": "/wallpapers/1999-nissan-skyline-gtr-bnr34/spec03_front_4x5.jpg",
+              "thumb": "/wallpapers/1999-nissan-skyline-gtr-bnr34/spec03_front_thumb_720.jpg"
+            },
+            "side": {
+              "album": "/wallpapers/1999-nissan-skyline-gtr-bnr34/spec03_side_4x5.jpg",
+              "thumb": "/wallpapers/1999-nissan-skyline-gtr-bnr34/spec03_side_thumb_720.jpg",
+              "wallpaperPrefix": "spec03_side"
+            },
+            "rear": {
+              "album": "/wallpapers/1999-nissan-skyline-gtr-bnr34/spec03_rear_4x5.jpg",
+              "thumb": "/wallpapers/1999-nissan-skyline-gtr-bnr34/spec03_rear_thumb_720.jpg",
+              "wallpaperPrefix": "spec03_rear"
+            }
           }
         }
       ],

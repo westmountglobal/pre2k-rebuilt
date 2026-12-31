@@ -27,3 +27,20 @@ Set `NEXT_PUBLIC_ADSENSE_CLIENT` to show AdSense slots. Leave it empty and the s
 npm install
 npm run dev
 ```
+
+## Multi-angle albums and wallpapers
+
+Each spec in `data/cars.json` can carry an optional `angles` object with `front`, `side`, and `rear` entries:
+
+```json
+"angles": {
+  "front": { "album": "/wallpapers/<pack>/spec01_front_4x5.jpg", "thumb": "/wallpapers/<pack>/spec01_front_thumb_720.jpg" },
+  "side":  { "album": "/wallpapers/<pack>/spec01_side_4x5.jpg",  "thumb": "/wallpapers/<pack>/spec01_side_thumb_720.jpg", "wallpaperPrefix": "spec01_side" },
+  "rear":  { "album": "/wallpapers/<pack>/spec01_rear_4x5.jpg",  "thumb": "/wallpapers/<pack>/spec01_rear_thumb_720.jpg", "wallpaperPrefix": "spec01_rear" }
+}
+```
+
+- `album` is the 1080x1350 still shown in the car page album and lightbox. `thumb` is an optional smaller (720x900) copy for the grid.
+- Wallpaper files for an angle are found by file name in `public/wallpapers/<pack>/`: `<prefix>_desktop_2560x1440`, `<prefix>_mobile_1080x1920`, `<prefix>_card_1080x1350`, `<prefix>_og_1200x630` (png, jpg, or webp). Side and rear default to `specNN_side` and `specNN_rear`; front defaults to `specNN` and then `specNN_front`. An angle can also list explicit `sizes` and `downloads` paths.
+- Anything missing is hidden: a missing angle drops its tab or photo, a missing size drops its button. A file that fails to load in the browser is hidden too.
+- `npm run build` first runs `scripts/sync-wallpapers.mjs`, which copies new `specNN...` image files from `/workspace/pre2k-rebuilt/wallpapers/<pack>/` and `/workspace/pre2k-rebuilt/batch1/<pack>/wallpapers/` into pack folders that already exist under `public/wallpapers/`. It never creates a new pack folder, so unpublished cars stay unpublished.

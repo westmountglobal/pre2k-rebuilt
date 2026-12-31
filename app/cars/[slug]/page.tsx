@@ -3,7 +3,9 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { AdSlot } from "@/components/AdSlot";
 import { ValuationCard } from "@/components/ValuationCard";
+import { SpecAlbum } from "@/components/SpecAlbum";
 import { WallpaperGallery } from "@/components/WallpaperGallery";
+import { resolveCarMedia } from "@/lib/angles";
 import { getAllCars, getCarBySlug } from "@/lib/cars";
 import { SITE } from "@/lib/site";
 
@@ -46,6 +48,7 @@ export default async function CarPage({
   const { slug } = await params;
   const car = getCarBySlug(slug);
   if (!car) notFound();
+  const media = resolveCarMedia(car);
 
   return (
     <main>
@@ -86,7 +89,7 @@ export default async function CarPage({
       </section>
 
       <div className="shell space-y-10 py-12">
-        <WallpaperGallery car={car} compact />
+        <WallpaperGallery carName={car.shortName} specs={media.specs} compact />
 
         <AdSlot slot="car-article" />
 
@@ -106,11 +109,22 @@ export default async function CarPage({
               <p className="kicker">Visual breakdown</p>
               <h2 className="display mt-2 text-3xl text-white">Spec 01 / 02 / 03</h2>
               <p className="mt-4">{car.article.visualBreakdownIntro}</p>
+              {media.album.length > 0 ? (
+                <SpecAlbum carName={car.shortName} specs={media.specs} photos={media.album} />
+              ) : null}
               <div className="mt-5 grid gap-4">
                 {car.specs.length === 0 ? (
                   null
                 ) : (
-                  car.specs.map((spec) => (
+                  car.specs
+                    .filter(
+                      (spec) =>
+                        media.album.length === 0 ||
+                        !media.specs
+                          .find((m) => m.id === spec.id)
+                          ?.angles.some((angle) => angle.album),
+                    )
+                    .map((spec) => (
                     <div key={spec.id} className="panel p-5">
                       <p className="display text-lg text-white">
                         {spec.label} · {spec.name}

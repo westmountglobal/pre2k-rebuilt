@@ -17,6 +17,7 @@ export interface WallpaperSizes {
   original?: string;
 }
 
+
 export interface WallpaperDownloads {
   desktop: string;
   mobile: string;
@@ -24,6 +25,30 @@ export interface WallpaperDownloads {
   ogThumb: string;
   original?: string;
 }
+
+
+export type AngleKey = "front" | "side" | "rear";
+
+/**
+ * One camera angle of a spec.
+ * - album: full 1080x1350 album still shown in the lightbox
+ * - thumb: optional smaller copy for the album grid (falls back to album)
+ * - sizes / downloads: explicit wallpaper files for this angle (optional)
+ * - wallpaperPrefix: file-name prefix inside the car's wallpaper folder, e.g.
+ *   "spec01_side". Files are matched as
+ *   <prefix>_<desktop_2560x1440|mobile_1080x1920|card_1080x1350|og_1200x630>.<ext>
+ *   when present on disk (the folder's manifest.json may list them too).
+ *   Front also matches <specNN>_<size>, the pilot naming.
+ *   The front angle falls back to the spec's own sizes/downloads.
+ */
+export interface SpecAngle {
+  album?: string;
+  thumb?: string;
+  wallpaperPrefix?: string;
+  sizes?: Partial<WallpaperSizes>;
+  downloads?: Partial<WallpaperDownloads>;
+}
+
 
 export interface CarSpec {
   id: string;
@@ -34,7 +59,9 @@ export interface CarSpec {
   details: string;
   sizes: WallpaperSizes;
   downloads: WallpaperDownloads;
+  angles?: Partial<Record<AngleKey, SpecAngle>>;
 }
+
 
 export interface UsdRange {
   min: number;
@@ -42,10 +69,12 @@ export interface UsdRange {
   label: string;
 }
 
+
 export interface MarketSourceLink {
   name: string;
   url: string | null;
 }
+
 
 export interface MarketComp {
   price: number;
@@ -55,6 +84,7 @@ export interface MarketComp {
   detail: string;
   url: string | null;
 }
+
 
 export interface MarketRecord {
   driver: UsdRange | null;
@@ -68,10 +98,12 @@ export interface MarketRecord {
   asOf: string | null;
 }
 
+
 export interface FactorySpecRow {
   label: string;
   value: string;
 }
+
 
 export interface CarArticle {
   dek: string;
@@ -81,6 +113,7 @@ export interface CarArticle {
   buyersGuide: string[];
   inspection: string[];
 }
+
 
 export interface CarRecord {
   slug: string;
@@ -108,6 +141,7 @@ export interface CarRecord {
   article: CarArticle;
 }
 
+
 export interface CarsFile {
   schemaVersion: number;
   updated: string;
@@ -115,3 +149,4 @@ export interface CarsFile {
   lastVerified: string;
   cars: CarRecord[];
 }
+

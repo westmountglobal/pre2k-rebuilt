@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { WallpaperGallery } from "@/components/WallpaperGallery";
+import { resolveCarMedia } from "@/lib/angles";
 import { getCarsWithWallpapers } from "@/lib/cars";
 
 export const metadata: Metadata = {
@@ -21,7 +22,11 @@ export default function WallpapersPage() {
       </p>
       <div className="mt-10 space-y-8">
         {cars.map((car) => (
-          <WallpaperGallery key={car.slug} car={car} />
+          <WallpaperGallery
+            key={car.slug}
+            carName={car.shortName}
+            specs={resolveCarMedia(car).specs}
+          />
         ))}
       </div>
     </main>

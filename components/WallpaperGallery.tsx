@@ -2,7 +2,8 @@
 
 import { useEffect, useMemo, useState } from "react";
 import { WALLPAPER_SIZE_META } from "@/lib/site";
-import type { CarRecord, CarSpec, WallpaperSizeKey } from "@/lib/types";
+import type { ResolvedSpec } from "@/lib/angles";
+import type { AngleKey, WallpaperSizeKey } from "@/lib/types";
 
 const SIZE_ORDER: WallpaperSizeKey[] = [
   "desktop",
@@ -13,15 +14,19 @@ const SIZE_ORDER: WallpaperSizeKey[] = [
 ];
 
 export function WallpaperGallery({
-  car,
+  carName,
+  specs,
   compact = false,
 }: {
-  car: CarRecord;
+  carName: string;
+  specs: ResolvedSpec[];
   compact?: boolean;
 }) {
-  const [activeSpecId, setActiveSpecId] = useState(car.specs[0]?.id ?? "");
+  const [activeSpecId, setActiveSpecId] = useState(specs[0]?.id ?? "");
+  const [angle, setAngle] = useState<AngleKey>("front");
   const [size, setSize] = useState<WallpaperSizeKey>("desktop");
   const [lightbox, setLightbox] = useState(false);
+  const [broken, setBroken] = useState<Record<string, boolean>>({});
 
   useEffect(() => {
     if (!lightbox) return;
@@ -33,8 +38,8 @@ export function WallpaperGallery({
   }, [lightbox]);
 
   const spec = useMemo(
-    () => car.specs.find((item) => item.id === activeSpecId) ?? car.specs[0],
-    [activeSpecId, car.specs],
+    () => specs.find((item) => item.id === activeSpecId) ?? specs[0],
+    [activeSpecId, specs],
   );
 
   if (!spec) {
@@ -49,10 +54,21 @@ export function WallpaperGallery({
     );
   }
 
-  const availableSizes = SIZE_ORDER.filter((key) => Boolean(spec.sizes[key]));
-  const activeSize = spec.sizes[size] ? size : "desktop";
-  const preview = spec.sizes[activeSize];
-  const filename = spec.downloads[activeSize];
+  // Angles that have at least one wallpaper file that has not failed to load.
+  const angleOptions = spec.angles
+    .map((a) => ({ ...a, sizes: a.sizes.filter((s) => !broken[s.src]) }))
+    .filter((a) => a.sizes.length > 0);
+  const activeAngle = angleOptions.find((a) => a.key === angle) ?? angleOptions[0];
+  const availableSizes = activeAngle
+    ? SIZE_ORDER.filter((key) => activeAngle.sizes.some((s) => s.key === key))
+    : [];
+  const activeSize: WallpaperSizeKey = availableSizes.includes(size)
+    ? size
+    : (availableSizes[0] ?? "desktop");
+  const current = activeAngle?.sizes.find((s) => s.key === activeSize);
+  const preview = current?.src;
+  const filename = current?.filename;
+  const angleLabel = activeAngle && angleOptions.length > 1 ? ` · ${activeAngle.label}` : "";
 
   return (
     <section className="panel overflow-hidden">
@@ -60,7 +76,7 @@ export function WallpaperGallery({
         <div>
           <p className="kicker">Free wallpaper pack</p>
           <h2 className="display mt-2 text-2xl text-white">
-            {compact ? "Download this drop" : `${car.shortName} wallpapers`}
+            {compact ? "Download this drop" : `${carName} wallpapers`}
           </h2>
         </div>
         <p className="text-xs tracking-[0.14em] text-[#a8b0ba] uppercase">No signup · Full file</p>
@@ -70,15 +86,23 @@ export function WallpaperGallery({
         <button
           type="button"
           className="relative min-h-[320px] bg-[#0b0c0e]"
-          onClick={() => setLightbox(true)}
-          aria-label={`Preview ${spec.label} ${WALLPAPER_SIZE_META[activeSize].label}`}
+          onClick={() => preview && setLightbox(true)}
+          aria-label={`Preview ${spec.label}${angleLabel} ${WALLPAPER_SIZE_META[activeSize].label}`}
         >
-          <img src={preview} alt={`${car.shortName} ${spec.label}`} className="mx-auto max-h-[560px] w-full object-contain" />
+          {preview ? (
+            <img
+              key={preview}
+              src={preview}
+              alt={`${carName} ${spec.label}${angleLabel}`}
+              className="mx-auto max-h-[560px] w-full object-contain"
+              onError={() => setBroken((b) => ({ ...b, [preview]: true }))}
+            />
+          ) : null}
         </button>
 
         <div className="space-y-5 p-5">
           <div className="flex flex-wrap gap-2">
-            {car.specs.map((item) => (
+            {specs.map((item) => (
               <button
                 key={item.id}
                 type="button"
@@ -90,7 +114,31 @@ export function WallpaperGallery({
             ))}
           </div>
 
-          <SpecCopy spec={spec} />
+          <div>
+            <p className="display text-lg text-white">
+              {spec.label} · {spec.name}
+            </p>
+            <p className="mt-2 text-sm leading-6 text-[#c9c3b8]">{spec.finish}</p>
+            <p className="text-sm leading-6 text-[#a8b0ba]">{spec.wheels}</p>
+            <p className="text-sm leading-6 text-[#a8b0ba]">{spec.details}</p>
+          </div>
+
+          {angleOptions.length > 1 ? (
+            <div className="flex flex-wrap items-center gap-2" role="group" aria-label="Angle">
+              <span className="mr-1 text-xs tracking-[0.14em] text-[#a8b0ba] uppercase">Angle</span>
+              {angleOptions.map((a) => (
+                <button
+                  key={a.key}
+                  type="button"
+                  className={`badge ${activeAngle?.key === a.key ? "badge-live" : ""}`}
+                  aria-pressed={activeAngle?.key === a.key}
+                  onClick={() => setAngle(a.key)}
+                >
+                  {a.label}
+                </button>
+              ))}
+            </div>
+          ) : null}
 
           <div className="flex flex-wrap gap-2">
             {availableSizes.map((key) => (
@@ -106,20 +154,26 @@ export function WallpaperGallery({
           </div>
 
           <div className="flex flex-wrap gap-3">
-            <a className="btn btn-primary" href={preview} download={filename}>
-              Free Download
-            </a>
-            <button type="button" className="btn btn-ghost" onClick={() => setLightbox(true)}>
-              Full-screen preview
-            </button>
+            {preview ? (
+              <a className="btn btn-primary" href={preview} download={filename}>
+                Free Download
+              </a>
+            ) : null}
+            {preview ? (
+              <button type="button" className="btn btn-ghost" onClick={() => setLightbox(true)}>
+                Full-screen preview
+              </button>
+            ) : null}
           </div>
-          <p className="text-xs leading-5 text-[#8b929c]">
-            {WALLPAPER_SIZE_META[activeSize].label} file · {WALLPAPER_SIZE_META[activeSize].ratio} · {filename}
-          </p>
+          {filename ? (
+            <p className="text-xs leading-5 text-[#8b929c]">
+              {WALLPAPER_SIZE_META[activeSize].label} file · {WALLPAPER_SIZE_META[activeSize].ratio} · {filename}
+            </p>
+          ) : null}
         </div>
       </div>
 
-      {lightbox ? (
+      {lightbox && preview ? (
         <div
           className="lightbox"
           role="dialog"
@@ -136,25 +190,12 @@ export function WallpaperGallery({
           </button>
           <img
             src={preview}
-            alt={`${car.shortName} ${spec.label} preview`}
+            alt={`${carName} ${spec.label}${angleLabel} preview`}
             className="max-h-[88vh] max-w-[94vw] object-contain"
             onClick={(event) => event.stopPropagation()}
           />
         </div>
       ) : null}
     </section>
-  );
-}
-
-function SpecCopy({ spec }: { spec: CarSpec }) {
-  return (
-    <div>
-      <p className="display text-lg text-white">
-        {spec.label} · {spec.name}
-      </p>
-      <p className="mt-2 text-sm leading-6 text-[#c9c3b8]">{spec.finish}</p>
-      <p className="text-sm leading-6 text-[#a8b0ba]">{spec.wheels}</p>
-      <p className="text-sm leading-6 text-[#a8b0ba]">{spec.details}</p>
-    </div>
   );
 }
