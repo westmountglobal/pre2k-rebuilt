@@ -82,7 +82,7 @@ export default async function CarPage({
             <div className="hairline mt-4" />
             <p className="mt-5 max-w-xl text-base leading-7 text-[#c9c3b8]">{car.article.dek}</p>
             <p className="mt-4 text-sm text-[#a8b0ba]">
-              {car.engine} · {car.factoryHpDisplay} · {car.transmission}
+              {[car.engine, car.factoryHpDisplay, car.transmission].filter(Boolean).join(" · ")}
             </p>
           </div>
         </div>
@@ -138,6 +138,7 @@ export default async function CarPage({
               </div>
             </section>
 
+            {car.article.buyersGuide.length > 0 || car.article.inspection.length > 0 ? (
             <section>
               <p className="kicker">Buyer’s guide</p>
               <h2 className="display mt-2 text-3xl text-white">What to inspect</h2>
@@ -152,6 +153,7 @@ export default async function CarPage({
                 ))}
               </ul>
             </section>
+            ) : null}
           </div>
 
           <aside className="space-y-5">

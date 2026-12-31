@@ -776,6 +776,172 @@
       }
     },
     {
+      "slug": "1988-lamborghini-countach-5000qv",
+      "year": 1988,
+      "make": "Lamborghini",
+      "model": "Countach 5000 QV",
+      "shortName": "Countach 5000 QV",
+      "chassis": "LP5000 QV",
+      "continent": "Europe",
+      "status": "featured",
+      "statusLabel": "Featured Drop",
+      "engine": "5.2-litre V12",
+      "factoryHp": null,
+      "factoryHpUnit": "hp",
+      "factoryHpDisplay": "",
+      "productionVolume": null,
+      "productionNote": "",
+      "drivetrain": "",
+      "transmission": "",
+      "summary": "The definitive poster car of the late 1980s: raw, wide, and uncompromisingly analog.",
+      "heroImage": "/wallpapers/1988-lamborghini-countach-5000qv/spec02_front_desktop_2560x1440.png",
+      "cardImage": "/wallpapers/1988-lamborghini-countach-5000qv/spec02_front_card_1080x1350.jpg",
+      "specs": [
+        {
+          "id": "spec-01",
+          "label": "SPEC 01",
+          "name": "Nero Tenebre Forged",
+          "finish": "Deep obsidian black over a clean wingless 5000 QV wedge body",
+          "wheels": "Deep-dish brushed bronze 5-spoke forged wheels",
+          "details": "Subtle lowered stance.",
+          "sizes": {
+            "desktop": "/wallpapers/1988-lamborghini-countach-5000qv/spec01_front_desktop_2560x1440.png",
+            "mobile": "/wallpapers/1988-lamborghini-countach-5000qv/spec01_front_mobile_1080x1920.png",
+            "socialSquareOr4x5": "/wallpapers/1988-lamborghini-countach-5000qv/spec01_front_card_1080x1350.jpg",
+            "ogThumb": "/wallpapers/1988-lamborghini-countach-5000qv/spec01_front_og_1200x630.jpg"
+          },
+          "downloads": {
+            "desktop": "spec01_front_desktop_2560x1440.png",
+            "mobile": "spec01_front_mobile_1080x1920.png",
+            "socialSquareOr4x5": "spec01_front_card_1080x1350.jpg",
+            "ogThumb": "spec01_front_og_1200x630.jpg"
+          },
+          "angles": {
+            "front": {
+              "album": "/wallpapers/1988-lamborghini-countach-5000qv/spec01_front_4x5.jpg",
+              "thumb": "/wallpapers/1988-lamborghini-countach-5000qv/spec01_front_thumb_720.jpg"
+            },
+            "side": {
+              "album": "/wallpapers/1988-lamborghini-countach-5000qv/spec01_side_4x5.jpg",
+              "thumb": "/wallpapers/1988-lamborghini-countach-5000qv/spec01_side_thumb_720.jpg",
+              "wallpaperPrefix": "spec01_side"
+            },
+            "rear": {
+              "album": "/wallpapers/1988-lamborghini-countach-5000qv/spec01_rear_4x5.jpg",
+              "thumb": "/wallpapers/1988-lamborghini-countach-5000qv/spec01_rear_thumb_720.jpg",
+              "wallpaperPrefix": "spec01_rear"
+            }
+          }
+        },
+        {
+          "id": "spec-02",
+          "label": "SPEC 02",
+          "name": "Bianco Polo Mesh",
+          "finish": "Classic pearl white keeping the pure wingless QV lines",
+          "wheels": "Polished-lip silver multi-spoke mesh forged wheels",
+          "details": "",
+          "sizes": {
+            "desktop": "/wallpapers/1988-lamborghini-countach-5000qv/spec02_front_desktop_2560x1440.png",
+            "mobile": "/wallpapers/1988-lamborghini-countach-5000qv/spec02_front_mobile_1080x1920.png",
+            "socialSquareOr4x5": "/wallpapers/1988-lamborghini-countach-5000qv/spec02_front_card_1080x1350.jpg",
+            "ogThumb": "/wallpapers/1988-lamborghini-countach-5000qv/spec02_front_og_1200x630.jpg"
+          },
+          "downloads": {
+            "desktop": "spec02_front_desktop_2560x1440.png",
+            "mobile": "spec02_front_mobile_1080x1920.png",
+            "socialSquareOr4x5": "spec02_front_card_1080x1350.jpg",
+            "ogThumb": "spec02_front_og_1200x630.jpg"
+          },
+          "angles": {
+            "front": {
+              "album": "/wallpapers/1988-lamborghini-countach-5000qv/spec02_front_4x5.jpg",
+              "thumb": "/wallpapers/1988-lamborghini-countach-5000qv/spec02_front_thumb_720.jpg"
+            },
+            "side": {
+              "album": "/wallpapers/1988-lamborghini-countach-5000qv/spec02_side_4x5.jpg",
+              "thumb": "/wallpapers/1988-lamborghini-countach-5000qv/spec02_side_thumb_720.jpg",
+              "wallpaperPrefix": "spec02_side"
+            },
+            "rear": {
+              "album": "/wallpapers/1988-lamborghini-countach-5000qv/spec02_rear_4x5.jpg",
+              "thumb": "/wallpapers/1988-lamborghini-countach-5000qv/spec02_rear_thumb_720.jpg",
+              "wallpaperPrefix": "spec02_rear"
+            }
+          }
+        },
+        {
+          "id": "spec-03",
+          "label": "SPEC 03",
+          "name": "Viola Parsifae GT",
+          "finish": "Rare metallic royal purple widebody build with boxed fender arches",
+          "wheels": "Dark anthracite forged wheels over yellow calipers",
+          "details": "Carbon front splitter and rear diffuser, Countach GT rear wing.",
+          "sizes": {
+            "desktop": "/wallpapers/1988-lamborghini-countach-5000qv/spec03_front_desktop_2560x1440.png",
+            "mobile": "/wallpapers/1988-lamborghini-countach-5000qv/spec03_front_mobile_1080x1920.png",
+            "socialSquareOr4x5": "/wallpapers/1988-lamborghini-countach-5000qv/spec03_front_card_1080x1350.jpg",
+            "ogThumb": "/wallpapers/1988-lamborghini-countach-5000qv/spec03_front_og_1200x630.jpg"
+          },
+          "downloads": {
+            "desktop": "spec03_front_desktop_2560x1440.png",
+            "mobile": "spec03_front_mobile_1080x1920.png",
+            "socialSquareOr4x5": "spec03_front_card_1080x1350.jpg",
+            "ogThumb": "spec03_front_og_1200x630.jpg"
+          },
+          "angles": {
+            "front": {
+              "album": "/wallpapers/1988-lamborghini-countach-5000qv/spec03_front_4x5.jpg",
+              "thumb": "/wallpapers/1988-lamborghini-countach-5000qv/spec03_front_thumb_720.jpg"
+            },
+            "side": {
+              "album": "/wallpapers/1988-lamborghini-countach-5000qv/spec03_side_4x5.jpg",
+              "thumb": "/wallpapers/1988-lamborghini-countach-5000qv/spec03_side_thumb_720.jpg",
+              "wallpaperPrefix": "spec03_side"
+            },
+            "rear": {
+              "album": "/wallpapers/1988-lamborghini-countach-5000qv/spec03_rear_4x5.jpg",
+              "thumb": "/wallpapers/1988-lamborghini-countach-5000qv/spec03_rear_thumb_720.jpg",
+              "wallpaperPrefix": "spec03_rear"
+            }
+          }
+        }
+      ],
+      "market": {
+        "driver": null,
+        "good": null,
+        "concours": null,
+        "marketNote": null,
+        "sources": [],
+        "sourceLinks": [],
+        "comps": [],
+        "valuationStatus": "pending",
+        "asOf": null
+      },
+      "article": {
+        "dek": "The definitive poster car of the late 1980s: raw, wide, and uncompromisingly analog.",
+        "history": [
+          "Introduced in 1985 as the ultimate evolution of Marcello Gandini's wedge-shaped supercar, the Lamborghini Countach 5000 Quattrovalvole (LP5000 QV) brought four-valve-per-cylinder heads to Lamborghini's mid-mounted, longitudinally placed 5.2-liter V12. Built around a tubular spaceframe chassis with scissor doors, flush pop-up headlights, and sharp trapezoidal side NACA ducts, the QV earned its unmistakable raised louvered rear engine cover to clear its top-mounted intake hardware—six downdraft Weber carburetors on European-market cars and Bosch K-Jetronic fuel injection on North American examples. By 1988, the 5000 QV stood as the definitive poster car of the late 1980s: raw, wide, and uncompromisingly analog. For Pre2K Rebuilt, we kept the Gandini silhouette completely static and grounded in three distinct interpretations—Nero Tenebre Forged in dark obsidian with brushed bronze five-spokes, Bianco Polo Mesh in classic white on polished-lip silver mesh, and Viola Parsifae GT in rare metallic purple with widebody arches and full track aero."
+        ],
+        "factorySpecs": [
+          {
+            "label": "Chassis",
+            "value": "Tubular spaceframe"
+          },
+          {
+            "label": "Engine",
+            "value": "Mid-mounted, longitudinal 5.2-litre V12, four valves per cylinder"
+          },
+          {
+            "label": "Fuel system",
+            "value": "Six downdraft Weber carburetors (European market); Bosch K-Jetronic fuel injection (North America)"
+          }
+        ],
+        "visualBreakdownIntro": "For Pre2K Rebuilt, we kept the Gandini silhouette completely static and grounded in three distinct interpretations—Nero Tenebre Forged in dark obsidian with brushed bronze five-spokes, Bianco Polo Mesh in classic white on polished-lip silver mesh, and Viola Parsifae GT in rare metallic purple with widebody arches and full track aero.",
+        "buyersGuide": [],
+        "inspection": []
+      }
+    },
+    {
       "slug": "1994-mercedes-benz-e500",
       "year": 1994,
       "make": "Mercedes-Benz",
@@ -1602,11 +1768,120 @@
       "drivetrain": "Rear-wheel drive",
       "transmission": "4-speed automatic",
       "summary": "The factory black turbo Buick: 547 cars, a 3.8-litre turbo V6, and the Grand National’s final, numbered form.",
-      "status": "upcoming",
-      "statusLabel": "Upcoming Drop",
-      "heroImage": null,
-      "cardImage": null,
-      "specs": [],
+      "status": "featured",
+      "statusLabel": "Featured Drop",
+      "heroImage": "/wallpapers/1987-buick-gnx/spec02_front_desktop_2560x1440.png",
+      "cardImage": "/wallpapers/1987-buick-gnx/spec02_front_card_1080x1350.jpg",
+      "specs": [
+        {
+          "id": "spec-01",
+          "label": "SPEC 01",
+          "name": "Obsidian Black Mesh",
+          "finish": "Mirror gloss jet black",
+          "wheels": "18\" gloss-black cross-lace mesh wheels with machined lips",
+          "details": "Subtle front air dam.",
+          "sizes": {
+            "desktop": "/wallpapers/1987-buick-gnx/spec01_front_desktop_2560x1440.png",
+            "mobile": "/wallpapers/1987-buick-gnx/spec01_front_mobile_1080x1920.png",
+            "socialSquareOr4x5": "/wallpapers/1987-buick-gnx/spec01_front_card_1080x1350.jpg",
+            "ogThumb": "/wallpapers/1987-buick-gnx/spec01_front_og_1200x630.jpg"
+          },
+          "downloads": {
+            "desktop": "spec01_front_desktop_2560x1440.png",
+            "mobile": "spec01_front_mobile_1080x1920.png",
+            "socialSquareOr4x5": "spec01_front_card_1080x1350.jpg",
+            "ogThumb": "spec01_front_og_1200x630.jpg"
+          },
+          "angles": {
+            "front": {
+              "album": "/wallpapers/1987-buick-gnx/spec01_front_4x5.jpg",
+              "thumb": "/wallpapers/1987-buick-gnx/spec01_front_thumb_720.jpg"
+            },
+            "side": {
+              "album": "/wallpapers/1987-buick-gnx/spec01_side_4x5.jpg",
+              "thumb": "/wallpapers/1987-buick-gnx/spec01_side_thumb_720.jpg",
+              "wallpaperPrefix": "spec01_side"
+            },
+            "rear": {
+              "album": "/wallpapers/1987-buick-gnx/spec01_rear_4x5.jpg",
+              "thumb": "/wallpapers/1987-buick-gnx/spec01_rear_thumb_720.jpg",
+              "wallpaperPrefix": "spec01_rear"
+            }
+          }
+        },
+        {
+          "id": "spec-02",
+          "label": "SPEC 02",
+          "name": "Pearl Silver Forged",
+          "finish": "Warm pearl silver metallic with blackout trim",
+          "wheels": "Satin dark-gunmetal 5-spoke deep-dish forged wheels",
+          "details": "Bronze calipers.",
+          "sizes": {
+            "desktop": "/wallpapers/1987-buick-gnx/spec02_front_desktop_2560x1440.png",
+            "mobile": "/wallpapers/1987-buick-gnx/spec02_front_mobile_1080x1920.png",
+            "socialSquareOr4x5": "/wallpapers/1987-buick-gnx/spec02_front_card_1080x1350.jpg",
+            "ogThumb": "/wallpapers/1987-buick-gnx/spec02_front_og_1200x630.jpg"
+          },
+          "downloads": {
+            "desktop": "spec02_front_desktop_2560x1440.png",
+            "mobile": "spec02_front_mobile_1080x1920.png",
+            "socialSquareOr4x5": "spec02_front_card_1080x1350.jpg",
+            "ogThumb": "spec02_front_og_1200x630.jpg"
+          },
+          "angles": {
+            "front": {
+              "album": "/wallpapers/1987-buick-gnx/spec02_front_4x5.jpg",
+              "thumb": "/wallpapers/1987-buick-gnx/spec02_front_thumb_720.jpg"
+            },
+            "side": {
+              "album": "/wallpapers/1987-buick-gnx/spec02_side_4x5.jpg",
+              "thumb": "/wallpapers/1987-buick-gnx/spec02_side_thumb_720.jpg",
+              "wallpaperPrefix": "spec02_side"
+            },
+            "rear": {
+              "album": "/wallpapers/1987-buick-gnx/spec02_rear_4x5.jpg",
+              "thumb": "/wallpapers/1987-buick-gnx/spec02_rear_thumb_720.jpg",
+              "wallpaperPrefix": "spec02_rear"
+            }
+          }
+        },
+        {
+          "id": "spec-03",
+          "label": "SPEC 03",
+          "name": "Crimson Ruby Street",
+          "finish": "Rare exotic deep ruby crimson",
+          "wheels": "Champagne-gold 10-spoke wheels with red calipers",
+          "details": "Lowered pro-touring stance, carbon front air dam and side skirts, rear ducktail.",
+          "sizes": {
+            "desktop": "/wallpapers/1987-buick-gnx/spec03_front_desktop_2560x1440.png",
+            "mobile": "/wallpapers/1987-buick-gnx/spec03_front_mobile_1080x1920.png",
+            "socialSquareOr4x5": "/wallpapers/1987-buick-gnx/spec03_front_card_1080x1350.jpg",
+            "ogThumb": "/wallpapers/1987-buick-gnx/spec03_front_og_1200x630.jpg"
+          },
+          "downloads": {
+            "desktop": "spec03_front_desktop_2560x1440.png",
+            "mobile": "spec03_front_mobile_1080x1920.png",
+            "socialSquareOr4x5": "spec03_front_card_1080x1350.jpg",
+            "ogThumb": "spec03_front_og_1200x630.jpg"
+          },
+          "angles": {
+            "front": {
+              "album": "/wallpapers/1987-buick-gnx/spec03_front_4x5.jpg",
+              "thumb": "/wallpapers/1987-buick-gnx/spec03_front_thumb_720.jpg"
+            },
+            "side": {
+              "album": "/wallpapers/1987-buick-gnx/spec03_side_4x5.jpg",
+              "thumb": "/wallpapers/1987-buick-gnx/spec03_side_thumb_720.jpg",
+              "wallpaperPrefix": "spec03_side"
+            },
+            "rear": {
+              "album": "/wallpapers/1987-buick-gnx/spec03_rear_4x5.jpg",
+              "thumb": "/wallpapers/1987-buick-gnx/spec03_rear_thumb_720.jpg",
+              "wallpaperPrefix": "spec03_rear"
+            }
+          }
+        }
+      ],
       "market": {
         "driver": {
           "min": 192500,
@@ -1680,8 +1955,8 @@
       "article": {
         "dek": "The factory black turbo Buick: 547 cars, a 3.8-litre turbo V6, and the Grand National’s final, numbered form.",
         "history": [
-          "Buick closed the Grand National story in 1987 with the GNX, developed with ASC/McLaren. Official output was 276 hp from the turbocharged 3.8-litre V6, and production stopped at 547 cars.",
-          "The GNX is already a dark-palette factory car. A Pre2K Rebuilt treatment has to respect that: black paint, fender vents, and a cabin that was never trying to be European."
+          "Buick closed the Grand National story in 1987 with the GNX, developed with ASC/McLaren. It is a rear-wheel-drive G-body coupe powered by a turbocharged 3.8-litre V6, officially rated at 276 horsepower and 360 lb-ft of torque, and paired with a four-speed automatic. Production stopped at 547 cars, all automatics, which is why the GNX is remembered as the numbered final form of the Grand National.",
+          "The factory car is already a dark-palette icon: black paint, blackout trim, the four-slat front fender vents, and a cabin that was never trying to be European. For Pre2K Rebuilt, those proportions stay intact across three directions. Spec 01 keeps the black GNX look with gloss-black cross-lace mesh wheels and a subtle front air dam. Spec 02 moves to warm pearl silver metallic on satin dark-gunmetal five-spoke forged wheels with bronze calipers, still a light-touch treatment. Spec 03 is the heavily modified build, in deep ruby crimson, with a lowered stance, carbon aero, and champagne-gold ten-spoke wheels."
         ],
         "factorySpecs": [
           {
@@ -1705,7 +1980,7 @@
             "value": "547 units, 1987"
           }
         ],
-        "visualBreakdownIntro": "Concept wallpapers for this car are coming soon.",
+        "visualBreakdownIntro": "For Pre2K Rebuilt, those proportions stay intact across three directions.",
         "buyersGuide": [
           "Confirm GNX identity, plaque, and matching numbers. Grand Nationals are often dressed as GNX cars.",
           "The turbo V6 needs a documented fuel, ignition, and cooling history.",
@@ -1867,11 +2142,120 @@
       "drivetrain": "All-wheel drive",
       "transmission": "4-speed automatic",
       "summary": "A turbocharged, all-wheel-drive compact pickup built to embarrass sports cars: 280 hp, 2,995 trucks, one model year.",
-      "status": "upcoming",
-      "statusLabel": "Upcoming Drop",
-      "heroImage": null,
-      "cardImage": null,
-      "specs": [],
+      "status": "featured",
+      "statusLabel": "Featured Drop",
+      "heroImage": "/wallpapers/1991-gmc-syclone/spec02_front_desktop_2560x1440.png",
+      "cardImage": "/wallpapers/1991-gmc-syclone/spec02_front_card_1080x1350.jpg",
+      "specs": [
+        {
+          "id": "spec-01",
+          "label": "SPEC 01",
+          "name": "Obsidian Black Gunmetal Six",
+          "finish": "Deep gloss obsidian black with the dark lower cladding kept",
+          "wheels": "18\" satin gunmetal 6-spoke forged wheels with polished lips",
+          "details": "Subtle front lip.",
+          "sizes": {
+            "desktop": "/wallpapers/1991-gmc-syclone/spec01_front_desktop_2560x1440.png",
+            "mobile": "/wallpapers/1991-gmc-syclone/spec01_front_mobile_1080x1920.png",
+            "socialSquareOr4x5": "/wallpapers/1991-gmc-syclone/spec01_front_card_1080x1350.jpg",
+            "ogThumb": "/wallpapers/1991-gmc-syclone/spec01_front_og_1200x630.jpg"
+          },
+          "downloads": {
+            "desktop": "spec01_front_desktop_2560x1440.png",
+            "mobile": "spec01_front_mobile_1080x1920.png",
+            "socialSquareOr4x5": "spec01_front_card_1080x1350.jpg",
+            "ogThumb": "spec01_front_og_1200x630.jpg"
+          },
+          "angles": {
+            "front": {
+              "album": "/wallpapers/1991-gmc-syclone/spec01_front_4x5.jpg",
+              "thumb": "/wallpapers/1991-gmc-syclone/spec01_front_thumb_720.jpg"
+            },
+            "side": {
+              "album": "/wallpapers/1991-gmc-syclone/spec01_side_4x5.jpg",
+              "thumb": "/wallpapers/1991-gmc-syclone/spec01_side_thumb_720.jpg",
+              "wallpaperPrefix": "spec01_side"
+            },
+            "rear": {
+              "album": "/wallpapers/1991-gmc-syclone/spec01_rear_4x5.jpg",
+              "thumb": "/wallpapers/1991-gmc-syclone/spec01_rear_thumb_720.jpg",
+              "wallpaperPrefix": "spec01_rear"
+            }
+          }
+        },
+        {
+          "id": "spec-02",
+          "label": "SPEC 02",
+          "name": "Sterling Silver Mesh",
+          "finish": "Clean traditional silver metallic",
+          "wheels": "18\" polished silver multi-spoke mesh wheels",
+          "details": "The same light-touch stance.",
+          "sizes": {
+            "desktop": "/wallpapers/1991-gmc-syclone/spec02_front_desktop_2560x1440.png",
+            "mobile": "/wallpapers/1991-gmc-syclone/spec02_front_mobile_1080x1920.png",
+            "socialSquareOr4x5": "/wallpapers/1991-gmc-syclone/spec02_front_card_1080x1350.jpg",
+            "ogThumb": "/wallpapers/1991-gmc-syclone/spec02_front_og_1200x630.jpg"
+          },
+          "downloads": {
+            "desktop": "spec02_front_desktop_2560x1440.png",
+            "mobile": "spec02_front_mobile_1080x1920.png",
+            "socialSquareOr4x5": "spec02_front_card_1080x1350.jpg",
+            "ogThumb": "spec02_front_og_1200x630.jpg"
+          },
+          "angles": {
+            "front": {
+              "album": "/wallpapers/1991-gmc-syclone/spec02_front_4x5.jpg",
+              "thumb": "/wallpapers/1991-gmc-syclone/spec02_front_thumb_720.jpg"
+            },
+            "side": {
+              "album": "/wallpapers/1991-gmc-syclone/spec02_side_4x5.jpg",
+              "thumb": "/wallpapers/1991-gmc-syclone/spec02_side_thumb_720.jpg",
+              "wallpaperPrefix": "spec02_side"
+            },
+            "rear": {
+              "album": "/wallpapers/1991-gmc-syclone/spec02_rear_4x5.jpg",
+              "thumb": "/wallpapers/1991-gmc-syclone/spec02_rear_thumb_720.jpg",
+              "wallpaperPrefix": "spec02_rear"
+            }
+          }
+        },
+        {
+          "id": "spec-03",
+          "label": "SPEC 03",
+          "name": "Amethyst Purple Widebody",
+          "finish": "Rare exotic amethyst purple metallic",
+          "wheels": "19\" brushed bronze deep-dish multi-spoke wheels",
+          "details": "Widebody kit, flared arches, side skirts, a deep front splitter.",
+          "sizes": {
+            "desktop": "/wallpapers/1991-gmc-syclone/spec03_front_desktop_2560x1440.png",
+            "mobile": "/wallpapers/1991-gmc-syclone/spec03_front_mobile_1080x1920.png",
+            "socialSquareOr4x5": "/wallpapers/1991-gmc-syclone/spec03_front_card_1080x1350.jpg",
+            "ogThumb": "/wallpapers/1991-gmc-syclone/spec03_front_og_1200x630.jpg"
+          },
+          "downloads": {
+            "desktop": "spec03_front_desktop_2560x1440.png",
+            "mobile": "spec03_front_mobile_1080x1920.png",
+            "socialSquareOr4x5": "spec03_front_card_1080x1350.jpg",
+            "ogThumb": "spec03_front_og_1200x630.jpg"
+          },
+          "angles": {
+            "front": {
+              "album": "/wallpapers/1991-gmc-syclone/spec03_front_4x5.jpg",
+              "thumb": "/wallpapers/1991-gmc-syclone/spec03_front_thumb_720.jpg"
+            },
+            "side": {
+              "album": "/wallpapers/1991-gmc-syclone/spec03_side_4x5.jpg",
+              "thumb": "/wallpapers/1991-gmc-syclone/spec03_side_thumb_720.jpg",
+              "wallpaperPrefix": "spec03_side"
+            },
+            "rear": {
+              "album": "/wallpapers/1991-gmc-syclone/spec03_rear_4x5.jpg",
+              "thumb": "/wallpapers/1991-gmc-syclone/spec03_rear_thumb_720.jpg",
+              "wallpaperPrefix": "spec03_rear"
+            }
+          }
+        }
+      ],
       "market": {
         "driver": {
           "min": 15000,
@@ -1944,8 +2328,8 @@
       "article": {
         "dek": "A turbocharged, all-wheel-drive compact pickup built to embarrass sports cars: 280 hp, 2,995 trucks, one model year.",
         "history": [
-          "GMC built the Syclone for 1991 as a turbocharged, all-wheel-drive compact pickup with a 4.3-litre V6 rated at 280 hp. Production is documented at 2,995 trucks.",
-          "GMC designed the Syclone for performance, not utility. Buyers should inspect the bed, frame, and the all-wheel-drive hardware under a body that was never meant to be rare until it was."
+          "GMC built the Syclone for the 1991 model year only, turning the compact S-15 pickup into a turbocharged, all-wheel-drive sport truck. Its 4.3-litre turbocharged V6 was rated at 280 hp and 360 lb-ft of torque, sent through a 4-speed automatic. Production is documented at 2,995 trucks. Visually it stayed close to the regular-cab, short-bed Sonoma shape, set apart by dark lower body cladding, a body-colour front air dam, and a flush tonneau cover over the bed.",
+          "For Pre2K Rebuilt, we kept those proportions intact across three directions. Spec 01 is Obsidian Black with satin gunmetal 6-spoke forged wheels and a subtle front lip. Spec 02 moves to traditional Sterling Silver on polished silver multi-spoke mesh wheels, with the same light-touch stance. Spec 03 is the heavily modified build: rare amethyst purple metallic, a widebody kit with flared arches and side skirts, a deep front splitter, and brushed bronze deep-dish wheels."
         ],
         "factorySpecs": [
           {
@@ -1969,7 +2353,7 @@
             "value": "2,995 units, 1991"
           }
         ],
-        "visualBreakdownIntro": "Concept wallpapers for this car are coming soon.",
+        "visualBreakdownIntro": "For Pre2K Rebuilt, we kept those proportions intact across three directions.",
         "buyersGuide": [
           "Confirm Syclone identity and the turbo all-wheel-drive specification.",
           "Inspect the frame, bed, and cab mounts.",
