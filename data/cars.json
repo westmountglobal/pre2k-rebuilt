@@ -958,11 +958,120 @@
       "drivetrain": "Rear-wheel drive",
       "transmission": "4-speed automatic",
       "summary": "Porsche-assembled wide-body sleeper: a 5.0-litre V8 in a W124 that still looks like a taxi until the arches give it away.",
-      "status": "upcoming",
-      "statusLabel": "Upcoming Drop",
-      "heroImage": null,
-      "cardImage": null,
-      "specs": [],
+      "status": "preview",
+      "statusLabel": "Preview Drop",
+      "heroImage": "/wallpapers/1994-mercedes-benz-e500/spec02_front_desktop_2560x1440.png",
+      "cardImage": "/wallpapers/1994-mercedes-benz-e500/spec02_front_card_1080x1350.jpg",
+      "specs": [
+        {
+          "id": "spec-01",
+          "label": "SPEC 01",
+          "name": "Obsidian Monoblock",
+          "finish": "Deep Blue-Black Metallic with charcoal Sacco cladding",
+          "wheels": "18-inch satin gunmetal 5-spoke monoblocks with machined lips",
+          "details": "Subtle front chin lip, lowered stance.",
+          "sizes": {
+            "desktop": "/wallpapers/1994-mercedes-benz-e500/spec01_front_desktop_2560x1440.png",
+            "mobile": "/wallpapers/1994-mercedes-benz-e500/spec01_front_mobile_1080x1920.png",
+            "socialSquareOr4x5": "/wallpapers/1994-mercedes-benz-e500/spec01_front_card_1080x1350.jpg",
+            "ogThumb": "/wallpapers/1994-mercedes-benz-e500/spec01_front_og_1200x630.jpg"
+          },
+          "downloads": {
+            "desktop": "spec01_front_desktop_2560x1440.png",
+            "mobile": "spec01_front_mobile_1080x1920.png",
+            "socialSquareOr4x5": "spec01_front_card_1080x1350.jpg",
+            "ogThumb": "spec01_front_og_1200x630.jpg"
+          },
+          "angles": {
+            "front": {
+              "album": "/wallpapers/1994-mercedes-benz-e500/spec01_front_4x5.jpg",
+              "thumb": "/wallpapers/1994-mercedes-benz-e500/spec01_front_thumb_720.jpg"
+            },
+            "side": {
+              "album": "/wallpapers/1994-mercedes-benz-e500/spec01_side_4x5.jpg",
+              "thumb": "/wallpapers/1994-mercedes-benz-e500/spec01_side_thumb_720.jpg",
+              "wallpaperPrefix": "spec01_side"
+            },
+            "rear": {
+              "album": "/wallpapers/1994-mercedes-benz-e500/spec01_rear_4x5.jpg",
+              "thumb": "/wallpapers/1994-mercedes-benz-e500/spec01_rear_thumb_720.jpg",
+              "wallpaperPrefix": "spec01_rear"
+            }
+          }
+        },
+        {
+          "id": "spec-02",
+          "label": "SPEC 02",
+          "name": "Brilliant Silver Forged",
+          "finish": "Traditional Brilliant Silver Metallic with clean OEM+ body lines",
+          "wheels": "18-inch brushed-silver forged wheels",
+          "details": "Subtle chin lip, lowered stance.",
+          "sizes": {
+            "desktop": "/wallpapers/1994-mercedes-benz-e500/spec02_front_desktop_2560x1440.png",
+            "mobile": "/wallpapers/1994-mercedes-benz-e500/spec02_front_mobile_1080x1920.png",
+            "socialSquareOr4x5": "/wallpapers/1994-mercedes-benz-e500/spec02_front_card_1080x1350.jpg",
+            "ogThumb": "/wallpapers/1994-mercedes-benz-e500/spec02_front_og_1200x630.jpg"
+          },
+          "downloads": {
+            "desktop": "spec02_front_desktop_2560x1440.png",
+            "mobile": "spec02_front_mobile_1080x1920.png",
+            "socialSquareOr4x5": "spec02_front_card_1080x1350.jpg",
+            "ogThumb": "spec02_front_og_1200x630.jpg"
+          },
+          "angles": {
+            "front": {
+              "album": "/wallpapers/1994-mercedes-benz-e500/spec02_front_4x5.jpg",
+              "thumb": "/wallpapers/1994-mercedes-benz-e500/spec02_front_thumb_720.jpg"
+            },
+            "side": {
+              "album": "/wallpapers/1994-mercedes-benz-e500/spec02_side_4x5.jpg",
+              "thumb": "/wallpapers/1994-mercedes-benz-e500/spec02_side_thumb_720.jpg",
+              "wallpaperPrefix": "spec02_side"
+            },
+            "rear": {
+              "album": "/wallpapers/1994-mercedes-benz-e500/spec02_rear_4x5.jpg",
+              "thumb": "/wallpapers/1994-mercedes-benz-e500/spec02_rear_thumb_720.jpg",
+              "wallpaperPrefix": "spec02_rear"
+            }
+          }
+        },
+        {
+          "id": "spec-03",
+          "label": "SPEC 03",
+          "name": "Amethyst Violet Widebody",
+          "finish": "Rare exotic Deep Amethyst Violet Pearl",
+          "wheels": "Champagne-gold deep-dish forged mesh wheels over red calipers",
+          "details": "Aggressive widebody fenders with front vents, deep intercooler front bumper, ducktail trunk lip, quad-exit diffuser.",
+          "sizes": {
+            "desktop": "/wallpapers/1994-mercedes-benz-e500/spec03_front_desktop_2560x1440.png",
+            "mobile": "/wallpapers/1994-mercedes-benz-e500/spec03_front_mobile_1080x1920.png",
+            "socialSquareOr4x5": "/wallpapers/1994-mercedes-benz-e500/spec03_front_card_1080x1350.jpg",
+            "ogThumb": "/wallpapers/1994-mercedes-benz-e500/spec03_front_og_1200x630.jpg"
+          },
+          "downloads": {
+            "desktop": "spec03_front_desktop_2560x1440.png",
+            "mobile": "spec03_front_mobile_1080x1920.png",
+            "socialSquareOr4x5": "spec03_front_card_1080x1350.jpg",
+            "ogThumb": "spec03_front_og_1200x630.jpg"
+          },
+          "angles": {
+            "front": {
+              "album": "/wallpapers/1994-mercedes-benz-e500/spec03_front_4x5.jpg",
+              "thumb": "/wallpapers/1994-mercedes-benz-e500/spec03_front_thumb_720.jpg"
+            },
+            "side": {
+              "album": "/wallpapers/1994-mercedes-benz-e500/spec03_side_4x5.jpg",
+              "thumb": "/wallpapers/1994-mercedes-benz-e500/spec03_side_thumb_720.jpg",
+              "wallpaperPrefix": "spec03_side"
+            },
+            "rear": {
+              "album": "/wallpapers/1994-mercedes-benz-e500/spec03_rear_4x5.jpg",
+              "thumb": "/wallpapers/1994-mercedes-benz-e500/spec03_rear_thumb_720.jpg",
+              "wallpaperPrefix": "spec03_rear"
+            }
+          }
+        }
+      ],
       "market": {
         "driver": {
           "min": 34000,
@@ -1041,8 +1150,9 @@
       "article": {
         "dek": "Porsche-assembled wide-body sleeper: a 5.0-litre V8 in a W124 that still looks like a taxi until the arches give it away.",
         "history": [
-          "The 500E, later badged E500, was engineered with Porsche and assembled at Zuffenhausen. Mercedes supplied the W124 structure; the wider front wings, deeper stance, and M119 V8 turned a sober sedan into a discreet autobahn car. From the 1994 model year the car wore the E500 name.",
-          "Total 500E and E500 production is documented at 10,479 cars across 1990–1995. The 1994 E500 produced 326 PS and used a four-speed automatic in most markets. It was the last full model year before the production run closed."
+          "Built through a joint engineering program between Mercedes-Benz and Porsche, the W124 500E — renamed E500 for the 1994 and 1995 model years — remains one of the most discreet performance sedans of the 1990s. Final assembly took place at Porsche's Zuffenhausen plant, where each body shell was widened to clear broader front and rear tracks and accommodate the 4,973 cc M119 quad-cam V8 borrowed from the R129 500SL.",
+          "In 1994 specification, the E500 delivered 326 PS to the rear wheels through a four-speed automatic transmission. Across the entire 1990–1995 run, combined 500E and E500 production totaled 10,479 cars. To the untrained eye, it read like an understated executive W124; only the flared wheel arches, lower stance, and deeper front valance hinted at its autobahn pace.",
+          "This Pre2K Rebuilt drop explores three directions on the 1994 E500 silhouette: two restrained OEM+ studies in Blue-Black Metallic and Brilliant Silver, alongside a widebody Amethyst Violet concept on deep-dish forged mesh wheels."
         ],
         "factorySpecs": [
           {
@@ -1066,7 +1176,7 @@
             "value": "10,479 units, 500E / E500"
           }
         ],
-        "visualBreakdownIntro": "Concept wallpapers for this car are coming soon.",
+        "visualBreakdownIntro": "This Pre2K Rebuilt drop explores three directions on the 1994 E500 silhouette: two restrained OEM+ studies in Blue-Black Metallic and Brilliant Silver, alongside a widebody Amethyst Violet concept on deep-dish forged mesh wheels.",
         "buyersGuide": [
           "Confirm Porsche assembly documentation and matching drivetrain numbers.",
           "Inspect the wiring harness, which is a known age item on the M119.",
@@ -1488,11 +1598,120 @@
       "drivetrain": "Rear-wheel drive",
       "transmission": "6-speed manual",
       "summary": "The A80 twin-turbo: a 2JZ-GTE, a long bonnet, and the coupe that became the default 1990s Japanese grand tourer.",
-      "status": "upcoming",
-      "statusLabel": "Upcoming Drop",
-      "heroImage": null,
-      "cardImage": null,
-      "specs": [],
+      "status": "preview",
+      "statusLabel": "Preview Drop",
+      "heroImage": "/wallpapers/1994-toyota-supra-turbo/spec02_front_desktop_2560x1440.png",
+      "cardImage": "/wallpapers/1994-toyota-supra-turbo/spec02_front_card_1080x1350.jpg",
+      "specs": [
+        {
+          "id": "spec-01",
+          "label": "SPEC 01",
+          "name": "Obsidian Bronze 6-Spoke",
+          "finish": "Deep Jet Black with clean OEM+ A80 bodywork",
+          "wheels": "18-inch matte bronze forged wheels",
+          "details": "Factory curved hoop wing, subtle front lip, lowered stance.",
+          "sizes": {
+            "desktop": "/wallpapers/1994-toyota-supra-turbo/spec01_front_desktop_2560x1440.png",
+            "mobile": "/wallpapers/1994-toyota-supra-turbo/spec01_front_mobile_1080x1920.png",
+            "socialSquareOr4x5": "/wallpapers/1994-toyota-supra-turbo/spec01_front_card_1080x1350.jpg",
+            "ogThumb": "/wallpapers/1994-toyota-supra-turbo/spec01_front_og_1200x630.jpg"
+          },
+          "downloads": {
+            "desktop": "spec01_front_desktop_2560x1440.png",
+            "mobile": "spec01_front_mobile_1080x1920.png",
+            "socialSquareOr4x5": "spec01_front_card_1080x1350.jpg",
+            "ogThumb": "spec01_front_og_1200x630.jpg"
+          },
+          "angles": {
+            "front": {
+              "album": "/wallpapers/1994-toyota-supra-turbo/spec01_front_4x5.jpg",
+              "thumb": "/wallpapers/1994-toyota-supra-turbo/spec01_front_thumb_720.jpg"
+            },
+            "side": {
+              "album": "/wallpapers/1994-toyota-supra-turbo/spec01_side_4x5.jpg",
+              "thumb": "/wallpapers/1994-toyota-supra-turbo/spec01_side_thumb_720.jpg",
+              "wallpaperPrefix": "spec01_side"
+            },
+            "rear": {
+              "album": "/wallpapers/1994-toyota-supra-turbo/spec01_rear_4x5.jpg",
+              "thumb": "/wallpapers/1994-toyota-supra-turbo/spec01_rear_thumb_720.jpg",
+              "wallpaperPrefix": "spec01_rear"
+            }
+          }
+        },
+        {
+          "id": "spec-02",
+          "label": "SPEC 02",
+          "name": "Super White Silver Mesh",
+          "finish": "Traditional Super White II with clean OEM+ lines",
+          "wheels": "18-inch brushed-silver multi-spoke mesh wheels with polished stepped lips",
+          "details": "Factory curved hoop wing, lowered stance.",
+          "sizes": {
+            "desktop": "/wallpapers/1994-toyota-supra-turbo/spec02_front_desktop_2560x1440.png",
+            "mobile": "/wallpapers/1994-toyota-supra-turbo/spec02_front_mobile_1080x1920.png",
+            "socialSquareOr4x5": "/wallpapers/1994-toyota-supra-turbo/spec02_front_card_1080x1350.jpg",
+            "ogThumb": "/wallpapers/1994-toyota-supra-turbo/spec02_front_og_1200x630.jpg"
+          },
+          "downloads": {
+            "desktop": "spec02_front_desktop_2560x1440.png",
+            "mobile": "spec02_front_mobile_1080x1920.png",
+            "socialSquareOr4x5": "spec02_front_card_1080x1350.jpg",
+            "ogThumb": "spec02_front_og_1200x630.jpg"
+          },
+          "angles": {
+            "front": {
+              "album": "/wallpapers/1994-toyota-supra-turbo/spec02_front_4x5.jpg",
+              "thumb": "/wallpapers/1994-toyota-supra-turbo/spec02_front_thumb_720.jpg"
+            },
+            "side": {
+              "album": "/wallpapers/1994-toyota-supra-turbo/spec02_side_4x5.jpg",
+              "thumb": "/wallpapers/1994-toyota-supra-turbo/spec02_side_thumb_720.jpg",
+              "wallpaperPrefix": "spec02_side"
+            },
+            "rear": {
+              "album": "/wallpapers/1994-toyota-supra-turbo/spec02_rear_4x5.jpg",
+              "thumb": "/wallpapers/1994-toyota-supra-turbo/spec02_rear_thumb_720.jpg",
+              "wallpaperPrefix": "spec02_rear"
+            }
+          }
+        },
+        {
+          "id": "spec-03",
+          "label": "SPEC 03",
+          "name": "Electric Cobalt Widebody GT",
+          "finish": "Rare exotic Electric Cobalt Blue Metallic",
+          "wheels": "Satin gunmetal motorsport wheels over red calipers",
+          "details": "Wide vented fenders, vented hood, carbon front splitter and dive planes, tall chassis-mounted carbon GT wing, rear diffuser.",
+          "sizes": {
+            "desktop": "/wallpapers/1994-toyota-supra-turbo/spec03_front_desktop_2560x1440.png",
+            "mobile": "/wallpapers/1994-toyota-supra-turbo/spec03_front_mobile_1080x1920.png",
+            "socialSquareOr4x5": "/wallpapers/1994-toyota-supra-turbo/spec03_front_card_1080x1350.jpg",
+            "ogThumb": "/wallpapers/1994-toyota-supra-turbo/spec03_front_og_1200x630.jpg"
+          },
+          "downloads": {
+            "desktop": "spec03_front_desktop_2560x1440.png",
+            "mobile": "spec03_front_mobile_1080x1920.png",
+            "socialSquareOr4x5": "spec03_front_card_1080x1350.jpg",
+            "ogThumb": "spec03_front_og_1200x630.jpg"
+          },
+          "angles": {
+            "front": {
+              "album": "/wallpapers/1994-toyota-supra-turbo/spec03_front_4x5.jpg",
+              "thumb": "/wallpapers/1994-toyota-supra-turbo/spec03_front_thumb_720.jpg"
+            },
+            "side": {
+              "album": "/wallpapers/1994-toyota-supra-turbo/spec03_side_4x5.jpg",
+              "thumb": "/wallpapers/1994-toyota-supra-turbo/spec03_side_thumb_720.jpg",
+              "wallpaperPrefix": "spec03_side"
+            },
+            "rear": {
+              "album": "/wallpapers/1994-toyota-supra-turbo/spec03_rear_4x5.jpg",
+              "thumb": "/wallpapers/1994-toyota-supra-turbo/spec03_rear_thumb_720.jpg",
+              "wallpaperPrefix": "spec03_rear"
+            }
+          }
+        }
+      ],
       "market": {
         "driver": {
           "min": 70000,
@@ -1574,8 +1793,9 @@
       "article": {
         "dek": "The A80 twin-turbo: a 2JZ-GTE, a long bonnet, and the coupe that became the default 1990s Japanese grand tourer.",
         "history": [
-          "The fourth-generation Supra arrived for 1993. The turbo car used the 2JZ-GTE. In US specification the 1994 turbo was rated at 320 hp; Japanese cars of the period carried the official 280 PS rating.",
-          "North American readers commonly associate the name “1994 Supra Turbo” with the US-specification car, while the chassis remains a Japanese design."
+          "Introduced for the 1993 model year, the fourth-generation A80 Toyota Supra marked a sharp departure from its angular predecessor, pairing a curved, wind-tunnel-honed coupe body with the twin-turbocharged 3.0-litre 2JZ-GTE inline-six. In 1994 US specification, the Supra Turbo was rated at 320 horsepower, sending power to the rear wheels through a six-speed manual transmission — while Japanese-market cars of the era carried the domestic 280 PS rating.",
+          "Toyota cut weight compared with the A70 generation through extensive aluminium use in the hood, targa roof panel, and suspension components, giving the A80 genuine grand-touring composure alongside straight-line pace.",
+          "This Pre2K Rebuilt concept set explores three interpretations of the 1994 A80 silhouette: two restrained OEM+ builds in Jet Black and Super White II retaining the signature factory curved rear hoop wing, alongside a heavily modified Electric Cobalt Blue widebody GT concept."
         ],
         "factorySpecs": [
           {
@@ -1599,7 +1819,7 @@
             "value": "6-speed manual on the enthusiast specification"
           }
         ],
-        "visualBreakdownIntro": "Concept wallpapers for this car are coming soon.",
+        "visualBreakdownIntro": "This Pre2K Rebuilt concept set explores three interpretations of the 1994 A80 silhouette: two restrained OEM+ builds in Jet Black and Super White II retaining the signature factory curved rear hoop wing, alongside a heavily modified Electric Cobalt Blue widebody GT concept.",
         "buyersGuide": [
           "Separate a genuine turbo car from a non-turbo with later badges.",
           "Ask what remains of the sequential twin-turbo hardware.",
@@ -1630,11 +1850,120 @@
       "drivetrain": "Rear-wheel drive",
       "transmission": "5-speed manual",
       "summary": "The FD3S rotary: sequential turbos, a short wheelbase, and the last RX-7 shape sold before the turn of the century.",
-      "status": "upcoming",
-      "statusLabel": "Upcoming Drop",
-      "heroImage": null,
-      "cardImage": null,
-      "specs": [],
+      "status": "preview",
+      "statusLabel": "Preview Drop",
+      "heroImage": "/wallpapers/1995-mazda-rx-7/spec02_front_desktop_2560x1440.png",
+      "cardImage": "/wallpapers/1995-mazda-rx-7/spec02_front_card_1080x1350.jpg",
+      "specs": [
+        {
+          "id": "spec-01",
+          "label": "SPEC 01",
+          "name": "Brilliant Black Six-Spoke",
+          "finish": "Gloss Brilliant Black",
+          "wheels": "18-inch satin gunmetal forged 6-spoke wheels with machined lips",
+          "details": "Subtle front lip, slightly lowered stance, factory rear wing.",
+          "sizes": {
+            "desktop": "/wallpapers/1995-mazda-rx-7/spec01_front_desktop_2560x1440.png",
+            "mobile": "/wallpapers/1995-mazda-rx-7/spec01_front_mobile_1080x1920.png",
+            "socialSquareOr4x5": "/wallpapers/1995-mazda-rx-7/spec01_front_card_1080x1350.jpg",
+            "ogThumb": "/wallpapers/1995-mazda-rx-7/spec01_front_og_1200x630.jpg"
+          },
+          "downloads": {
+            "desktop": "spec01_front_desktop_2560x1440.png",
+            "mobile": "spec01_front_mobile_1080x1920.png",
+            "socialSquareOr4x5": "spec01_front_card_1080x1350.jpg",
+            "ogThumb": "spec01_front_og_1200x630.jpg"
+          },
+          "angles": {
+            "front": {
+              "album": "/wallpapers/1995-mazda-rx-7/spec01_front_4x5.jpg",
+              "thumb": "/wallpapers/1995-mazda-rx-7/spec01_front_thumb_720.jpg"
+            },
+            "side": {
+              "album": "/wallpapers/1995-mazda-rx-7/spec01_side_4x5.jpg",
+              "thumb": "/wallpapers/1995-mazda-rx-7/spec01_side_thumb_720.jpg",
+              "wallpaperPrefix": "spec01_side"
+            },
+            "rear": {
+              "album": "/wallpapers/1995-mazda-rx-7/spec01_rear_4x5.jpg",
+              "thumb": "/wallpapers/1995-mazda-rx-7/spec01_rear_thumb_720.jpg",
+              "wallpaperPrefix": "spec01_rear"
+            }
+          }
+        },
+        {
+          "id": "spec-02",
+          "label": "SPEC 02",
+          "name": "Silver Stone Five-Spoke",
+          "finish": "Traditional Silver Stone Metallic",
+          "wheels": "18-inch bright polished-silver forged 5-spoke wheels",
+          "details": "The same light-touch stance, subtle lip and factory rear wing.",
+          "sizes": {
+            "desktop": "/wallpapers/1995-mazda-rx-7/spec02_front_desktop_2560x1440.png",
+            "mobile": "/wallpapers/1995-mazda-rx-7/spec02_front_mobile_1080x1920.png",
+            "socialSquareOr4x5": "/wallpapers/1995-mazda-rx-7/spec02_front_card_1080x1350.jpg",
+            "ogThumb": "/wallpapers/1995-mazda-rx-7/spec02_front_og_1200x630.jpg"
+          },
+          "downloads": {
+            "desktop": "spec02_front_desktop_2560x1440.png",
+            "mobile": "spec02_front_mobile_1080x1920.png",
+            "socialSquareOr4x5": "spec02_front_card_1080x1350.jpg",
+            "ogThumb": "spec02_front_og_1200x630.jpg"
+          },
+          "angles": {
+            "front": {
+              "album": "/wallpapers/1995-mazda-rx-7/spec02_front_4x5.jpg",
+              "thumb": "/wallpapers/1995-mazda-rx-7/spec02_front_thumb_720.jpg"
+            },
+            "side": {
+              "album": "/wallpapers/1995-mazda-rx-7/spec02_side_4x5.jpg",
+              "thumb": "/wallpapers/1995-mazda-rx-7/spec02_side_thumb_720.jpg",
+              "wallpaperPrefix": "spec02_side"
+            },
+            "rear": {
+              "album": "/wallpapers/1995-mazda-rx-7/spec02_rear_4x5.jpg",
+              "thumb": "/wallpapers/1995-mazda-rx-7/spec02_rear_thumb_720.jpg",
+              "wallpaperPrefix": "spec02_rear"
+            }
+          }
+        },
+        {
+          "id": "spec-03",
+          "label": "SPEC 03",
+          "name": "Electric Cobalt GT",
+          "finish": "Rare exotic Electric Cobalt Blue",
+          "wheels": "Bronze deep-dish forged mesh wheels over red calipers",
+          "details": "Widebody flares, carbon front splitter and dive planes, carbon side skirts, rear diffuser, big GT wing.",
+          "sizes": {
+            "desktop": "/wallpapers/1995-mazda-rx-7/spec03_front_desktop_2560x1440.png",
+            "mobile": "/wallpapers/1995-mazda-rx-7/spec03_front_mobile_1080x1920.png",
+            "socialSquareOr4x5": "/wallpapers/1995-mazda-rx-7/spec03_front_card_1080x1350.jpg",
+            "ogThumb": "/wallpapers/1995-mazda-rx-7/spec03_front_og_1200x630.jpg"
+          },
+          "downloads": {
+            "desktop": "spec03_front_desktop_2560x1440.png",
+            "mobile": "spec03_front_mobile_1080x1920.png",
+            "socialSquareOr4x5": "spec03_front_card_1080x1350.jpg",
+            "ogThumb": "spec03_front_og_1200x630.jpg"
+          },
+          "angles": {
+            "front": {
+              "album": "/wallpapers/1995-mazda-rx-7/spec03_front_4x5.jpg",
+              "thumb": "/wallpapers/1995-mazda-rx-7/spec03_front_thumb_720.jpg"
+            },
+            "side": {
+              "album": "/wallpapers/1995-mazda-rx-7/spec03_side_4x5.jpg",
+              "thumb": "/wallpapers/1995-mazda-rx-7/spec03_side_thumb_720.jpg",
+              "wallpaperPrefix": "spec03_side"
+            },
+            "rear": {
+              "album": "/wallpapers/1995-mazda-rx-7/spec03_rear_4x5.jpg",
+              "thumb": "/wallpapers/1995-mazda-rx-7/spec03_rear_thumb_720.jpg",
+              "wallpaperPrefix": "spec03_rear"
+            }
+          }
+        }
+      ],
       "market": {
         "driver": {
           "min": 27500,
@@ -1716,8 +2045,10 @@
       "article": {
         "dek": "The FD3S rotary: sequential turbos, a short wheelbase, and the last RX-7 shape sold before the turn of the century.",
         "history": [
-          "The FD RX-7 is the third-generation car, launched in the early 1990s around the 13B-REW sequential twin-turbo rotary. US 1995 cars were rated at 255 hp.",
-          "These cars reward careful ownership and punish neglected cooling and apex seals."
+          "The third-generation Mazda RX-7, known by its FD3S chassis code, arrived in the early 1990s and became one of the defining Japanese sports cars of the decade. Its smooth, rounded body, pop-up headlights and compact cabin were shaped around a short wheelbase, giving the car the agile feel it is still known for.",
+          "Power came from the 13B-REW, a twin-rotor Wankel engine with sequential twin turbochargers, driving the rear wheels. In US 1995 specification the engine was rated at 255 hp, paired with a five-speed manual or an automatic. The rotary's compact size helped keep the nose low and the weight balanced.",
+          "FD ownership rewards care: rotary compression, the cooling system, oil metering and the turbo control plumbing all deserve attention, and rust can appear around the rear arches and battery area. Clean, original, low-mile manual cars sit at the top of the market today.",
+          "This Pre2K Rebuilt drop explores three directions on the 1995 FD silhouette: two light-touch studies in Brilliant Black and Silver Stone Metallic on forged wheels, and an Electric Cobalt Blue widebody GT concept."
         ],
         "factorySpecs": [
           {
@@ -1737,7 +2068,7 @@
             "value": "Rear-wheel drive"
           }
         ],
-        "visualBreakdownIntro": "Concept wallpapers for this car are coming soon.",
+        "visualBreakdownIntro": "This Pre2K Rebuilt drop explores three directions on the 1995 FD silhouette: two light-touch studies in Brilliant Black and Silver Stone Metallic on forged wheels, and an Electric Cobalt Blue widebody GT concept.",
         "buyersGuide": [
           "Compression or a rotary specialist inspection is not optional.",
           "Confirm sequential turbo operation, not a converted single-turbo car, unless that conversion is the point of the purchase.",
@@ -2011,11 +2342,120 @@
       "drivetrain": "Rear-wheel drive",
       "transmission": "6-speed manual",
       "summary": "The blue coupe with the white stripes in factory form: 8.0-litre V10, 450 hp, and a roof the roadster never had.",
-      "status": "upcoming",
-      "statusLabel": "Upcoming Drop",
-      "heroImage": null,
-      "cardImage": null,
-      "specs": [],
+      "status": "preview",
+      "statusLabel": "Preview Drop",
+      "heroImage": "/wallpapers/1996-dodge-viper-gts/spec02_front_desktop_2560x1440.png",
+      "cardImage": "/wallpapers/1996-dodge-viper-gts/spec02_front_card_1080x1350.jpg",
+      "specs": [
+        {
+          "id": "spec-01",
+          "label": "SPEC 01",
+          "name": "Obsidian Black Forged",
+          "finish": "Mirror gloss black with ghosted satin-charcoal stripes",
+          "wheels": "19\" brushed-silver 5-spoke deep-dish wheels",
+          "details": "Subtle carbon front lip.",
+          "sizes": {
+            "desktop": "/wallpapers/1996-dodge-viper-gts/spec01_front_desktop_2560x1440.png",
+            "mobile": "/wallpapers/1996-dodge-viper-gts/spec01_front_mobile_1080x1920.png",
+            "socialSquareOr4x5": "/wallpapers/1996-dodge-viper-gts/spec01_front_card_1080x1350.jpg",
+            "ogThumb": "/wallpapers/1996-dodge-viper-gts/spec01_front_og_1200x630.jpg"
+          },
+          "downloads": {
+            "desktop": "spec01_front_desktop_2560x1440.png",
+            "mobile": "spec01_front_mobile_1080x1920.png",
+            "socialSquareOr4x5": "spec01_front_card_1080x1350.jpg",
+            "ogThumb": "spec01_front_og_1200x630.jpg"
+          },
+          "angles": {
+            "front": {
+              "album": "/wallpapers/1996-dodge-viper-gts/spec01_front_4x5.jpg",
+              "thumb": "/wallpapers/1996-dodge-viper-gts/spec01_front_thumb_720.jpg"
+            },
+            "side": {
+              "album": "/wallpapers/1996-dodge-viper-gts/spec01_side_4x5.jpg",
+              "thumb": "/wallpapers/1996-dodge-viper-gts/spec01_side_thumb_720.jpg",
+              "wallpaperPrefix": "spec01_side"
+            },
+            "rear": {
+              "album": "/wallpapers/1996-dodge-viper-gts/spec01_rear_4x5.jpg",
+              "thumb": "/wallpapers/1996-dodge-viper-gts/spec01_rear_thumb_720.jpg",
+              "wallpaperPrefix": "spec01_rear"
+            }
+          }
+        },
+        {
+          "id": "spec-02",
+          "label": "SPEC 02",
+          "name": "Billet Silver Mesh",
+          "finish": "Clean traditional silver metallic",
+          "wheels": "Satin dark-gunmetal Y-spoke forged mesh wheels",
+          "details": "Bronze calipers, and stock-line ducktail poise.",
+          "sizes": {
+            "desktop": "/wallpapers/1996-dodge-viper-gts/spec02_front_desktop_2560x1440.png",
+            "mobile": "/wallpapers/1996-dodge-viper-gts/spec02_front_mobile_1080x1920.png",
+            "socialSquareOr4x5": "/wallpapers/1996-dodge-viper-gts/spec02_front_card_1080x1350.jpg",
+            "ogThumb": "/wallpapers/1996-dodge-viper-gts/spec02_front_og_1200x630.jpg"
+          },
+          "downloads": {
+            "desktop": "spec02_front_desktop_2560x1440.png",
+            "mobile": "spec02_front_mobile_1080x1920.png",
+            "socialSquareOr4x5": "spec02_front_card_1080x1350.jpg",
+            "ogThumb": "spec02_front_og_1200x630.jpg"
+          },
+          "angles": {
+            "front": {
+              "album": "/wallpapers/1996-dodge-viper-gts/spec02_front_4x5.jpg",
+              "thumb": "/wallpapers/1996-dodge-viper-gts/spec02_front_thumb_720.jpg"
+            },
+            "side": {
+              "album": "/wallpapers/1996-dodge-viper-gts/spec02_side_4x5.jpg",
+              "thumb": "/wallpapers/1996-dodge-viper-gts/spec02_side_thumb_720.jpg",
+              "wallpaperPrefix": "spec02_side"
+            },
+            "rear": {
+              "album": "/wallpapers/1996-dodge-viper-gts/spec02_rear_4x5.jpg",
+              "thumb": "/wallpapers/1996-dodge-viper-gts/spec02_rear_thumb_720.jpg",
+              "wallpaperPrefix": "spec02_rear"
+            }
+          }
+        },
+        {
+          "id": "spec-03",
+          "label": "SPEC 03",
+          "name": "Electric Blue GT Aero",
+          "finish": "Rare exotic electric sapphire blue",
+          "wheels": "Champagne-gold 10-spoke track wheels",
+          "details": "Full carbon front splitter, dive planes, vented side skirts, satin carbon GT rear wing.",
+          "sizes": {
+            "desktop": "/wallpapers/1996-dodge-viper-gts/spec03_front_desktop_2560x1440.png",
+            "mobile": "/wallpapers/1996-dodge-viper-gts/spec03_front_mobile_1080x1920.png",
+            "socialSquareOr4x5": "/wallpapers/1996-dodge-viper-gts/spec03_front_card_1080x1350.jpg",
+            "ogThumb": "/wallpapers/1996-dodge-viper-gts/spec03_front_og_1200x630.jpg"
+          },
+          "downloads": {
+            "desktop": "spec03_front_desktop_2560x1440.png",
+            "mobile": "spec03_front_mobile_1080x1920.png",
+            "socialSquareOr4x5": "spec03_front_card_1080x1350.jpg",
+            "ogThumb": "spec03_front_og_1200x630.jpg"
+          },
+          "angles": {
+            "front": {
+              "album": "/wallpapers/1996-dodge-viper-gts/spec03_front_4x5.jpg",
+              "thumb": "/wallpapers/1996-dodge-viper-gts/spec03_front_thumb_720.jpg"
+            },
+            "side": {
+              "album": "/wallpapers/1996-dodge-viper-gts/spec03_side_4x5.jpg",
+              "thumb": "/wallpapers/1996-dodge-viper-gts/spec03_side_thumb_720.jpg",
+              "wallpaperPrefix": "spec03_side"
+            },
+            "rear": {
+              "album": "/wallpapers/1996-dodge-viper-gts/spec03_rear_4x5.jpg",
+              "thumb": "/wallpapers/1996-dodge-viper-gts/spec03_rear_thumb_720.jpg",
+              "wallpaperPrefix": "spec03_rear"
+            }
+          }
+        }
+      ],
       "market": {
         "driver": {
           "min": 40250,
@@ -2086,8 +2526,8 @@
       "article": {
         "dek": "The blue coupe with the white stripes in factory form: 8.0-litre V10, 450 hp, and a roof the roadster never had.",
         "history": [
-          "Dodge added the Viper GTS coupe for 1996. The 8.0-litre V10 was rated at 450 hp, and the coupe gave the Viper a fixed roof, a double-bubble cabin, and a different brief from the earlier roadster.",
-          "The Viper GTS combines a V10 with a six-speed manual and rear-wheel drive."
+          "Dodge introduced the Viper GTS coupe for the 1996 model year, giving the raw V10 roadster a fixed roof and a sharper grand-touring silhouette. Its defining double-bubble roofline was sculpted to clear racing helmets, while the long clamshell hood carried a central NACA intake duct and twin heat extractors above the 8.0-litre V10. Factory output stood at 450 horsepower and 490 lb-ft of torque, routed exclusively to the rear wheels through a six-speed manual gearbox. Unlike the earlier RT/10 roadster, the 1996 GTS routed its dual exhaust through the center of the rear valence beneath an integrated ducktail spoiler.",
+          "For Pre2K Rebuilt, we kept those unmistakable proportions intact across three distinct directions. Spec 01 pairs Obsidian Black paint and ghosted stripes with brushed-silver five-spoke forged wheels. Spec 02 shifts to clean Billet Silver Metallic on dark-gunmetal Y-spoke mesh wheels. Spec 03 goes full GTS-R tribute in Electric Blue with carbon dive planes, vented skirts, a carbon rear wing, and champagne-gold ten-spoke track wheels."
         ],
         "factorySpecs": [
           {
@@ -2111,7 +2551,7 @@
             "value": "6-speed manual"
           }
         ],
-        "visualBreakdownIntro": "Concept wallpapers for this car are coming soon.",
+        "visualBreakdownIntro": "For Pre2K Rebuilt, we kept those unmistakable proportions intact across three distinct directions.",
         "buyersGuide": [
           "Confirm GTS coupe specification and launch-year equipment.",
           "Side-exit heat and cabin temperature are part of ownership; inspect exhaust and heat shielding.",

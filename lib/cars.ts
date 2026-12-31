@@ -20,9 +20,9 @@ export function getCarsByContinent(continent: Continent): CarRecord[] {
 }
 
 export function getFeaturedCars(): CarRecord[] {
-  return data.cars.filter(
-    (car) => car.status === "featured" || car.status === "preview",
-  );
+  // The home page "Featured drops" grid shows featured cars only.
+  // "preview" cars are published drops that appear in Drops and on their own pages.
+  return data.cars.filter((car) => car.status === "featured");
 }
 
 export function getCarsWithWallpapers(): CarRecord[] {
