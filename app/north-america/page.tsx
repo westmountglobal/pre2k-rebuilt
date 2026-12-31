@@ -12,7 +12,7 @@ export default function NorthAmericaPage() {
     <DropGrid
       kicker="Continent"
       title="North America"
-      intro="GNX, Viper GTS, and Syclone are on the roster as upcoming drops until concept wallpaper packs are published."
+      intro="Explore these upcoming North American drops: the Buick GNX, Dodge Viper GTS, and GMC Syclone."
       cars={getCarsByContinent("North America")}
     />
   );

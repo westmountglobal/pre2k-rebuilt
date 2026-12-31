@@ -75,7 +75,7 @@ const cars = [
         "Midnight Emerald Mesh",
         "Deep midnight emerald over the factory Evo II body",
         "Champagne-gold mesh with polished lips",
-        "The page signature: dark green paint, gold mesh, red caliper flash.",
+        "Signature look: dark green paint, gold mesh, red caliper flash.",
       ),
       masterSpec(
         "1990-mercedes-190e-evo2",
@@ -92,8 +92,8 @@ const cars = [
       dek: "A 502-car homologation sedan that still reads as a touring car with number plates.",
       history: [
         "Mercedes-Benz built the 190E 2.5-16 Evolution II to keep the W201 competitive in the Deutsche Tourenwagen Meisterschaft. The road car exists because the rulebook demanded a production counterpart: 502 examples, completed in 1990, each carrying the wider arches, adjustable front splitter, and the tall rear wing that made the Evo II unmistakable beside an ordinary 190E.",
-        "Under the bonnet sits the 2.5-litre 16-valve four, developed with Cosworth’s cylinder-head work and tuned here to 235 PS. The car is rear-drive, five-speed, and deliberately narrow in character: short wheelbase, high-revving engine, and a chassis that rewards precision more than theatre. Collectors treat it as the closing chapter of the 190E Cosworth line and as one of the last compact Mercedes built around a racing homologation brief.",
-        "Pre2K Rebuilt treats the Evo II as a silhouette first. The arches, the wing, and the upright greenhouse stay. The reinterpretation lives in finish, wheel design, and a darker studio light — the same language as the live Pre2K Rebuilt page.",
+        "Under the bonnet sits the 2.5-litre 16-valve four, developed with Cosworth’s cylinder-head work and tuned to 235 PS. The car is rear-drive, five-speed, and deliberately narrow in character: short wheelbase, high-revving engine, and a chassis that rewards precision more than theatre. Collectors treat it as the closing chapter of the 190E Cosworth line and as one of the last compact Mercedes built around a racing homologation brief.",
+        "Pre2K Rebuilt treats the Evo II as a silhouette first. The arches, the wing, and the upright greenhouse stay. The reinterpretation lives in finish, wheel design, and a darker studio light.",
       ],
       factorySpecs: [
         { label: "Chassis", value: "W201" },
@@ -161,7 +161,7 @@ const cars = [
         "Oxford Green Mesh",
         "Deep oxford green over the E31 coupe body",
         "Gold mesh with polished lips",
-        "The same dark-green and champagne language as the 190E page car.",
+        "The same dark-green and champagne styling as the 190E concept.",
       ),
       masterSpec(
         "1994-bmw-850csi-e31",
@@ -179,7 +179,7 @@ const cars = [
       history: [
         "The 8 Series arrived as BMW’s technology flagship: pop-up lamps, a long bonnet, and a cabin built around high-speed travel. The 850CSi is the version enthusiasts still name first. BMW M fitted the S70B56, a 5.6-litre V12 rated at 380 PS, and paired it with a six-speed manual. Production ran from 1992 to 1996 and stopped at 1,510 cars.",
         "Where a standard 850i can feel like a heavy luxury coupe, the CSi was specified as the driver’s car in the range: firmer suspension, quicker steering, and an engine that prefers to be worked rather than left in a tall gear. It remains a grand tourer, not a homologation special, and that is the point. The silhouette is formal. The mechanical specification is not.",
-        "For 1994 the CSi sits in the middle of the run, which is the year this drop uses. Pre2K Rebuilt keeps the E31’s long deck and slim glasshouse, then rebuilds the finish around dark paint, mesh or monoblock wheels, and studio light that belongs to a night garage rather than a period brochure.",
+        "The 1994 CSi sits in the middle of the production run. Pre2K Rebuilt keeps the E31’s long deck and slim glasshouse, then rebuilds the finish around dark paint, mesh or monoblock wheels, and studio light that belongs to a night garage rather than a period brochure.",
       ],
       factorySpecs: [
         { label: "Chassis", value: "E31" },
@@ -238,7 +238,7 @@ const cars = [
         "Midnight Purple Nismo",
         "Deep midnight purple with a dark studio stance",
         "Bronze TE37-style forged wheels with red calipers",
-        "The page signature: purple paint, bronze spokes, and the R34 nose kept intact.",
+        "Signature look: purple paint, bronze spokes, and the R34 nose kept intact.",
       ),
       masterSpec(
         "1999-nissan-skyline-gtr-bnr34",
@@ -264,7 +264,7 @@ const cars = [
       dek: "The last Skyline GT-R of the twentieth century: RB26, ATTESA, and a V-Spec chassis in three studio finishes.",
       history: [
         "Nissan launched the R34 Skyline GT-R in 1999 as the successor to the R33. The BNR34 kept the RB26DETT twin-turbo inline-six, officially rated at 280 PS under the period gentleman’s agreement, and the ATTESA E-TS all-wheel-drive system. The V-Spec added a firmer chassis, revised aerodynamics, and, on later cars, the ATTESA E-TS Pro hardware that serious drivers still specify by name.",
-        "Total BNR34 GT-R production across 1999–2002 is widely documented at 11,578 cars. The V-Spec is a factory trim inside that run, not a separate model line. This page uses 1999 because that is the first model year and the year that closes the pre-2000 brief.",
+        "Total BNR34 GT-R production across 1999–2002 is widely documented at 11,578 cars. The V-Spec is a factory trim inside that run, not a separate model line.",
         "Pre2K Rebuilt keeps the BNR34 nose, the wide rear, and the V-Spec stance, then rebuilds the finish around midnight purple, jet black, and stealth graphite, with bronze wheels and studio light that belongs to a night garage rather than a period brochure.",
       ],
       factorySpecs: [
@@ -311,10 +311,10 @@ const cars = [
     transmission: "4-speed automatic",
     summary:
       "Porsche-assembled wide-body sleeper: a 5.0-litre V8 in a W124 that still looks like a taxi until the arches give it away.",
-    dek: "Upcoming Europe drop. Factory brief is locked; concept wallpapers are not yet published.",
+    dek: "Porsche-assembled wide-body sleeper: a 5.0-litre V8 in a W124 that still looks like a taxi until the arches give it away.",
     history: [
       "The 500E, later badged E500, was engineered with Porsche and assembled at Zuffenhausen. Mercedes supplied the W124 structure; the wider front wings, deeper stance, and M119 V8 turned a sober sedan into a discreet autobahn car. From the 1994 model year the car wore the E500 name.",
-      "Total 500E and E500 production is documented at 10,479 cars across 1990–1995. The 1994 E500 is the reference year for this roster: 326 PS, four-speed automatic in most markets, and the last full year before the run closed.",
+      "Total 500E and E500 production is documented at 10,479 cars across 1990–1995. The 1994 E500 produced 326 PS and used a four-speed automatic in most markets. It was the last full model year before the production run closed.",
     ],
     factorySpecs: [
       { label: "Chassis", value: "W124" },
@@ -353,7 +353,7 @@ const cars = [
     transmission: "5-speed manual",
     summary:
       "Box-flare rally homologation: a turbo four, permanent four-wheel drive, and the Evoluzione body that closed Lancia’s Group A story.",
-    dek: "Upcoming Europe drop. The 1992 Evoluzione is on the roster; studio specs are still unpublished.",
+    dek: "Box-flare rally homologation: a turbo four, permanent four-wheel drive, and the Evoluzione body that closed Lancia’s Group A story.",
     history: [
       "The Delta HF Integrale carried Lancia through the last years of Group A rallying. The 1992 Evoluzione widened the track, revised the arches, and kept the 2.0-litre turbo four at about 210 PS with permanent all-wheel drive.",
       "These cars are now judged as much on originality as on pace. Replica arches and later Evo II parts are common, so the buyer’s work is identification first.",
@@ -395,10 +395,10 @@ const cars = [
     transmission: "5-speed manual",
     summary:
       "The last air-cooled 911 Turbo of its generation: wide hips, a whale-tail, and 360 PS from the 3.6-litre turbo flat-six.",
-    dek: "Upcoming Europe drop. Concept wallpapers will land on this record when the studio files are ready.",
+    dek: "The last air-cooled 911 Turbo of its generation: wide hips, a whale-tail, and 360 PS from the 3.6-litre turbo flat-six.",
     history: [
       "For 1993 Porsche moved the 964 Turbo to a 3.6-litre engine rated at 360 PS. The car kept rear-wheel drive and a five-speed manual, and it closed the air-cooled Turbo line before the 993.",
-      "Collectors separate the 3.6 from the earlier 3.3. The later car is the one this roster names, and the inspection list is the usual 964 Turbo list: boost, heat, and accident repair under a wide body.",
+      "Collectors separate the 3.6 from the earlier 3.3. When inspecting a 3.6, as with any 964 Turbo, check the boost system, heat-related wear, and signs of accident repair under the wide body.",
     ],
     factorySpecs: [
       { label: "Chassis", value: "964" },
@@ -437,10 +437,10 @@ const cars = [
     transmission: "6-speed manual",
     summary:
       "Mid-engine aluminium coupe: the 1997 manual car brought the 3.2-litre V6 and a six-speed gearbox to the NSX.",
-    dek: "Upcoming Asia drop. Factory figures are on the record; concept wallpapers are not yet published.",
+    dek: "Mid-engine aluminium coupe: the 1997 manual car brought the 3.2-litre V6 and a six-speed gearbox to the NSX.",
     history: [
       "Honda built the NSX as a mid-engine aluminium sports car with everyday manners. For 1997 the manual car received the 3.2-litre C32B and a six-speed gearbox, rated at 290 hp in US Acura specification.",
-      "First-generation production across 1990–2005 is commonly placed near 18,000 cars. This roster uses 1997 because that is the year the manual NSX gained the larger engine.",
+      "First-generation production across 1990–2005 is commonly placed near 18,000 cars.",
     ],
     factorySpecs: [
       { label: "Chassis", value: "NA1 / NA2" },
@@ -474,15 +474,15 @@ const cars = [
     factoryHpUnit: "hp",
     factoryHpDisplay: "320 hp",
     productionVolume: null,
-    productionNote: "A80 generation; year-specific turbo volume not locked in this file",
+    productionNote: "A80 generation",
     drivetrain: "Rear-wheel drive",
     transmission: "6-speed manual",
     summary:
       "The A80 twin-turbo: a 2JZ-GTE, a long bonnet, and the coupe that became the default 1990s Japanese grand tourer.",
-    dek: "Upcoming Asia drop. US-market 1994 turbo figures are listed; wallpapers are still unpublished.",
+    dek: "The A80 twin-turbo: a 2JZ-GTE, a long bonnet, and the coupe that became the default 1990s Japanese grand tourer.",
     history: [
       "The fourth-generation Supra arrived for 1993. The turbo car used the 2JZ-GTE. In US specification the 1994 turbo was rated at 320 hp; Japanese cars of the period carried the official 280 PS rating.",
-      "This record uses the 1994 US turbo figure because that is the car most North American readers mean by “1994 Supra Turbo,” while the chassis remains a Japanese design. Year-specific production is left open until a verified figure is entered.",
+      "North American readers commonly associate the name “1994 Supra Turbo” with the US-specification car, while the chassis remains a Japanese design.",
     ],
     factorySpecs: [
       { label: "Chassis", value: "A80 / JZA80" },
@@ -516,15 +516,15 @@ const cars = [
     factoryHpUnit: "hp",
     factoryHpDisplay: "255 hp",
     productionVolume: null,
-    productionNote: "FD generation; year-specific volume not locked in this file",
+    productionNote: "FD generation",
     drivetrain: "Rear-wheel drive",
     transmission: "5-speed manual",
     summary:
       "The FD3S rotary: sequential turbos, a short wheelbase, and the last RX-7 shape sold before the turn of the century.",
-    dek: "Upcoming Asia drop. US 1995 output is listed; studio specs are still unpublished.",
+    dek: "The FD3S rotary: sequential turbos, a short wheelbase, and the last RX-7 shape sold before the turn of the century.",
     history: [
       "The FD RX-7 is the third-generation car, launched in the early 1990s around the 13B-REW sequential twin-turbo rotary. US 1995 cars were rated at 255 hp.",
-      "These cars reward careful ownership and punish neglected cooling and apex seals. The roster keeps the 1995 US figure until a market-specific verified sheet replaces it.",
+      "These cars reward careful ownership and punish neglected cooling and apex seals.",
     ],
     factorySpecs: [
       { label: "Chassis", value: "FD3S" },
@@ -562,7 +562,7 @@ const cars = [
     transmission: "4-speed automatic",
     summary:
       "The factory black turbo Buick: 547 cars, a 3.8-litre turbo V6, and the Grand National’s final, numbered form.",
-    dek: "Upcoming North America drop. The GNX is on the roster; concept wallpapers are not yet published.",
+    dek: "The factory black turbo Buick: 547 cars, a 3.8-litre turbo V6, and the Grand National’s final, numbered form.",
     history: [
       "Buick closed the Grand National story in 1987 with the GNX, developed with ASC/McLaren. Official output was 276 hp from the turbocharged 3.8-litre V6, and production stopped at 547 cars.",
       "The GNX is already a dark-palette factory car. A Pre2K Rebuilt treatment has to respect that: black paint, fender vents, and a cabin that was never trying to be European.",
@@ -599,15 +599,15 @@ const cars = [
     factoryHpUnit: "hp",
     factoryHpDisplay: "450 hp",
     productionVolume: null,
-    productionNote: "GTS coupe introduced for 1996; first-year volume not locked in this file",
+    productionNote: "GTS coupe introduced for 1996",
     drivetrain: "Rear-wheel drive",
     transmission: "6-speed manual",
     summary:
-      "The blue coupe with the white stripes in factory form, here named for its launch year: 8.0-litre V10, 450 hp, and a roof the roadster never had.",
-    dek: "Upcoming North America drop. Launch-year factory figures are listed; wallpapers are still unpublished.",
+      "The blue coupe with the white stripes in factory form: 8.0-litre V10, 450 hp, and a roof the roadster never had.",
+    dek: "The blue coupe with the white stripes in factory form: 8.0-litre V10, 450 hp, and a roof the roadster never had.",
     history: [
       "Dodge added the Viper GTS coupe for 1996. The 8.0-litre V10 was rated at 450 hp, and the coupe gave the Viper a fixed roof, a double-bubble cabin, and a different brief from the earlier roadster.",
-      "First-year production is left blank in this file until a verified figure is supplied. The mechanical specification is not in doubt: V10, six-speed manual, rear-wheel drive.",
+      "The Viper GTS combines a V10 with a six-speed manual and rear-wheel drive.",
     ],
     factorySpecs: [
       { label: "Chassis", value: "SR II" },
@@ -646,10 +646,10 @@ const cars = [
     transmission: "4-speed automatic",
     summary:
       "A turbocharged, all-wheel-drive compact pickup built to embarrass sports cars: 280 hp, 2,995 trucks, one model year.",
-    dek: "Upcoming North America drop. The 1991 Syclone is on the roster; studio specs are still unpublished.",
+    dek: "A turbocharged, all-wheel-drive compact pickup built to embarrass sports cars: 280 hp, 2,995 trucks, one model year.",
     history: [
       "GMC built the Syclone for 1991 as a turbocharged, all-wheel-drive compact pickup with a 4.3-litre V6 rated at 280 hp. Production is documented at 2,995 trucks.",
-      "It belongs on a pre-2000 roster because the brief was performance, not utility. The inspection list is truck-specific: bed, frame, and the all-wheel-drive hardware under a body that was never meant to be rare until it was.",
+      "GMC designed the Syclone for performance, not utility. Buyers should inspect the bed, frame, and the all-wheel-drive hardware under a body that was never meant to be rare until it was.",
     ],
     factorySpecs: [
       { label: "Engine", value: "4.3-litre turbo V6" },
@@ -686,7 +686,7 @@ function upcoming(input) {
       history: input.history,
       factorySpecs: input.factorySpecs,
       visualBreakdownIntro:
-        "Concept Spec 01, Spec 02, and Spec 03 wallpapers are not published for this car yet. The record is ready for a multi-size pack.",
+        "Concept wallpapers for this car are coming soon.",
       buyersGuide: input.buyersGuide,
       inspection: input.inspection,
     },

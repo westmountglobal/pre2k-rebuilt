@@ -16,7 +16,7 @@ export function CarCard({ car }: { car: CarRecord }) {
             <span className="badge badge-soon w-fit">Upcoming Drop</span>
             <div>
               <p className="display text-4xl text-white/90">{car.chassis}</p>
-              <p className="mt-2 text-sm text-[#a8b0ba]">Studio specs unpublished</p>
+              <p className="mt-2 text-sm text-[#a8b0ba]">Coming soon</p>
             </div>
           </div>
         )}

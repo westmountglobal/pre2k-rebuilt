@@ -43,7 +43,7 @@ export function WallpaperGallery({
         <p className="kicker">Wallpaper pack</p>
         <h2 className="display mt-2 text-2xl text-white">Upcoming Drop</h2>
         <p className="mt-3 text-sm leading-6 text-[#a8b0ba]">
-          Spec 01, Spec 02, and Spec 03 wallpapers are not published for this car yet.
+          Concept wallpapers for this car are coming soon.
         </p>
       </section>
     );

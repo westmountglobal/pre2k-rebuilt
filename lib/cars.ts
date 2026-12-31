@@ -42,7 +42,7 @@ export function statusTone(status: DropStatus): string {
 }
 
 export function formatUsd(value: number | null): string {
-  if (value == null) return "2026 Valuation Pending";
+  if (value == null) return "Valuation unavailable";
   return new Intl.NumberFormat("en-US", {
     style: "currency",
     currency: "USD",
@@ -51,7 +51,7 @@ export function formatUsd(value: number | null): string {
 }
 
 export function formatUsdRange(range: { min: number; max: number } | null): string {
-  if (range == null) return "2026 Valuation Pending";
+  if (range == null) return "Valuation unavailable";
   if (range.min === range.max) return formatUsd(range.min);
   return `${formatUsd(range.min)}–${formatUsd(range.max)}`;
 }

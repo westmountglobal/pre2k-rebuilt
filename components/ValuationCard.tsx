@@ -14,7 +14,7 @@ export function ValuationCard({ car }: { car: CarRecord }) {
       <p className="kicker">Market valuation</p>
       <h2 className="display mt-2 text-2xl text-white">Used market range</h2>
       {pending ? (
-        <p className="badge badge-pending mt-4">2026 Valuation Pending</p>
+        <p className="badge badge-pending mt-4">Market valuation unavailable</p>
       ) : (
         <p className="mt-3 text-xs tracking-[0.14em] text-[#d4a359] uppercase">
           Last Verified: December 2026 — Pre2K Rebuilt Market Desk
@@ -33,7 +33,7 @@ export function ValuationCard({ car }: { car: CarRecord }) {
       </dl>
       <p className="mt-4 text-sm leading-6 text-[#a8b0ba]">
         {pending
-          ? "Awaiting live market verification. Driver, good, and concours ranges will appear here once 2026 figures are confirmed."
+          ? "Market values are not currently available for this car."
           : car.market.marketNote}
       </p>
       {!pending && car.market.sources.length > 0 ? (

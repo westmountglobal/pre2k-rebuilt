@@ -31,8 +31,7 @@ export default function PrivacyPage() {
         browser controls.
       </p>
       <p>
-        Advertising slots stay hidden until a publisher ID is configured. Until then, the
-        site does not load the AdSense script.
+        The site currently does not display ads or load the AdSense script.
       </p>
       <h2 className="display pt-4 text-2xl text-white">Third parties</h2>
       <p>

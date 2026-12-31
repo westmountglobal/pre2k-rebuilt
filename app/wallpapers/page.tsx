@@ -12,11 +12,11 @@ export default function WallpapersPage() {
 
   return (
     <main className="shell py-12">
-      <p className="kicker">Traffic hook</p>
+      <p className="kicker">Free downloads</p>
       <h1 className="display mt-3 text-4xl text-white md:text-5xl">Wallpapers</h1>
       <div className="hairline mt-4" />
       <p className="mt-5 max-w-2xl text-base leading-7 text-[#c9c3b8]">
-        Every published spec ships as a multi-size pack: desktop 2560×1440, mobile 1080×1920,
+        Each concept is available as a multi-size pack: desktop 2560×1440, mobile 1080×1920,
         social 1080×1350, and a 1200×630 share card. Downloads are free and need no account.
       </p>
       <div className="mt-10 space-y-8">

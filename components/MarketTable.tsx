@@ -102,7 +102,7 @@ export function MarketTable({ cars }: { cars: CarRecord[] }) {
           csv(formatUsdRange(car.market.concours)),
           car.market.concours?.min ?? "",
           car.market.concours?.max ?? "",
-          csv(car.market.marketNote ?? "Awaiting live market verification"),
+          csv(car.market.marketNote ?? ""),
           csv(car.market.sources.join("; ")),
           csv(car.market.asOf ?? ""),
           csv(car.market.valuationStatus),
@@ -187,7 +187,7 @@ export function MarketTable({ cars }: { cars: CarRecord[] }) {
                       <span className="block">Concours {formatUsdRange(car.market.concours)}</span>
                     </span>
                   ) : (
-                    <span className="badge badge-pending">2026 Valuation Pending</span>
+                    <span className="badge badge-pending">Valuation unavailable</span>
                   )}
                 </td>
               </tr>

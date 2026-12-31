@@ -108,7 +108,7 @@ export default async function CarPage({
               <p className="mt-4">{car.article.visualBreakdownIntro}</p>
               <div className="mt-5 grid gap-4">
                 {car.specs.length === 0 ? (
-                  <p>Concept specs for this drop are still unpublished.</p>
+                  null
                 ) : (
                   car.specs.map((spec) => (
                     <div key={spec.id} className="panel p-5">

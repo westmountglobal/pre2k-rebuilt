@@ -17,15 +17,15 @@ export default function AboutPage() {
       </p>
       <p>{SITE.bio}</p>
       <p>
-        The live Facebook Page is the public channel for new drops:{" "}
+        Follow new drops on Facebook:{" "}
         <a href={SITE.facebook} className="text-[#d4a359] underline" target="_blank" rel="noreferrer">
           Pre2K Rebuilt on Facebook
         </a>
         .
       </p>
       <p>
-        This website publishes the same roster as editorial pages, free multi-size wallpaper
-        packs, and a market-and-specs table. Concept images are AI-generated reimaginings.
+        Explore our cars here, along with free multi-size wallpaper
+        packs and a market-and-specs table. Concept images are AI-generated reimaginings.
         They are not photographs of customer cars and they are not official manufacturer material.
       </p>
       <p>{SITE.disclosure}</p>

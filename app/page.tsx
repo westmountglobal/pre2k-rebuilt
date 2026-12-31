@@ -73,7 +73,7 @@ export default function HomePage() {
           {
             href: "/north-america",
             title: "North America",
-            copy: "GNX, Viper GTS, and Syclone — badged until the studio packs land.",
+            copy: "Upcoming drops: GNX, Viper GTS, and Syclone.",
             count: cars.filter((car) => car.continent === "North America").length,
           },
         ].map((item) => (

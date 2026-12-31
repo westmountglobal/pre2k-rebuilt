@@ -12,7 +12,7 @@ export default function EuropePage() {
     <DropGrid
       kicker="Continent"
       title="Europe"
-      intro="German homologation and grand-touring metal, with Lancia and Porsche waiting in the next studio batch."
+      intro="German homologation and grand-touring metal, with upcoming drops featuring the Lancia Delta Integrale and Porsche 911 Turbo."
       cars={getCarsByContinent("Europe")}
     />
   );

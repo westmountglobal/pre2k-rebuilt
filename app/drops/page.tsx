@@ -12,7 +12,7 @@ export default function DropsPage() {
     <DropGrid
       kicker="Roster"
       title="All Drops"
-      intro="Featured studio cars sit beside upcoming icons. Upcoming drops keep factory specs and buyer notes on the page while concept wallpapers are still unpublished."
+      intro="Explore featured studio cars and upcoming icons, with factory specifications and buyer’s guides for each car."
       cars={getAllCars()}
     />
   );
